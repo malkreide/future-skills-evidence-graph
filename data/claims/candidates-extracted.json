@@ -55092,5 +55092,689 @@
     "status": "candidate",
     "created_at": "2026-11-23",
     "reviewed_at": null
+  },
+  {
+    "id": "claim-quantum-measure-transport-for-universal-sampling-and-generative-artifici",
+    "statement": "Generative artificial intelligence requires samples drawn from complex, high-dimensional probability distributions.",
+    "source_ids": [
+      "src-quantum-measure-transport-for-universal-sampling-and-generative-artifici"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Generative artificial intelligence requires samples drawn from complex, high-dimensional probability distributions.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-learning-privately-from-graphs-privacy-amplification-via-structured-subs",
+    "statement": "Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate predictions, models must aggregate information across neighborhoods of multiple nodes, but this aggregation allows private features and relations to propagate throughout the graph.",
+    "source_ids": [
+      "src-learning-privately-from-graphs-privacy-amplification-via-structured-subs"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate predictions, models must aggregate information across neighborhoods of multiple nodes, but this aggregation allows private features and relations to propagate throughout the graph.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-learning-privately-from-graphs-privacy-amplification-via-structured-subs-2",
+    "statement": "We address this gap by studying privacy amplification under structured subsampling schemes, which combine neighborhood sampling and random edge-dropping to limit per-node contributions and thus amplify privacy guarantees.",
+    "source_ids": [
+      "src-learning-privately-from-graphs-privacy-amplification-via-structured-subs"
+    ],
+    "text_anchor": "abstract, sentence 3: \"We address this gap by studying privacy amplification under structured subsampling schemes, which combine neighborhood sampling and random edge-dropping to limit per-node contributions and thus amplify privacy guarantees.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-learning-privately-from-graphs-privacy-amplification-via-structured-subs-3",
+    "statement": "By characterizing the privacy loss of our mechanism under composition of multiple training steps, we enable the use of arbitrary graph learning architectures for privacy-preserving learning on graphs while attaining state-of-the-art performance in graph learning tasks.",
+    "source_ids": [
+      "src-learning-privately-from-graphs-privacy-amplification-via-structured-subs"
+    ],
+    "text_anchor": "abstract, sentence 4: \"By characterizing the privacy loss of our mechanism under composition of multiple training steps, we enable the use of arbitrary graph learning architectures for privacy-preserving learning on graphs while attaining state-of-the-art performance in graph learning tasks.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-exploring-rwandan-secondary-school-students-experiences-and-perceptions",
+    "statement": "The study suggests that the educational value students attribute to generative AI depends on how they engage with, question, and verify its outputs.",
+    "source_ids": [
+      "src-exploring-rwandan-secondary-school-students-experiences-and-perceptions"
+    ],
+    "text_anchor": "abstract, sentence 9: \"The study suggests that the educational value students attribute to generative AI depends on how they engage with, question, and verify its outputs.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-exploring-rwandan-secondary-school-students-experiences-and-perceptions-2",
+    "statement": "Generative artificial intelligence (AI) tools are increasingly used by students to obtain explanations, solve mathematical problems, check answers, and prepare for assessments.",
+    "source_ids": [
+      "src-exploring-rwandan-secondary-school-students-experiences-and-perceptions"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Generative artificial intelligence (AI) tools are increasingly used by students to obtain explanations, solve mathematical problems, check answers, and prepare for assessments.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-exploring-rwandan-secondary-school-students-experiences-and-perceptions-3",
+    "statement": "Participants described using generative AI to obtain explanations of difficult concepts (11/13), solve mathematical problems (10/13), and check answers (8/13).",
+    "source_ids": [
+      "src-exploring-rwandan-secondary-school-students-experiences-and-perceptions"
+    ],
+    "text_anchor": "abstract, sentence 5: \"Participants described using generative AI to obtain explanations of difficult concepts (11/13), solve mathematical problems (10/13), and check answers (8/13).\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-deep-learning-goes-to-school-toward-a-relational-understanding-of-ai-in",
+    "statement": "In Applied AI, or \u2018machine learning\u2019, methods such as neural networks are used to train computers to perform tasks without human intervention.",
+    "source_ids": [
+      "src-deep-learning-goes-to-school-toward-a-relational-understanding-of-ai-in"
+    ],
+    "text_anchor": "abstract, sentence 1: \"In Applied AI, or \u2018machine learning\u2019, methods such as neural networks are used to train computers to perform tasks without human intervention.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-schooled-into-silence-the-death-of-thinking-in-indian-education-abstract",
+    "statement": "Drawing on thinkers such as Matthew Lipman, Paulo Freire, and Gert Biesta, the paper approaches critical thinking as more than a cognitive skill.",
+    "source_ids": [
+      "src-schooled-into-silence-the-death-of-thinking-in-indian-education"
+    ],
+    "text_anchor": "abstract, sentence 7: \"Drawing on thinkers such as Matthew Lipman, Paulo Freire, and Gert Biesta, the paper approaches critical thinking as more than a cognitive skill.\"",
+    "context": "Auto-extracted candidate; matched topics: critical thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-schooled-into-silence-the-death-of-thinking-in-indian-education-abstract-2",
+    "statement": "There is also a concern about how terms like \u201ccritical thinking\u201d have been superficially adopted in national frameworks, such as the NCERT Learning Outcomes, without a genuine shift in pedagogic intent.",
+    "source_ids": [
+      "src-schooled-into-silence-the-death-of-thinking-in-indian-education"
+    ],
+    "text_anchor": "abstract, sentence 9: \"There is also a concern about how terms like \u201ccritical thinking\u201d have been superficially adopted in national frameworks, such as the NCERT Learning Outcomes, without a genuine shift in pedagogic intent.\"",
+    "context": "Auto-extracted candidate; matched topics: critical thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-schooled-into-silence-the-death-of-thinking-in-indian-education-abstract-3",
+    "statement": "This tokenism, coupled with the systematic marginalisation of the humanities and philosophical inquiry, has gradually eroded students\u2019 capacity for ethical reflection and civic engagement.",
+    "source_ids": [
+      "src-schooled-into-silence-the-death-of-thinking-in-indian-education"
+    ],
+    "text_anchor": "abstract, sentence 10: \"This tokenism, coupled with the systematic marginalisation of the humanities and philosophical inquiry, has gradually eroded students\u2019 capacity for ethical reflection and civic engagement.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-innovating-critical-thinking-and-digital-literacy-in-post-truth-educatio",
+    "statement": "The results reveal that digital literacy in education is still predominantly understood in its technical dimension, while its evaluative and ethical aspects are often overlooked.",
+    "source_ids": [
+      "src-innovating-critical-thinking-and-digital-literacy-in-post-truth-educatio"
+    ],
+    "text_anchor": "abstract, sentence 6: \"The results reveal that digital literacy in education is still predominantly understood in its technical dimension, while its evaluative and ethical aspects are often overlooked.\"",
+    "context": "Auto-extracted candidate; matched topics: digital competence, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-innovating-critical-thinking-and-digital-literacy-in-post-truth-educatio-2",
+    "statement": "This phenomenon requires the education system to adapt by strengthening students\u2019 competencies in digital literacy and critical thinking.",
+    "source_ids": [
+      "src-innovating-critical-thinking-and-digital-literacy-in-post-truth-educatio"
+    ],
+    "text_anchor": "abstract, sentence 2: \"This phenomenon requires the education system to adapt by strengthening students\u2019 competencies in digital literacy and critical thinking.\"",
+    "context": "Auto-extracted candidate; matched topics: critical thinking, digital competence. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-innovating-critical-thinking-and-digital-literacy-in-post-truth-educatio-3",
+    "statement": "This study produces an integrative conceptual model that combines digital literacy, critical thinking, and epistemic awareness as an innovative strategy for post-truth education.",
+    "source_ids": [
+      "src-innovating-critical-thinking-and-digital-literacy-in-post-truth-educatio"
+    ],
+    "text_anchor": "abstract, sentence 8: \"This study produces an integrative conceptual model that combines digital literacy, critical thinking, and epistemic awareness as an innovative strategy for post-truth education.\"",
+    "context": "Auto-extracted candidate; matched topics: critical thinking, digital competence. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-developing-professional-digital-competence-in-norwegian-teacher-educatio",
+    "statement": "Our findings show that professional digital competence in teacher education is diverse and multifaceted.",
+    "source_ids": [
+      "src-developing-professional-digital-competence-in-norwegian-teacher-educatio"
+    ],
+    "text_anchor": "abstract, sentence 11: \"Our findings show that professional digital competence in teacher education is diverse and multifaceted.\"",
+    "context": "Auto-extracted candidate; matched topics: digital competence. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-developing-professional-digital-competence-in-norwegian-teacher-educatio-2",
+    "statement": "Researchers are increasingly examining the concept of teachers\u2019 digital competence and how teacher education supports student teachers\u2019 acquisition of digital skills for future employability.",
+    "source_ids": [
+      "src-developing-professional-digital-competence-in-norwegian-teacher-educatio"
+    ],
+    "text_anchor": "abstract, sentence 4: \"Researchers are increasingly examining the concept of teachers\u2019 digital competence and how teacher education supports student teachers\u2019 acquisition of digital skills for future employability.\"",
+    "context": "Auto-extracted candidate; matched topics: digital competence. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-developing-professional-digital-competence-in-norwegian-teacher-educatio-3",
+    "statement": "In Nordic countries like Norway, the term Professional Digital Competence (PDC) frames a teacher\u2019s essential knowledge for using digital technology in teaching and learning.",
+    "source_ids": [
+      "src-developing-professional-digital-competence-in-norwegian-teacher-educatio"
+    ],
+    "text_anchor": "abstract, sentence 5: \"In Nordic countries like Norway, the term Professional Digital Competence (PDC) frames a teacher\u2019s essential knowledge for using digital technology in teaching and learning.\"",
+    "context": "Auto-extracted candidate; matched topics: digital competence. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-effects-of-adolescents-motivations-for-using-generative-ai-on-ai-lit",
+    "statement": "This suggests that AI literacy education for adolescents should focus on learning designs that stimulate interest and curiosity, as well as education on the critical and ethical use of AI.",
+    "source_ids": [
+      "src-the-effects-of-adolescents-motivations-for-using-generative-ai-on-ai-lit"
+    ],
+    "text_anchor": "abstract, sentence 5: \"This suggests that AI literacy education for adolescents should focus on learning designs that stimulate interest and curiosity, as well as education on the critical and ethical use of AI.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-effects-of-adolescents-motivations-for-using-generative-ai-on-ai-lit-2",
+    "statement": "In particular, school education experiences significantly mediated the relationship between extrinsic motivation and critical thinking and ethical competencies.",
+    "source_ids": [
+      "src-the-effects-of-adolescents-motivations-for-using-generative-ai-on-ai-lit"
+    ],
+    "text_anchor": "abstract, sentence 4: \"In particular, school education experiences significantly mediated the relationship between extrinsic motivation and critical thinking and ethical competencies.\"",
+    "context": "Auto-extracted candidate; matched topics: critical thinking, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-effects-of-adolescents-motivations-for-using-generative-ai-on-ai-lit-3",
+    "statement": "This study analyzed the impact of adolescents\u2019 motivations for using generative AI on their AI literacy, as well as the mediating effect of their school education experiences, using data from the \u201cSurvey on Adolescents\u2019 Use of Generative AI\u201d conducted by the Korea Institute of Youth Policy.",
+    "source_ids": [
+      "src-the-effects-of-adolescents-motivations-for-using-generative-ai-on-ai-lit"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This study analyzed the impact of adolescents\u2019 motivations for using generative AI on their AI literacy, as well as the mediating effect of their school education experiences, using data from the \u201cSurvey on Adolescents\u2019 Use of Generative AI\u201d conducted by the Korea Institute of Youth Policy.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-implementation-and-evaluation-of-an-interprofessional-education-workshop",
+    "statement": "Context While adaptability and resilience have been identified as important skills for athletic trainers and other health care professionals, few formal methods for increasing competence in these constructs have been described.",
+    "source_ids": [
+      "src-implementation-and-evaluation-of-an-interprofessional-education-workshop"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Context While adaptability and resilience have been identified as important skills for athletic trainers and other health care professionals, few formal methods for increasing competence in these constructs have been described.\"",
+    "context": "Auto-extracted candidate; matched topics: resilience. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-implementation-and-evaluation-of-an-interprofessional-education-workshop-2",
+    "statement": "Objective To overview an IPE program designed to enhance adaptability and resilience skills in preservice health care professionals.",
+    "source_ids": [
+      "src-implementation-and-evaluation-of-an-interprofessional-education-workshop"
+    ],
+    "text_anchor": "abstract, sentence 3: \"Objective To overview an IPE program designed to enhance adaptability and resilience skills in preservice health care professionals.\"",
+    "context": "Auto-extracted candidate; matched topics: resilience. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-implementation-and-evaluation-of-an-interprofessional-education-workshop-3",
+    "statement": "Description An IPE workshop designed to introduce and develop adaptability and resilience in preprofessional health care workers.",
+    "source_ids": [
+      "src-implementation-and-evaluation-of-an-interprofessional-education-workshop"
+    ],
+    "text_anchor": "abstract, sentence 7: \"Description An IPE workshop designed to introduce and develop adaptability and resilience in preprofessional health care workers.\"",
+    "context": "Auto-extracted candidate; matched topics: resilience. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-effects-of-teacher-training-in-systems-thinking-on-biology-students-an-i",
+    "statement": "Systems thinking provides many advantages in solving complex scientific, economic and sociocultural problems in the field of education for sustainable development.",
+    "source_ids": [
+      "src-effects-of-teacher-training-in-systems-thinking-on-biology-students-an-i"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Systems thinking provides many advantages in solving complex scientific, economic and sociocultural problems in the field of education for sustainable development.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-effects-of-teacher-training-in-systems-thinking-on-biology-students-an-i-2",
+    "statement": "Various studies have shown that systems thinking can be promoted in students at all levels of school education.",
+    "source_ids": [
+      "src-effects-of-teacher-training-in-systems-thinking-on-biology-students-an-i"
+    ],
+    "text_anchor": "abstract, sentence 2: \"Various studies have shown that systems thinking can be promoted in students at all levels of school education.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-effects-of-teacher-training-in-systems-thinking-on-biology-students-an-i-3",
+    "statement": "On the basis of the finding that content knowledge (CK) and pedagogical content knowledge (PCK) are an essential aspect of any type of training, we investigated in a teacher training program the effects of varying amounts of CK and PCK to the ability of biology teachers to foster systems thinking in students.",
+    "source_ids": [
+      "src-effects-of-teacher-training-in-systems-thinking-on-biology-students-an-i"
+    ],
+    "text_anchor": "abstract, sentence 5: \"On the basis of the finding that content knowledge (CK) and pedagogical content knowledge (PCK) are an essential aspect of any type of training, we investigated in a teacher training program the effects of varying amounts of CK and PCK to the ability of biology teachers to foster systems thinking in students.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-empowering-preservice-teachers-ai-literacy-current-understanding-influen",
+    "statement": "The findings also underscored the importance of hands-on, practical training and in-person collaborative learning for enhancing pre-service teachers' AI literacy.",
+    "source_ids": [
+      "src-empowering-preservice-teachers-ai-literacy-current-understanding-influen"
+    ],
+    "text_anchor": "abstract, sentence 10: \"The findings also underscored the importance of hands-on, practical training and in-person collaborative learning for enhancing pre-service teachers' AI literacy.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy, collaboration. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-empowering-preservice-teachers-ai-literacy-current-understanding-influen-2",
+    "statement": "Artificial Intelligence (AI) holds significant potential in transforming future educational practices by enhancing teaching and learning.",
+    "source_ids": [
+      "src-empowering-preservice-teachers-ai-literacy-current-understanding-influen"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Artificial Intelligence (AI) holds significant potential in transforming future educational practices by enhancing teaching and learning.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-empowering-preservice-teachers-ai-literacy-current-understanding-influen-3",
+    "statement": "The analytical results revealed a significant gap in understanding levels of AI mechanisms among pre-service teachers and highlighted its positive associations with their engagement, perceptions and ethical considerations of AI in educational settings.",
+    "source_ids": [
+      "src-empowering-preservice-teachers-ai-literacy-current-understanding-influen"
+    ],
+    "text_anchor": "abstract, sentence 9: \"The analytical results revealed a significant gap in understanding levels of AI mechanisms among pre-service teachers and highlighted its positive associations with their engagement, perceptions and ethical considerations of AI in educational settings.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-effect-of-self-regulated-learning-modules-on-academic-procrastinatio",
+    "statement": "The results demonstrate a significant simultaneous effect of self-regulated learning modules on academic procrastination and critical thinking skills among PGSD students at UNS, with a significance value (Sig.) in the Multivariate Test of 0.000, which is less than 0.05.",
+    "source_ids": [
+      "src-the-effect-of-self-regulated-learning-modules-on-academic-procrastinatio"
+    ],
+    "text_anchor": "abstract, sentence 9: \"The results demonstrate a significant simultaneous effect of self-regulated learning modules on academic procrastination and critical thinking skills among PGSD students at UNS, with a significance value (Sig.) in the Multivariate Test of 0.000, which is less than 0.05.\"",
+    "context": "Auto-extracted candidate; matched topics: critical thinking, self-regulation. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-effect-of-self-regulated-learning-modules-on-academic-procrastinatio-2",
+    "statement": "These research findings can positively impact students by enhancing their understanding and application of self-regulation in learning\u2014a crucial skill to develop.",
+    "source_ids": [
+      "src-the-effect-of-self-regulated-learning-modules-on-academic-procrastinatio"
+    ],
+    "text_anchor": "abstract, sentence 10: \"These research findings can positively impact students by enhancing their understanding and application of self-regulation in learning\u2014a crucial skill to develop.\"",
+    "context": "Auto-extracted candidate; matched topics: self-regulation. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-effect-of-self-regulated-learning-modules-on-academic-procrastinatio-3",
+    "statement": "This research aims to determine the effect of the self-regulated learning module on academic procrastination and critical thinking abilities among college students in the PGSD (Primary School Teacher Education) program at Universitas Sebelas Maret (UNS).",
+    "source_ids": [
+      "src-the-effect-of-self-regulated-learning-modules-on-academic-procrastinatio"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This research aims to determine the effect of the self-regulated learning module on academic procrastination and critical thinking abilities among college students in the PGSD (Primary School Teacher Education) program at Universitas Sebelas Maret (UNS).\"",
+    "context": "Auto-extracted candidate; matched topics: critical thinking, self-regulation. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-self-regulated-learning-of-junior-high-school-students-through-blended-l",
+    "statement": "This research is a descriptive study with mixed methods that describe students' self-regulated learning through blended learning based on the PMRI approach.In this study, a pretest and posttest were conducted in the form questionnaire to know the category of student self-regulated learning.The research subjects in this study were 35 students of SMP Negeri 40 Palembang in class VII.11.The research phase procedure consists of three stages: the preparation stage, the implementation stage, and the data analysis stage.Data collection techniques in this study were questionnaires, observations, and interviews.Questionnaire data were analyzed using a Likert scale.At the same time, observation and interview data would be analyzed qualitatively by describing the emergence of indicators of self-regulated learning.The study results indicate that blended learning based on the Indonesian Realistic Mathematics Education (PMRI) approach has contributed to students' selfregulated learning, with the average student being categorized as good.The percentage increase when students studied through PMRI-based blended learning.This indicator Showing activeness in learning has increased by 7.69%.Manage mind by themself indicator rose 1.72%.The indicator of managing behavior by themself rose by 3.12%.Indicators that prioritize a responsible attitude rose by 5.81%.Furthermore, the indicator of manages everything by themself by 3.43%.This shows that blended learning based on the PMRI approach has a role in student self-regulated learning.",
+    "source_ids": [
+      "src-self-regulated-learning-of-junior-high-school-students-through-blended-l"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This research is a descriptive study with mixed methods that describe students' self-regulated learning through blended learning based on the PMRI approach.In this study, a pretest and posttest were conducted in the form questionnaire to know the category of student self-regulated learning.The research subjects in this study were 35 students of SMP Negeri 40 Palembang in class VII.11.The research phase procedure consists of three stages: the preparation stage, the implementation stage, and the data analysis stage.Data collection techniques in this study were questionnaires, observations, and interviews.Questionnaire data were analyzed using a Likert scale.At the same time, observation and interview data would be analyzed qualitatively by describing the emergence of indicators of self-regulated learning.The study results indicate that blended learning based on the Indonesian Realistic Mathematics Education (PMRI) approach has contributed to students' selfregulated learning, with the average student being categorized as good.The percentage increase when students studied through PMRI-based blended learning.This indicator Showing activeness in learning has increased by 7.69%.Manage mind by themself indicator rose 1.72%.The indicator of managing behavior by themself rose by 3.12%.Indicators that prioritize a responsible attitude rose by 5.81%.Furthermore, the indicator of manages everything by themself by 3.43%.This shows that blended learning based on the PMRI approach has a role in student self-regulated learning.\"",
+    "context": "Auto-extracted candidate; matched topics: self-regulation. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-academic-mindfulness-self-regulated-learning-and-school-engagement-as-pr",
+    "statement": "Findings showed that mindfulness (B =.598, Boot 95% CI: .315, .937), self-regulation (B =.528, Boot 95% CI: .056, 2.177), and school engagement are significant predictors of academic resilience.",
+    "source_ids": [
+      "src-academic-mindfulness-self-regulated-learning-and-school-engagement-as-pr"
+    ],
+    "text_anchor": "abstract, sentence 6: \"Findings showed that mindfulness (B =.598, Boot 95% CI: .315, .937), self-regulation (B =.528, Boot 95% CI: .056, 2.177), and school engagement are significant predictors of academic resilience.\"",
+    "context": "Auto-extracted candidate; matched topics: self-regulation, resilience. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-academic-mindfulness-self-regulated-learning-and-school-engagement-as-pr-2",
+    "statement": "Abstract In every learning environment, several factors such as mindfulness, self-regulation, school engagement, and resilience may compel students to move beyond their limits to sustain learning and improve their academic performance.",
+    "source_ids": [
+      "src-academic-mindfulness-self-regulated-learning-and-school-engagement-as-pr"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Abstract In every learning environment, several factors such as mindfulness, self-regulation, school engagement, and resilience may compel students to move beyond their limits to sustain learning and improve their academic performance.\"",
+    "context": "Auto-extracted candidate; matched topics: self-regulation, resilience. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-academic-mindfulness-self-regulated-learning-and-school-engagement-as-pr-3",
+    "statement": "The study, therefore, investigated the predictive roles of academic mindfulness, self-regulated learning, and school engagement on academic resilience.",
+    "source_ids": [
+      "src-academic-mindfulness-self-regulated-learning-and-school-engagement-as-pr"
+    ],
+    "text_anchor": "abstract, sentence 2: \"The study, therefore, investigated the predictive roles of academic mindfulness, self-regulated learning, and school engagement on academic resilience.\"",
+    "context": "Auto-extracted candidate; matched topics: self-regulation, resilience. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null
   }
 ]
