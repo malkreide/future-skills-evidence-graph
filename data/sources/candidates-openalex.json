@@ -15286,5 +15286,254 @@
     "reviewed_at": null,
     "relevance_score": 0.9,
     "audience": "educator"
+  },
+  {
+    "id": "src-exploring-rwandan-secondary-school-students-experiences-and-perceptions",
+    "title": "Exploring Rwandan Secondary School Students\u2019 Experiences and Perceptions of Generative AI in Mathematics Learning",
+    "authors": [
+      "Joel Sindikubwabo",
+      "Onesme Niyibizi"
+    ],
+    "year": 2026,
+    "doi": "10.58197/c12k6x11",
+    "url": "https://openalex.org/W7240551115",
+    "openalex_id": "https://openalex.org/W7240551115",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "OpenAlex",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Generative artificial intelligence (AI) tools are increasingly used by students to obtain explanations, solve mathematical problems, check answers, and prepare for assessments. This qualitative case study explored how 13 Senior 3 (S3) students in one Rwandan secondary school experienced and perceived the use of generative AI in mathematics learning. Purposive sampling was used to recruit students who had prior experience using generative AI for mathematics-related activities, and data were collected through individual semi-structured interviews. The interview accounts were analysed thematically to identify patterns in students\u2019 reported uses, perceived benefits, and concerns. Participants described using generative AI to obtain explanations of difficult concepts (11/13), solve mathematical problems (10/13), and check answers (8/13). Twelve participants perceived multiple explanations, examples, and step-by-step responses as helpful for their understanding; ten perceived the tools as useful for preparing for mathematics assessments. These findings represent students\u2019 reported perceptions and experiences, not measured gains in conceptual understanding or academic performance: the study did not administer achievement tests or independently assess learning outcomes. Participants also described risks involving inaccurate responses, copying, overreliance, and reduced independent reasoning. The study suggests that the educational value students attribute to generative AI depends on how they engage with, question, and verify its outputs. It recommends that mathematics teachers support students\u2019 AI literacy.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-deep-learning-goes-to-school-toward-a-relational-understanding-of-ai-in",
+    "title": "Deep learning goes to school: toward a relational understanding of AI in education",
+    "authors": [
+      "Carlo Perrotta",
+      "Neil Selwyn"
+    ],
+    "year": 2019,
+    "doi": "10.1080/17439884.2020.1686017",
+    "url": "https://openalex.org/W2986670104",
+    "openalex_id": "https://openalex.org/W2986670104",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Learning Media and Technology",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "In Applied AI, or \u2018machine learning\u2019, methods such as neural networks are used to train computers to perform tasks without human intervention. In this article, we question the applicability of these methods to education. In particular, we consider a case of recent attempts from data scientists to add AI elements to a handful of online learning environments, such as Khan Academy and the ASSISTments intelligent tutoring system. Drawing on Science and Technology Studies (STS), we provide a detailed examination of the scholarly work carried out by several data scientists around the use of \u2018deep learning\u2019 to predict aspects of educational performance. This approach draws attention to relations between various (problematic) units of analysis: flawed data, partially incomprehensible computational methods, narrow forms of educational\u2019 knowledge baked into the online environments, and a reductionist discourse of data science with evident economic ramifications. These relations can be framed ethnographically as a \u2018controversy\u2019 that casts doubts on AI as an objective scientific endeavour, whilst illuminating the confusions, the disagreements and the economic interests that surround its implementations.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-schooled-into-silence-the-death-of-thinking-in-indian-education",
+    "title": "Schooled into Silence: The Death of Thinking in Indian Education",
+    "authors": [
+      "Akanksha Singh",
+      "Harshvardhan Rai"
+    ],
+    "year": 2025,
+    "doi": "10.36948/ijfmr.2025.v07i04.52651",
+    "url": "https://openalex.org/W4412870877",
+    "openalex_id": "https://openalex.org/W4412870877",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "International Journal For Multidisciplinary Research",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-sa",
+    "abstract": "This paper grapples with a quietly persistent problem in the Indian education system: a deep-rooted crisis of thinking. It traces how historical legacies, conventional institutional structures, and dominant ideological frameworks have together fostered a pedagogy that values silence over introspection. Even as policy documents like the National Education Policy 2020 speak the language of reform and progressive learning, the reality in many Indian classrooms remains largely unchanged. Memorisation continues to overshadow reflection; conformity is rewarded more than curiosity, and debate is often equated with being disrespectful. The core argument here is that the crisis is not just curricular. It stems from deeper epistemological assumptions\u2014the ways in which learning itself is conceived, structured, and then analysed. Drawing on thinkers such as Matthew Lipman, Paulo Freire, and Gert Biesta, the paper approaches critical thinking as more than a cognitive skill. It is understood as a reflective, dialogic, and ethically grounded mode of engagement\u2014qualities that are often sidelined in a system driven by outcomes, metrics, and examination success. There is also a concern about how terms like \u201ccritical thinking\u201d have been superficially adopted in national frameworks, such as the NCERT Learning Outcomes, without a genuine shift in pedagogic intent. This tokenism, coupled with the systematic marginalisation of the humanities and philosophical inquiry, has gradually eroded students\u2019 capacity for ethical reflection and civic engagement. What the current moment demands, the paper suggests, is not another layer of reform, but a more foundational rethinking of education itself. This means moving away from a delivery-oriented, standardised model toward one that places inquiry, dialogue, and philosophical contemplation at its core. In a society as plural and contested as India, the cultivation of the capacity to question, to imagine otherwise, and to hold space for dissent is not optional. It is essential\u2014not only for learners to grow, but for democracy to endure.",
+    "topics": [
+      "critical thinking",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-innovating-critical-thinking-and-digital-literacy-in-post-truth-educatio",
+    "title": "Innovating Critical Thinking and Digital Literacy in Post-Truth Education",
+    "authors": [
+      "Elok Aini Sulthon",
+      "Rohmatul Ummah",
+      "Khusnul Khovia",
+      "Siti Shofiyah",
+      "Choiron Firmansyah"
+    ],
+    "year": 2025,
+    "doi": "10.65678/jetech.v1i3.260",
+    "url": "https://openalex.org/W7219583950",
+    "openalex_id": "https://openalex.org/W7219583950",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "JETech: Journal of Education and Technology",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-sa",
+    "abstract": "The post-truth era is characterized by the blurring of boundaries between facts and opinions and the increasing spread of misinformation that shapes how individuals perceive and process knowledge, including within educational settings. This phenomenon requires the education system to adapt by strengthening students\u2019 competencies in digital literacy and critical thinking. This study aims to analyze the integration of digital literacy and critical thinking skills within the context of post-truth education and to propose an innovative conceptual model relevant to 21st-century learning. The research employs a Systematic Literature Review (SLR) approach to examine and synthesize academic findings from international and national journals indexed in Scopus, Web of Science, and Sinta, focusing on publications from 2015 to 2025. From a total of 326 identified articles, 40 met the inclusion criteria and were analyzed through content analysis and thematic synthesis. The results reveal that digital literacy in education is still predominantly understood in its technical dimension, while its evaluative and ethical aspects are often overlooked. Similarly, the development of critical thinking remains confined to traditional cognitive frameworks, with limited attention to digital and epistemic dimensions. This study produces an integrative conceptual model that combines digital literacy, critical thinking, and epistemic awareness as an innovative strategy for post-truth education. The findings support both theoretical enrichment and practical implementation, providing educators with a reflective and adaptive pedagogical framework to build epistemically resilient learners in the digital age.",
+    "topics": [
+      "critical thinking",
+      "digital competence",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 1.0,
+    "audience": "educator"
+  },
+  {
+    "id": "src-developing-professional-digital-competence-in-norwegian-teacher-educatio",
+    "title": "Developing professional digital competence in Norwegian teacher education: a scoping review",
+    "authors": [
+      "Sigrun Lindaas Norhagen",
+      "Rune Johan Krumsvik",
+      "Fredrik M\u00f8rk R\u00f8kenes"
+    ],
+    "year": 2024,
+    "doi": "10.3389/feduc.2024.1363529",
+    "url": "https://openalex.org/W4394753014",
+    "openalex_id": "https://openalex.org/W4394753014",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Frontiers in Education",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "The widespread use of educational technology in schools compels teachers to seamlessly integrate technology while developing students\u2019 digital competence. As educational technology continually evolves, digital competence becomes a dynamic target. Thus, teacher education must effectively prepare student teachers to teach effectively with technology. Researchers are increasingly examining the concept of teachers\u2019 digital competence and how teacher education supports student teachers\u2019 acquisition of digital skills for future employability. In Nordic countries like Norway, the term Professional Digital Competence (PDC) frames a teacher\u2019s essential knowledge for using digital technology in teaching and learning. Despite this focus, there\u2019s limited understanding of how Norwegian teacher education fosters PDC. This scoping review investigates current research on PDC and its implementation within Norwegian teacher education. Findings from numerical and thematic analysis offer insights into the prevalent types of PDC research. Thirty-four peer-reviewed papers were identified and coded along three dimensions: (1) theoretical perspectives, (2) research questions and methods, and (3) application and implementation. The review reveals a predominant focus on student and teacher educator perceptions or self-assessments when measuring digital competence. Our findings show that professional digital competence in teacher education is diverse and multifaceted. However, there are gaps in the current state of knowledge. To address this, we propose a definition and a framework to guide teacher educators. Future research should broaden participant profiles and involve a more diverse group of educators.",
+    "topics": [
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-the-effects-of-adolescents-motivations-for-using-generative-ai-on-ai-lit",
+    "title": "The Effects of Adolescents\u2019 Motivations for Using Generative AI on AI Literacy: Focusing on the Mediating Effect of School Educational Experience",
+    "authors": [
+      "Min-A Choe",
+      "Seung-Hyun Kim"
+    ],
+    "year": 2026,
+    "doi": "10.32431/kace.2026.29.10.006",
+    "url": "https://openalex.org/W7226028397",
+    "openalex_id": "https://openalex.org/W7226028397",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "The Journal of Korean Association of Computer Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This study analyzed the impact of adolescents\u2019 motivations for using generative AI on their AI literacy, as well as the mediating effect of their school education experiences, using data from the \u201cSurvey on Adolescents\u2019 Use of Generative AI\u201d conducted by the Korea Institute of Youth Policy. Exploratory factor analysis, confirmatory factor analysis, correlation analysis, and bootstrap testing using Hayes\u2019 PROCESS Macro Model 4 were conducted on a sample of 3,185 middle and high school students with experience using generative AI. The results showed that intrinsic motivation positively predicted AI literacy sub-competencies, and school education experiences significantly mediated the relationship between both intrinsic and extrinsic motivation and AI literacy. In particular, school education experiences significantly mediated the relationship between extrinsic motivation and critical thinking and ethical competencies. This suggests that AI literacy education for adolescents should focus on learning designs that stimulate interest and curiosity, as well as education on the critical and ethical use of AI.",
+    "topics": [
+      "ai literacy",
+      "critical thinking",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "learner"
+  },
+  {
+    "id": "src-implementation-and-evaluation-of-an-interprofessional-education-workshop",
+    "title": "Implementation and Evaluation of an Interprofessional Education Workshop to Enhance Health Care Student Resilience and Adaptability",
+    "authors": [
+      "Eric Martin",
+      "Janelle L. Handlos",
+      "Genevieve Ludwig"
+    ],
+    "year": 2023,
+    "doi": "10.4085/1947-380x-22-038",
+    "url": "https://openalex.org/W4382132809",
+    "openalex_id": "https://openalex.org/W4382132809",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Athletic Training Education Journal",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Context While adaptability and resilience have been identified as important skills for athletic trainers and other health care professionals, few formal methods for increasing competence in these constructs have been described. Using an interprofessional education (IPE) experience to explore these topics provides participants with a greater understanding of their role in collaborative health care settings and appreciation for the importance of adaptability and resilience across health care professions. Objective To overview an IPE program designed to enhance adaptability and resilience skills in preservice health care professionals. Background Health care workers face several challenges inherent to their positions including long hours accompanied by low pay which, if not appropriately managed, can lead to a wide range of negative outcomes including decreased patient care and withdrawal from the profession. To combat these negative consequences, educators could incorporate a skill-building curriculum focused on coping within a high-stress environment. Interprofessional education has demonstrated the potential to prepare health care workers to work collaboratively to enhance patient care, making it an ideal model for approaching these topics that affect all helping professions. Description An IPE workshop designed to introduce and develop adaptability and resilience in preprofessional health care workers. Clinical Advantage(s) Use of an IPE workshop allowed participants to develop adaptability and resilience skills in a case-based program with individuals from a variety of backgrounds. Guided group discussions ensured sharing of perspectives, leading to increased understanding of the roles of other health care professionals and appreciation for the diverse perceptions of and approaches to change and challenge in collaborative settings. Conclusion(s) This IPE workshop achieved the goals of enhancing adaptability and resilience among participants and allowed for increased understanding of the roles and responsibilities of other health care professionals, the value of IPE communications, and the benefits of shared decision making.",
+    "topics": [
+      "collaboration",
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
+  },
+  {
+    "id": "src-effects-of-teacher-training-in-systems-thinking-on-biology-students-an-i",
+    "title": "Effects of Teacher Training in Systems Thinking on Biology Students\u2014An Intervention Study",
+    "authors": [
+      "Stefan Streiling",
+      "Christian H\u00f6rsch",
+      "Werner Rie\u00df"
+    ],
+    "year": 2021,
+    "doi": "10.3390/su13147631",
+    "url": "https://openalex.org/W3178559372",
+    "openalex_id": "https://openalex.org/W3178559372",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Sustainability",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Systems thinking provides many advantages in solving complex scientific, economic and sociocultural problems in the field of education for sustainable development. Various studies have shown that systems thinking can be promoted in students at all levels of school education. Previous studies have mainly focused on how to directly develop and support systems thinking in students. The present study focused on biology teachers by investigating the extent that their content knowledge (CK) and pedagogical content knowledge (PCK) augments systems thinking in students attending biology classes. On the basis of the finding that content knowledge (CK) and pedagogical content knowledge (PCK) are an essential aspect of any type of training, we investigated in a teacher training program the effects of varying amounts of CK and PCK to the ability of biology teachers to foster systems thinking in students. Therefore, a quasi-experimental intervention study was implemented in a pre- and posttest control group design. The results revealed that biology teacher training can sufficiently improve systems thinking in biology students and that PCK plays an at least equally important role as CK in promoting systems thinking.",
+    "topics": [
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-empowering-preservice-teachers-ai-literacy-current-understanding-influen",
+    "title": "Empowering preservice teachers\u2019 AI literacy: Current understanding, influential factors, and strategies for improvement",
+    "authors": [
+      "Bo Pei",
+      "Jie Lu",
+      "Xilong Jing"
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.caeai.2025.100406",
+    "url": "https://openalex.org/W4409283902",
+    "openalex_id": "https://openalex.org/W4409283902",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Computers and Education Artificial Intelligence",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Artificial Intelligence (AI) holds significant potential in transforming future educational practices by enhancing teaching and learning. However, its full realization heavily depends on teachers' AI literacy, which significantly influences their engagement levels with AI technologies and their abilities to adopt AI technologies effectively in similar settings. In this study, we conduct a holistic analysis examining pre-service teachers' AI literacy for providing insights about current understanding of AI technologies, perceptions of the applications of AI in education, ethical issues and strategies for effectively enhancing AI literacy. Guided by Bloom's Taxonomy, a comprehensive, layered survey was designed to systematically evaluate pre-service teachers' AI literacy competencies. The Technology Acceptance Model 3 (TAM3) was mapped onto each layer to design questions that identify factors influencing pre-service teachers' AI literacy proficiency. The survey was administered to a sample of 200 pre-service teachers in a large public university. Descriptive analysis and ANOVA were conducted to examine how the influential factors influence AI literacy within and across layers. We also conducted a thematic analysis to identify the most preferred strategies to enhance pre-service teachers' AI literacy. The analytical results revealed a significant gap in understanding levels of AI mechanisms among pre-service teachers and highlighted its positive associations with their engagement, perceptions and ethical considerations of AI in educational settings. The findings also underscored the importance of hands-on, practical training and in-person collaborative learning for enhancing pre-service teachers' AI literacy. Finally, we discussed practical implications regarding implementing training and professional development programs for fostering pre-service teachers' AI literacy.",
+    "topics": [
+      "ai literacy",
+      "collaboration",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
   }
 ]

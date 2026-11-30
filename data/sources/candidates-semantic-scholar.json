@@ -10329,5 +10329,90 @@
     "reviewed_at": null,
     "relevance_score": 0.75,
     "audience": "educator"
+  },
+  {
+    "id": "src-the-effect-of-self-regulated-learning-modules-on-academic-procrastinatio",
+    "title": "The Effect of Self-Regulated Learning Modules on Academic Procrastination and Critical Thinking Skills of Primary School Teacher Education Students of UNS",
+    "authors": [
+      "I. W. Atmojo",
+      "R. Ardiansyah",
+      "Endah Yuliana Lestari"
+    ],
+    "year": 2024,
+    "doi": "10.53400/mimbar-sd.v11i1.61178",
+    "url": "https://www.semanticscholar.org/paper/2a30b871137e399bd1af22f541cfa217476344b0",
+    "openalex_id": null,
+    "semantic_scholar_id": "2a30b871137e399bd1af22f541cfa217476344b0",
+    "eric_id": null,
+    "publisher": "Indonesian Education University Journal Portal (Indonesia University of Education)",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This research aims to determine the effect of the self-regulated learning module on academic procrastination and critical thinking abilities among college students in the PGSD (Primary School Teacher Education) program at Universitas Sebelas Maret (UNS). This study follows an experimental design with a quasi-experimental approach. The research population comprises students enrolled in the PGSD program at UNS, with a sample size of 67 students. The sample group was divided into an experimental class and a control class. The experimental class consisted of 34 students from class 2E, while the control class comprised 33 students from class 2F. Content validity assessment using Aiken\u2019s V confirmed the validity of all research instruments were valid. The reliability of the instruments, as measured by Cronbach\u2019s Alpha coefficient, indicated their reliability, with a coefficient value of 0.833 for the academic procrastination scale and 0.713 for the critical thinking test. The hypothesis testing employed a Manova Test for Multivariate Analysis. The results demonstrate a significant simultaneous effect of self-regulated learning modules on academic procrastination and critical thinking skills among PGSD students at UNS, with a significance value (Sig.) in the Multivariate Test of 0.000, which is less than 0.05. These research findings can positively impact students by enhancing their understanding and application of self-regulation in learning\u2014a crucial skill to develop. Moreover, the outcomes of this experimental research can motivate students to invest more effort in improving the quality of their learning experiences, leading to a reduction in academic procrastination levels and an enhancement of critical thinking skills.",
+    "topics": [
+      "critical thinking",
+      "self-regulation"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "educator"
+  },
+  {
+    "id": "src-self-regulated-learning-of-junior-high-school-students-through-blended-l",
+    "title": "Self-Regulated Learning of Junior High School Students through Blended Learning based on Indonesian Realistic Mathematics Education Approach",
+    "authors": [
+      "Khairani Nasya Anggraini",
+      "N. Sukmaningthias",
+      "Novita Sari",
+      "Z. Nuraeni"
+    ],
+    "year": 2022,
+    "doi": "10.2991/assehr.k.220403.017",
+    "url": "https://www.semanticscholar.org/paper/25b71a5ad74473ee9d1c18f8c78e8791122a0ad2",
+    "openalex_id": null,
+    "semantic_scholar_id": "25b71a5ad74473ee9d1c18f8c78e8791122a0ad2",
+    "eric_id": null,
+    "publisher": "Proceedings of the 2nd National Conference on Mathematics Education 2021 (NaCoME 2021)",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This research is a descriptive study with mixed methods that describe students' self-regulated learning through blended learning based on the PMRI approach.In this study, a pretest and posttest were conducted in the form questionnaire to know the category of student self-regulated learning.The research subjects in this study were 35 students of SMP Negeri 40 Palembang in class VII.11.The research phase procedure consists of three stages: the preparation stage, the implementation stage, and the data analysis stage.Data collection techniques in this study were questionnaires, observations, and interviews.Questionnaire data were analyzed using a Likert scale.At the same time, observation and interview data would be analyzed qualitatively by describing the emergence of indicators of self-regulated learning.The study results indicate that blended learning based on the Indonesian Realistic Mathematics Education (PMRI) approach has contributed to students' selfregulated learning, with the average student being categorized as good.The percentage increase when students studied through PMRI-based blended learning.This indicator Showing activeness in learning has increased by 7.69%.Manage mind by themself indicator rose 1.72%.The indicator of managing behavior by themself rose by 3.12%.Indicators that prioritize a responsible attitude rose by 5.81%.Furthermore, the indicator of manages everything by themself by 3.43%.This shows that blended learning based on the PMRI approach has a role in student self-regulated learning.",
+    "topics": [
+      "self-regulation"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-academic-mindfulness-self-regulated-learning-and-school-engagement-as-pr",
+    "title": "Academic mindfulness, self-regulated learning and school engagement as predictors of academic resilience among high school students in Ghana",
+    "authors": [
+      "Inuusah Mahama",
+      "I. Amoako",
+      "Aliu Nandzo",
+      "P. Eshun"
+    ],
+    "year": 2024,
+    "doi": "10.1080/2331186X.2024.2403282",
+    "url": "https://www.semanticscholar.org/paper/9ffcac02c8427c23d62446369080d9f525c5fbd6",
+    "openalex_id": null,
+    "semantic_scholar_id": "9ffcac02c8427c23d62446369080d9f525c5fbd6",
+    "eric_id": null,
+    "publisher": "Cogent Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Abstract In every learning environment, several factors such as mindfulness, self-regulation, school engagement, and resilience may compel students to move beyond their limits to sustain learning and improve their academic performance. The study, therefore, investigated the predictive roles of academic mindfulness, self-regulated learning, and school engagement on academic resilience. Using the analytical cross-sectional design, a sample of 150 students was drawn from high schools in the Accra Metropolis, Ghana. Data were collected from the sample using the academic mindfulness, self-regulated learning, school engagement, and academic resilience scales. The data analysis was performed using CB-SEM with AMOS. Findings showed that mindfulness (B =.598, Boot 95% CI: .315, .937), self-regulation (B =.528, Boot 95% CI: .056, 2.177), and school engagement are significant predictors of academic resilience. Therefore, relevant stakeholders are encouraged to focus on creating and sustaining resilience among learners through mindful and self-regulated policies and practices.",
+    "topics": [
+      "self-regulation",
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-11-30",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "learner"
   }
 ]
