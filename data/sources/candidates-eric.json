@@ -9235,5 +9235,85 @@
     "reviewed_at": null,
     "relevance_score": 0.45,
     "audience": "educator"
+  },
+  {
+    "id": "src-teaching-truth-in-a-digital-age",
+    "title": "Teaching Truth in a Digital Age",
+    "authors": [
+      "Chelsea Zaliska"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://eric.ed.gov/?id=EJ1525090",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "EJ1525090",
+    "publisher": "BU Journal of Graduate Studies in Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Misinformation and disinformation present growing challenges in education, affecting students' critical thinking and engagement with digital media. This paper examines the factors contributing to the spread of false information, including limited media literacy, reliance on social media, and avoidance of mainstream news. It argues that teachers must receive mandatory education on critical media literacy (CML) as part of licensing and professional development so that they can effectively teach students these skills. It also explores evidence-based strategies for fostering CML in the classroom, such as targeted interventions, digital tools, and approaches that support students' emotional well-being. By equipping educators with CML skills and applying these strategies in classrooms, students will be better prepared to critically evaluate information, resist conspiracy-based thinking, and engage as informed, media-literate members of society.",
+    "topics": [
+      "critical thinking",
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-07",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "educator"
+  },
+  {
+    "id": "src-a-pedagogical-framework-for-k-12-ai-literacy-development-validation-and",
+    "title": "A Pedagogical Framework for K-12 AI Literacy: Development, Validation, and Applications in Teacher Education. Springer Texts in Education",
+    "authors": [
+      "Irina Lyublinskaya",
+      "Xiaoxue Du"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://doi.org/10.1007/978-3-032-23570-1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "ED684088",
+    "publisher": "Springer",
+    "source_type": "book",
+    "license": null,
+    "abstract": "This book draws attention to the unexamined link between building teaching capacity in AI literacy teaching and developing students' essential AI literacy skills. The book provides diverse perspectives on the state of AI literacy education research. It explores essential design principles of literacy curriculum and presents strategies to prepare teachers in developing capacities to design and teach AI-empowered curriculum in order to maximize the impact on student learning. This book is intended to be used by K-12 teachers, teacher educators, university faculty, preservice teachers and professional development providers.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-07",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-fostering-professional-development-of-teachers-through-artificial-intell",
+    "title": "Fostering Professional Development of Teachers through Artificial Intelligence (AI): A Systematic Review",
+    "authors": [
+      "Soumya Ranjan Das",
+      "Madhusudan J. V."
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://doi.org/10.26634/jet.22.4.837",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "EJ1525140",
+    "publisher": "Journal of Educational Technology",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Considering the growing use of AI in education and lack of systematic analysis, this study aims to examine its role in teachers' professional development (PD). A systematic literature review method was applied, and 35 studies from 2020 to 2025 were selected from different databases for a comprehensive analysis. The findings indicate that teachers use AI technologies for generating instructional materials, planning lessons, conducting assessments, developing curriculum ideas, and supporting research activities. Teachers also reported several benefits from using AI, including personalised learning, time saving, enhanced engagement and motivation, improved teaching methods, as well as the development of creative and critical thinking. On the other hand, challenges such as extreme reliance on AI, insufficient technological infrastructure, inadequate AI literacy, ethical concerns, and the potential decline in creative and critical thinking have emerged in the context of teachers' PD. The findings suggest that successful use of AI in teachers' PD depends on enhancing AI literacy, ensuring access to technological resources, and addressing ethical concerns.",
+    "topics": [
+      "ai literacy",
+      "critical thinking",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-07",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
   }
 ]
