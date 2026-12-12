@@ -10,6 +10,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from common import ROOT, load_records, write_json
+from market_signals import signal_layer
 from review_funnel import review_funnel
 from score_context import quality_vs_breadth_note, score_contexts
 from score_evidence import reviewed_claim_scores
@@ -70,8 +71,9 @@ def build_index() -> dict[str, object]:
         context = dict(contexts[skill["id"]])
         context["note"] = quality_vs_breadth_note(context)
         skill["score_context"] = context
+    now = datetime.now(UTC).replace(microsecond=0)
     return {
-        "generated_at": datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+        "generated_at": now.isoformat().replace("+00:00", "Z"),
         "sources": _slim(sources, _DROPPED_SOURCE_FIELDS),
         "claims": _slim(claims, _DROPPED_CLAIM_FIELDS),
         "skills": skills,
@@ -79,6 +81,12 @@ def build_index() -> dict[str, object]:
         # Derived like score_context: the dashboard's review funnel needs the
         # stage counts, the records only carry their own status.
         "review_funnel": review_funnel(sources, claims, skills),
+        # Arbeitsmarkt-Signale fuer den zuschaltbaren Korridor im Netzdiagramm.
+        # Ein eigener Block, damit nichts davon in skills/score_context landet:
+        # Signale sind Kontext, keine Evidenz (docs/arbeitsmarkt-signale-methodik.md).
+        "market_signals": signal_layer(
+            load_records("signals"), load_records("signal_crosswalks"), skills, now.year
+        ),
     }
 
 

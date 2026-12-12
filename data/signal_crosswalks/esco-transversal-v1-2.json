@@ -1,0 +1,83 @@
+[
+  {
+    "id": "xw-esco-collaborative-problem-solving-t4-3",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-collaborative-problem-solving",
+    "item_code": "T4.3",
+    "item_label": "Zusammenarbeiten in Teams und Netzwerken",
+    "match": "teilweise",
+    "rationale": "Teamarbeit ist der Kern, das gemeinsame Probleml\u00f6sen ist in ESCO nicht eigens erfasst."
+  },
+  {
+    "id": "xw-esco-self-regulated-learning-t3-4",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-self-regulated-learning",
+    "item_code": "T3.4",
+    "item_label": "Zeigen von Lernbereitschaft",
+    "match": "teilweise",
+    "rationale": "Lernbereitschaft ist ein Teil selbstregulierten Lernens; Planung und \u00dcberwachung des eigenen Lernens fehlen."
+  },
+  {
+    "id": "xw-esco-resilience-adaptability-t3-3",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-resilience-adaptability",
+    "item_code": "T3.3",
+    "item_label": "Aufrechterhalten einer positiven Einstellung",
+    "match": "teilweise",
+    "rationale": "Die ESCO-Gruppe umfasst Umgang mit Stress und Ver\u00e4nderung, also einen Teil von Resilienz."
+  },
+  {
+    "id": "xw-esco-critical-thinking-t2-1",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-critical-thinking",
+    "item_code": "T2.1",
+    "item_label": "Verarbeiten von Informationen, Ideen und Konzepten",
+    "match": "teilweise",
+    "rationale": "Informationen beurteilen und verarbeiten ist ein Teil kritischen Denkens."
+  },
+  {
+    "id": "xw-esco-systems-thinking-t2-1",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-systems-thinking",
+    "item_code": "T2.1",
+    "item_label": "Verarbeiten von Informationen, Ideen und Konzepten",
+    "match": "proxy",
+    "rationale": "Die Gruppe enth\u00e4lt Systemdenken nicht ausdr\u00fccklich; nur als N\u00e4herung."
+  },
+  {
+    "id": "xw-esco-ethical-technology-judgment-t4-5",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-ethical-technology-judgment",
+    "item_code": "T4.5",
+    "item_label": "Befolgen des Kodex f\u00fcr ethisches Verhalten",
+    "match": "proxy",
+    "rationale": "Einen Verhaltenskodex befolgen ist nicht dasselbe wie Technik ethisch beurteilen."
+  },
+  {
+    "id": "xw-esco-creative-problem-solving-t2-4",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-creative-problem-solving",
+    "item_code": "T2.4",
+    "item_label": "Kreatives und innovatives Denken",
+    "match": "direkt",
+    "rationale": "Gleicher Kern: kreatives und innovatives Denken."
+  },
+  {
+    "id": "xw-esco-data-literacy-t1-2",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-data-literacy",
+    "item_code": "T1.2",
+    "item_label": "Arbeiten mit Zahlen und Massen",
+    "match": "teilweise",
+    "rationale": "Umgang mit Zahlen ist ein Teil von Datenkompetenz."
+  },
+  {
+    "id": "xw-esco-digital-media-literacy-t1-3",
+    "taxonomy": "esco-transversal-v1-2",
+    "skill_id": "skill-digital-media-literacy",
+    "item_code": "T1.3",
+    "item_label": "Arbeiten mit digitalen Ger\u00e4ten und Anwendungen",
+    "match": "teilweise",
+    "rationale": "Ger\u00e4te und Anwendungen bedienen deckt die technische Seite ab, nicht die Medienkritik."
+  }
+]

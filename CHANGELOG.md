@@ -12,6 +12,32 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ## [Unreleased]
 
+### Added
+
+- **Netzdiagramm: zuschaltbarer Layer «Arbeitsmarkt-Signale».** Die Kinder
+  von heute wechseln irgendwann in den Beruf; der Layer zeigt neben Evidenz
+  und LP21-Abdeckung, wie unabhängige Arbeitsmarktquellen die Skills
+  gewichten. Standardmässig aus, Schalter über dem Netz (`signale=1` in der
+  URL). Zwei Quellen zum Start: der WEF Future of Jobs Report 2027
+  (Erwartung 2027–2032, Europa, Fig. 3.7) und der Adecco Group Swiss Job
+  Market Index Q1 2026 mit dem Stellenmarkt-Monitor Schweiz der UZH
+  (Beobachtung, Schweizer Stelleninserate 2015–2026, Rangfolge der
+  überfachlichen ESCO-Gruppen). Jede Quelle wird nur in sich gerankt; ein
+  Korridor (min–max) entsteht nur, wo zwei Quellen verschiedener Signalart
+  und verschiedener Herausgeber einen Skill direkt oder teilweise abdecken,
+  gezeichnet pro Speiche statt als Polygon. Näherungen (Proxy) und Ränge
+  unterhalb der publizierten Top 10 zählen nicht und werden nie als 0
+  gezeichnet. Für Zyklus 1 zeigt der Layer nichts, weil kein
+  Erwartungssignal bis zu deren Arbeitsmarkteintritt reicht. Neue
+  Datenarten `signals` und `signal_crosswalks` mit eigenen Schemas;
+  `validate_data.py` setzt die Zwei-Quellen-Regel für den Datenbestand
+  durch. Die Signale fliessen in keinen Score; ein Test prüft, dass die
+  Skills im Index mit und ohne Signale identisch sind. Dritte Diagrammfarbe
+  `--chart-signal` (Orange), mit denselben Farbprüfungen wie die beiden
+  bestehenden. Stand bei Einführung: Korridor auf 4 von 14 Achsen; die
+  KI-Achsen beruhen nur auf der Erwartungsquelle. Methodik:
+  `docs/arbeitsmarkt-signale-methodik.md`.
+
 ### Changed
 
 - **Bewertungsbogen und Anleitung schliessen KI-Werkzeuge ausdrücklich

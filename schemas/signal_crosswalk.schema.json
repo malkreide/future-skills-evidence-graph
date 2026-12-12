@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://future-skills-evidence-graph.org/schemas/signal_crosswalk.schema.json",
+  "title": "SignalCrosswalk",
+  "description": "Zuordnung eines Future Skills zu einem Eintrag einer Arbeitsmarkt-Taxonomie. 'proxy'-Zuordnungen werden angezeigt, zaehlen aber nie fuer den Korridor.",
+  "type": "object",
+  "required": ["id", "taxonomy", "skill_id", "item_code", "item_label", "match", "rationale"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^xw-[a-z0-9-]+$" },
+    "taxonomy": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "skill_id": { "type": "string" },
+    "item_code": { "type": "string", "minLength": 1 },
+    "item_label": { "type": "string", "minLength": 1 },
+    "match": { "type": "string", "enum": ["direkt", "teilweise", "proxy"] },
+    "rationale": { "type": "string", "minLength": 20 }
+  },
+  "additionalProperties": false
+}

@@ -72,6 +72,7 @@ graph TB
         D2[claims/]
         D3[skills/]
         D4[frameworks/]
+        D5["signals/ + signal_crosswalks/<br/>Arbeitsmarkt-Kontext, keine Evidenz"]
     end
 
     subgraph SCHEMA["📐 schemas/ – Verträge"]
@@ -292,6 +293,13 @@ Vergleichs (Abdeckungsmatrix Skills × Zyklen oder Netzdiagramm, Zyklus-Filter,
 Abdeckungstabelle und Lücken-Labels) und des Prüftrichters. Die Trichterzahlen
 rechnet `scripts/review_funnel.py` beim Build aus und legt sie als
 `review_funnel` in den Index; gespeichert wird davon nichts.
+
+Ebenso rechnet `scripts/market_signals.py` beim Build den zuschaltbaren
+Layer «Arbeitsmarkt-Signale» und legt ihn als eigenen Block
+`market_signals` in den Index: Rang je Quelle, Korridor nur aus zwei
+Quellenarten, Reichweite je Zyklus. Er bleibt bewusst ausserhalb von
+`skills`, damit kein Signal in einen Score gerät
+([Methodik](arbeitsmarkt-signale-methodik.md)).
 
 ---
 

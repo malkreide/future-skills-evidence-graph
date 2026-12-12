@@ -9,6 +9,11 @@ const state = {
   selectedSkillId: null,
   selectedCycle: "all",
   lp21View: "matrix",
+  // Arbeitsmarkt-Signale (market_signals in data/index.json): a separate layer
+  // over the radar, off by default. Context, never evidence: nothing here feeds
+  // a score. See docs/arbeitsmarkt-signale-methodik.md.
+  marketSignals: null,
+  signalLayer: false,
 };
 
 const els = {
@@ -52,6 +57,9 @@ const els = {
   resetFilters: document.querySelector("#resetFilters"),
   filterSummary: document.querySelector("#filterSummary"),
   themeToggle: document.querySelector("#themeToggle"),
+  signalLayerToggle: document.querySelector("#signalLayerToggle"),
+  signalSummary: document.querySelector("#signalSummary"),
+  signalLegend: [...document.querySelectorAll(".signal-legend")],
   metricFilters: [...document.querySelectorAll(".metric-filter")],
 };
 
@@ -166,6 +174,8 @@ function themeColors() {
     // see --chart-evidence / --chart-lp21 in styles.css.
     evidence: read("--chart-evidence", "#315f9f"),
     lp21: read("--chart-lp21", "#1f7a5d"),
+    // Third series, the labour-market corridor: --chart-signal.
+    signal: read("--chart-signal", "#9a4a00"),
     text: read("--text", "#1e2524"),
     muted: read("--muted", "#65706d"),
     surface: read("--surface", "#ffffff"),
@@ -284,6 +294,8 @@ function applyStateFromUrl() {
   // The view is presentation, not a filter: it survives a shared link but is
   // left alone by "Filter zurücksetzen".
   if (LP21_VIEWS.includes(params.get("view"))) state.lp21View = params.get("view");
+  // Like the view, the layer is presentation: shareable, not reset as a filter.
+  state.signalLayer = params.get("signale") === "1";
 }
 
 function syncStateToUrl() {
@@ -297,6 +309,7 @@ function syncStateToUrl() {
   if (values.cycle !== FILTER_DEFAULTS.cycle) params.set("cycle", values.cycle);
   if (state.selectedSkillId) params.set("skill", state.selectedSkillId);
   if (state.lp21View !== LP21_VIEWS[0]) params.set("view", state.lp21View);
+  if (state.signalLayer) params.set("signale", "1");
   const query = params.toString();
   const next = query ? `${location.pathname}?${query}` : location.pathname;
   window.history.replaceState(null, "", next);
@@ -972,6 +985,7 @@ function renderLp21Comparison() {
     els.lp21TableBody.append(row);
     renderLp21Matrix([], skillMap, cell.textContent);
     drawRadar([], skillMap);
+    renderSignalSummary([]);
     return;
   }
 
@@ -1001,6 +1015,7 @@ function renderLp21Comparison() {
     els.lp21TableBody.append(row);
     renderLp21Matrix([], skillMap, cell.textContent);
     drawRadar([], skillMap);
+    renderSignalSummary([]);
     return;
   }
 
@@ -1051,6 +1066,7 @@ function renderLp21Comparison() {
 
   renderLp21Matrix(mappings, skillMap);
   drawRadar(mappings, skillMap);
+  renderSignalSummary(mappings);
 }
 
 // The matrix columns come from the cycle filter's own options, so a cycle the
@@ -1292,7 +1308,148 @@ function describeRadar(mappings, skillMap) {
     .map((mapping) => (skillMap.get(mapping.skill_id) || {}).name)
     .filter(Boolean)
     .join(", ");
-  return `Netzdiagramm: Future Evidence gegen LP21-Abdeckung für ${mappings.length} Future Skills (${names}). Durchschnittliche LP21-Abdeckung ${average.toFixed(1)} von 3. Detaildaten in der Tabelle darunter.`;
+  return `Netzdiagramm: Future Evidence gegen LP21-Abdeckung für ${mappings.length} Future Skills (${names}). Durchschnittliche LP21-Abdeckung ${average.toFixed(1)} von 3. Detaildaten in der Tabelle darunter.${describeSignalLayer(mappings)}`;
+}
+
+// ---------------------------------------------------------------------------
+// Arbeitsmarkt-Signale: corridor layer. The rules (rank within each source,
+// corridor only from two kinds of source, no value below the published top N)
+// are applied in scripts/market_signals.py; the dashboard only draws the result.
+
+const SIGNAL_TYPE_DE = { erwartung: "Erwartung", beobachtung: "Beobachtung" };
+
+const SIGNAL_STATUS_DE = {
+  korridor: "Korridor",
+  eine_quelle: "Kein Korridor: nur eine Quellenart",
+  nur_proxy: "Kein Korridor: nur Näherungen (Proxy)",
+  keine_quelle: "Keine Arbeitsmarktquelle ordnet diesen Skill zu",
+};
+
+const MATCH_DE = { direkt: "direkte Entsprechung", teilweise: "teilweise Entsprechung", proxy: "Näherung (Proxy)" };
+
+// Whether the layer is drawn, and the note shown instead when it is not. A
+// selected cycle whose children enter the labour market after every expectation
+// horizon gets no signal at all: projecting further would be invented.
+function signalLayerState() {
+  const signals = state.marketSignals;
+  if (!state.signalLayer) return { visible: false, note: "" };
+  if (!signals || !(signals.sources || []).length) {
+    return { visible: false, note: "Für diesen Datenstand sind keine Arbeitsmarkt-Signale hinterlegt." };
+  }
+  const reach = (signals.cycles || {})[state.selectedCycle];
+  if (reach && !reach.reached) {
+    return {
+      visible: false,
+      note:
+        `${state.selectedCycle}: Kein Arbeitsmarktsignal reicht so weit. Diese Kinder treten frühestens ` +
+        `${reach.entry_year} in den Arbeitsmarkt ein, die Erwartungen der Quellen enden ${reach.horizon_end}.`,
+    };
+  }
+  const notReached = Object.entries(signals.cycles || {})
+    .filter(([, cycle]) => !cycle.reached)
+    .map(([name]) => name);
+  const horizonEnd = Object.values(signals.cycles || {}).map((cycle) => cycle.horizon_end)[0];
+  const note = reach
+    ? `${state.selectedCycle}: Eintritt in den Arbeitsmarkt ab ${reach.entry_year}, die Erwartungen reichen bis ${reach.horizon_end}.`
+    : `Die Erwartungen reichen bis ${horizonEnd}.` +
+      (notReached.length ? ` Für ${notReached.join(", ")} reicht kein Signal so weit; wählen Sie einen Zyklus für die genaue Einordnung.` : "");
+  return { visible: true, note };
+}
+
+function skillSignal(skillId) {
+  const signals = state.marketSignals;
+  return (signals && signals.skills && signals.skills[skillId]) || { status: "keine_quelle", entries: [] };
+}
+
+function signalAxisNames(axesOrMappings, status) {
+  const skillMap = byId(state.skills);
+  return axesOrMappings
+    .filter((mapping) => skillSignal(mapping.skill_id).status === status)
+    .map((mapping) => skillName(skillMap.get(mapping.skill_id) || { name: mapping.skill_id }));
+}
+
+function describeSignalLayer(mappings) {
+  const layer = signalLayerState();
+  if (!state.signalLayer) return "";
+  if (!layer.visible) return ` Arbeitsmarkt-Signale: ${layer.note}`;
+  const corridor = signalAxisNames(mappings, "korridor");
+  return ` Arbeitsmarkt-Korridor auf ${corridor.length} von ${mappings.length} Achsen${corridor.length ? ` (${corridor.join(", ")})` : ""}; die übrigen haben nur eine Quellenart, nur Näherungen oder keine Quelle.`;
+}
+
+function setSignalLayer(on) {
+  state.signalLayer = Boolean(on);
+  if (els.signalLayerToggle) els.signalLayerToggle.setAttribute("aria-pressed", String(state.signalLayer));
+  for (const item of els.signalLegend) item.hidden = !state.signalLayer;
+}
+
+function renderSignalSummary(mappings) {
+  const box = els.signalSummary;
+  if (!box) return;
+  const layer = signalLayerState();
+  // The legend explains marks; with the layer suppressed (or no axes) there are none.
+  for (const item of els.signalLegend) item.hidden = !(layer.visible && mappings.length);
+  if (!state.signalLayer || !mappings.length) {
+    box.hidden = true;
+    box.replaceChildren();
+    return;
+  }
+  const parts = [`<p class="signal-note">${escapeHtml(layer.note)}</p>`];
+  if (layer.visible) {
+    const groups = [
+      ["korridor", "Korridor aus zwei Quellenarten"],
+      ["eine_quelle", "Nur eine Quellenart"],
+      ["nur_proxy", "Nur Näherungen"],
+      ["keine_quelle", "Keine Quelle"],
+    ];
+    const rows = groups
+      .map(([status, label]) => [label, signalAxisNames(mappings, status)])
+      .filter(([, names]) => names.length)
+      .map(([label, names]) => `<li><strong>${escapeHtml(label)}:</strong> ${escapeHtml(names.join(", "))}</li>`);
+    parts.push(`<ul>${rows.join("")}</ul>`);
+  }
+  const sources = (state.marketSignals && state.marketSignals.sources) || [];
+  if (sources.length) {
+    const list = sources.map((source) => {
+      const kind = SIGNAL_TYPE_DE[source.signal_type] || source.signal_type;
+      return (
+        `<li><a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.short_label)}</a> · ` +
+        `${escapeHtml(kind)} ${source.horizon.from}–${source.horizon.to} · ${escapeHtml(source.region)}` +
+        `<small>${escapeHtml(source.measure)}</small></li>`
+      );
+    });
+    parts.push(`<ul>${list.join("")}</ul>`);
+  }
+  parts.push(
+    "<small>Position 0–3 = Rang innerhalb der jeweiligen Quelle, nicht vergleichbar mit Evidenz oder LP21-Abdeckung. " +
+      "Die Signale fliessen in keinen Score ein. " +
+      '<a href="https://github.com/malkreide/future-skills-evidence-graph/blob/main/docs/arbeitsmarkt-signale-methodik.md" target="_blank" rel="noreferrer">Methodik und Grenzen →</a></small>',
+  );
+  box.innerHTML = parts.join("");
+  box.hidden = false;
+}
+
+function signalTooltipBlock(axis) {
+  const signal = axis.signal;
+  const head =
+    signal.status === "korridor"
+      ? `Arbeitsmarkt-Korridor ${signal.low.toFixed(2)}–${signal.high.toFixed(2)} / 3`
+      : SIGNAL_STATUS_DE[signal.status] || signal.status;
+  const covered = new Set(signal.entries.map((entry) => entry.source_id));
+  const lines = signal.entries.map((entry) => {
+    const kind = SIGNAL_TYPE_DE[entry.signal_type] || entry.signal_type;
+    const page = entry.page ? `, S. ${entry.page}` : "";
+    const corridor = entry.in_corridor ? "" : " · nicht im Korridor";
+    return (
+      `<li><strong>${escapeHtml(entry.source_label)}</strong> (${escapeHtml(kind)}): ${escapeHtml(entry.raw_label)}${page}` +
+      `<small>${escapeHtml(entry.item_label)} – ${escapeHtml(MATCH_DE[entry.match] || entry.match)}${corridor}</small></li>`
+    );
+  });
+  for (const source of (state.marketSignals && state.marketSignals.sources) || []) {
+    if (!covered.has(source.id)) {
+      lines.push(`<li><strong>${escapeHtml(source.short_label)}</strong>: keine Entsprechung in der Taxonomie</li>`);
+    }
+  }
+  return `<div class="rt-signal"><span class="rt-signal-head">${escapeHtml(head)}</span><ul>${lines.join("")}</ul></div>`;
 }
 
 // Geometry + data for the currently drawn radar, kept so pointer events can
@@ -1345,6 +1502,11 @@ function drawRadar(mappings, skillMap) {
     const coverageScore = Number(mapping.coverage_score || 0);
     const evidenceR = (Math.min(evidenceScore * maxValue, maxValue) / maxValue) * radius;
     const coverageR = (Math.min(coverageScore, maxValue) / maxValue) * radius;
+    const signal = skillSignal(mapping.skill_id);
+    const at = (value) => {
+      const r = (Math.min(Number(value), maxValue) / maxValue) * radius;
+      return { x: center.x + cos * r, y: center.y + sin * r };
+    };
     return {
       index,
       angle,
@@ -1359,10 +1521,14 @@ function drawRadar(mappings, skillMap) {
       labelAnchor: { x: center.x + cos * (radius + 16), y: center.y + sin * (radius + 16) },
       evidencePoint: { x: center.x + cos * evidenceR, y: center.y + sin * evidenceR },
       lp21Point: { x: center.x + cos * coverageR, y: center.y + sin * coverageR },
+      signal,
+      signalLow: signal.status === "korridor" ? at(signal.low) : null,
+      signalHigh: signal.status === "korridor" ? at(signal.high) : null,
     };
   });
 
-  radarState = { canvas, context, dpr, width, height, center, radius, maxValue, colors, axes, hovered: null };
+  const signalVisible = signalLayerState().visible;
+  radarState = { canvas, context, dpr, width, height, center, radius, maxValue, colors, axes, signalVisible, hovered: null };
   paintRadar();
 }
 
@@ -1438,11 +1604,51 @@ function paintRadar() {
   fillRadarPolygon(context, axes.map((a) => a.evidencePoint), colors.evidence, withAlpha(colors.evidence, 0.16), 2);
   fillRadarPolygon(context, axes.map((a) => a.lp21Point), colors.lp21, withAlpha(colors.lp21, 0.2), 2);
 
+  if (state.signalVisible) paintSignalLayer(context, state);
+
   axes.forEach((axis) => {
     const hot = axis.index === hovered;
     drawRadarMarker(context, axis.lp21Point, colors.lp21, hot, colors);
     drawRadarMarker(context, axis.evidencePoint, colors.evidence, hot, colors);
   });
+}
+
+// The corridor is drawn per spoke, never as a closed polygon: a polygon would
+// have to interpolate across axes without a corridor and invent values there.
+// Axes with a signal but no corridor get an open dotted ring at the spoke's
+// end -- the same place on every axis, so it marks status, not a value.
+function paintSignalLayer(context, state) {
+  const { axes, colors, hovered } = state;
+  context.save();
+  context.lineCap = "round";
+  axes.forEach((axis) => {
+    const hot = axis.index === hovered;
+    if (axis.signal.status === "korridor") {
+      context.beginPath();
+      context.moveTo(axis.signalLow.x, axis.signalLow.y);
+      context.lineTo(axis.signalHigh.x, axis.signalHigh.y);
+      context.strokeStyle = withAlpha(colors.signal, hot ? 0.75 : 0.55);
+      context.lineWidth = hot ? 10 : 7;
+      context.stroke();
+      for (const point of [axis.signalLow, axis.signalHigh]) {
+        context.beginPath();
+        context.moveTo(point.x - axis.sin * 6, point.y + axis.cos * 6);
+        context.lineTo(point.x + axis.sin * 6, point.y - axis.cos * 6);
+        context.strokeStyle = colors.signal;
+        context.lineWidth = 2;
+        context.stroke();
+      }
+    } else if (axis.signal.entries.length) {
+      context.beginPath();
+      context.setLineDash([2, 2]);
+      context.arc(axis.axisEnd.x, axis.axisEnd.y, hot ? 6 : 4.5, 0, Math.PI * 2);
+      context.strokeStyle = colors.signal;
+      context.lineWidth = 1.5;
+      context.stroke();
+      context.setLineDash([]);
+    }
+  });
+  context.restore();
 }
 
 function nearestRadarAxis(px, py) {
@@ -1508,7 +1714,9 @@ function showRadarTooltip(axis) {
     `<div><dt>Einschätzung</dt><dd>${escapeHtml(coverageLabelText(axis.mapping.coverage_label))}</dd></div>` +
     `<div><dt>Zyklen</dt><dd>${escapeHtml(cycles)}</dd></div>` +
     `<div><dt>LP21-Bezug</dt><dd>${escapeHtml(area)}</dd></div>` +
-    "</dl>";
+    "</dl>" +
+    (radarState && radarState.signalVisible ? signalTooltipBlock(axis) : "");
+  tooltip.classList.toggle("has-signal", Boolean(radarState && radarState.signalVisible));
   tooltip.classList.add("is-visible");
   tooltip.setAttribute("aria-hidden", "false");
 }
@@ -1786,6 +1994,14 @@ for (const button of els.lp21ViewButtons) {
   });
 }
 
+if (els.signalLayerToggle) {
+  els.signalLayerToggle.addEventListener("click", () => {
+    setSignalLayer(!state.signalLayer);
+    renderLp21Comparison();
+    syncStateToUrl();
+  });
+}
+
 if (els.lp21Radar) {
   els.lp21Radar.addEventListener("mousemove", handleRadarMove);
   els.lp21Radar.addEventListener("mouseleave", handleRadarLeave);
@@ -1797,6 +2013,7 @@ window.addEventListener("resize", () => renderLp21Comparison());
 
 applyStateFromUrl();
 setLp21View(state.lp21View);
+setSignalLayer(state.signalLayer);
 
 loadData()
   .then((payload) => {
@@ -1805,6 +2022,7 @@ loadData()
     state.skills = payload.skills || [];
     state.frameworks = payload.frameworks || [];
     state.reviewFunnel = payload.review_funnel || null;
+    state.marketSignals = payload.market_signals || null;
     invalidateSearchIndex();
     render();
   })

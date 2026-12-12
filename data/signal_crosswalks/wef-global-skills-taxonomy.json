@@ -1,0 +1,137 @@
+[
+  {
+    "id": "xw-wef-ai-literacy-ai-literacy",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-ai-literacy",
+    "item_code": "ai-literacy",
+    "item_label": "AI literacy",
+    "match": "direkt",
+    "rationale": "Gleicher Gegenstand: Verstehen, Nutzen und Beurteilen von KI-Systemen."
+  },
+  {
+    "id": "xw-wef-ai-foundational-concepts-ai-literacy",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-ai-foundational-concepts",
+    "item_code": "ai-literacy",
+    "item_label": "AI literacy",
+    "match": "teilweise",
+    "rationale": "KI-Grundkonzepte sind ein Teil von AI literacy, nicht das Ganze."
+  },
+  {
+    "id": "xw-wef-ai-everyday-recognition-ai-literacy",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-ai-everyday-recognition",
+    "item_code": "ai-literacy",
+    "item_label": "AI literacy",
+    "match": "teilweise",
+    "rationale": "KI im Alltag erkennen ist eine Teilkompetenz von AI literacy."
+  },
+  {
+    "id": "xw-wef-generative-ai-literacy-ai-literacy",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-generative-ai-literacy",
+    "item_code": "ai-literacy",
+    "item_label": "AI literacy",
+    "match": "teilweise",
+    "rationale": "Generative KI ist ein Ausschnitt von AI literacy; der WEF trennt sie nicht separat aus."
+  },
+  {
+    "id": "xw-wef-early-childhood-ai-literacy-ai-literacy",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-early-childhood-ai-literacy",
+    "item_code": "ai-literacy",
+    "item_label": "AI literacy",
+    "match": "proxy",
+    "rationale": "Fr\u00fchkindliche KI-Kompetenz ist eine Vorstufe; ein Arbeitgebersignal f\u00fcr 2032 sagt \u00fcber sie direkt nichts aus."
+  },
+  {
+    "id": "xw-wef-critical-thinking-analytical-and-systems-thinking",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-critical-thinking",
+    "item_code": "analytical-and-systems-thinking",
+    "item_label": "Analytical and systems thinking",
+    "match": "teilweise",
+    "rationale": "Analytisches Denken deckt einen Teil von kritischem Denken ab; epistemische Wachsamkeit fehlt in der WEF-Kategorie."
+  },
+  {
+    "id": "xw-wef-systems-thinking-analytical-and-systems-thinking",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-systems-thinking",
+    "item_code": "analytical-and-systems-thinking",
+    "item_label": "Analytical and systems thinking",
+    "match": "teilweise",
+    "rationale": "Systemdenken ist in der WEF-Kategorie genannt, aber mit analytischem Denken zusammengelegt."
+  },
+  {
+    "id": "xw-wef-data-literacy-ai-automation-and-data-application",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-data-literacy",
+    "item_code": "ai-automation-and-data-application",
+    "item_label": "AI, automation and data application",
+    "match": "teilweise",
+    "rationale": "Strittige Zuordnung: Datenanwendung im Beruf, eng an KI und Automatisierung gekoppelt."
+  },
+  {
+    "id": "xw-wef-data-literacy-mathematical-and-statistical-thinking",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-data-literacy",
+    "item_code": "mathematical-and-statistical-thinking",
+    "item_label": "Mathematical and statistical thinking",
+    "match": "teilweise",
+    "rationale": "Strittige Zuordnung: statistisches Denken als Grundlage von Datenkompetenz. Beide Lesarten bleiben im Korridor sichtbar."
+  },
+  {
+    "id": "xw-wef-digital-media-literacy-technological-literacy",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-digital-media-literacy",
+    "item_code": "technological-literacy",
+    "item_label": "Technological literacy (excluding AI)",
+    "match": "teilweise",
+    "rationale": "Technologiekompetenz ohne KI; die Medienkompetenz-Seite fehlt in der WEF-Kategorie."
+  },
+  {
+    "id": "xw-wef-ethical-technology-judgment-business-ethics-and-governance",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-ethical-technology-judgment",
+    "item_code": "business-ethics-and-governance",
+    "item_label": "Business ethics and governance",
+    "match": "proxy",
+    "rationale": "Unternehmensethik und Governance ist nicht dasselbe wie ethische Technikurteilskraft von Lernenden."
+  },
+  {
+    "id": "xw-wef-self-regulated-learning-curiosity-and-lifelong-learning",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-self-regulated-learning",
+    "item_code": "curiosity-and-lifelong-learning",
+    "item_label": "Curiosity and lifelong learning",
+    "match": "teilweise",
+    "rationale": "Lebenslanges Lernen setzt Selbstregulation voraus, die WEF-Kategorie misst aber Neugier und Lernbereitschaft."
+  },
+  {
+    "id": "xw-wef-creative-problem-solving-creative-thinking",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-creative-problem-solving",
+    "item_code": "creative-thinking",
+    "item_label": "Creative thinking",
+    "match": "direkt",
+    "rationale": "Gleicher Kern: kreatives Denken als Grundlage kreativen Probleml\u00f6sens."
+  },
+  {
+    "id": "xw-wef-collaborative-problem-solving-collaboration",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-collaborative-problem-solving",
+    "item_code": "collaboration",
+    "item_label": "Collaboration",
+    "match": "direkt",
+    "rationale": "Gleicher Kern: Zusammenarbeit an gemeinsamen Aufgaben."
+  },
+  {
+    "id": "xw-wef-resilience-adaptability-agility-flexibility-and-resilience",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "skill_id": "skill-resilience-adaptability",
+    "item_code": "agility-flexibility-and-resilience",
+    "item_label": "Agility, flexibility and resilience",
+    "match": "direkt",
+    "rationale": "Gleicher Gegenstand: Anpassungsf\u00e4higkeit und Widerstandskraft."
+  }
+]

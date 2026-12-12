@@ -356,6 +356,21 @@
           </figure>
 
           <figure class="radar-panel" id="lp21RadarPanel" aria-label="Spinnennetz-Diagramm" hidden>
+            <div class="radar-layers">
+              <button
+                type="button"
+                id="signalLayerToggle"
+                class="layer-toggle"
+                aria-pressed="false"
+                aria-describedby="signalLayerHint"
+              >
+                Arbeitsmarkt-Signale
+              </button>
+              <span id="signalLayerHint" class="field-hint">
+                Zusatzebene, standardmässig aus: wie zwei unabhängige Arbeitsmarktquellen einen Skill gewichten.
+                Kontext, keine Evidenz – fliesst in keinen Score ein.
+              </span>
+            </div>
             <div class="radar-stage">
               <canvas
                 id="lp21Radar"
@@ -369,8 +384,15 @@
             <figcaption class="legend">
               <span><i class="legend-evidence"></i> Future Evidence</span>
               <span><i class="legend-lp21"></i> LP21-Abdeckung</span>
+              <span class="signal-legend" hidden>
+                <i class="legend-signal" aria-hidden="true"></i> Arbeitsmarkt-Korridor (Spanne über zwei Quellenarten)
+              </span>
+              <span class="signal-legend" hidden>
+                <i class="legend-signal-open" aria-hidden="true"></i> Kein Korridor: nur eine Quellenart oder nur Näherung
+              </span>
               <span class="legend-note">Über einen Skill fahren für Details · vollständige Werte in der Tabelle unten</span>
             </figcaption>
+            <div id="signalSummary" class="signal-summary" aria-live="polite" hidden></div>
           </figure>
 
           <section class="lp21-summary" aria-label="Lehrplan 21 Zusammenfassung">
