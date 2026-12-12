@@ -1,0 +1,172 @@
+{
+  "_recorded_at": "2026-12-12",
+  "_note": "Aufgezeichnete Antworten der ESCO-API v1.2.1, gekuerzt auf code/title/uri. Belegt die 24 Gruppen der Ebene 2, auf die sich die Adecco/UZH-Rangfolge (data/signals/adecco-uzh-job-index-2026-q1.json) bezieht.",
+  "_requests": [
+    "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/skill-transversal-groups&language=en&selectedVersion=v1.2.1",
+    "https://ec.europa.eu/esco/api/resource/skill?uri=<uri der Gruppe Ebene 1>&language=de&selectedVersion=v1.2.1"
+  ],
+  "groups": [
+    {
+      "code": "T1",
+      "title": "Kernf\u00e4higkeiten und -kompetenzen",
+      "uri": "http://data.europa.eu/esco/skill/b94686e3-cce5-47a2-a8d8-402a0d0ed44e",
+      "narrower": [
+        {
+          "code": "T1.1",
+          "title": "Beherrschen von Sprachen",
+          "uri": "http://data.europa.eu/esco/skill/9adca63b-9c75-4804-8dab-d62872540a10"
+        },
+        {
+          "code": "T1.2",
+          "title": "Arbeiten mit Zahlen und Ma\u00dfen",
+          "uri": "http://data.europa.eu/esco/skill/edc72cfe-78a8-4531-b00f-92992a0bb8cb"
+        },
+        {
+          "code": "T1.3",
+          "title": "Arbeiten mit digitalen Ger\u00e4ten und Anwendungen",
+          "uri": "http://data.europa.eu/esco/skill/3399045f-8078-4066-8b46-475b49b260ab"
+        }
+      ]
+    },
+    {
+      "code": "T2",
+      "title": "Denkf\u00e4higkeiten und -kompetenzen",
+      "uri": "http://data.europa.eu/esco/skill/8267ecb5-c976-4b6a-809b-4ceecb954967",
+      "narrower": [
+        {
+          "code": "T2.1",
+          "title": "Verarbeiten von Informationen, Ideen und Konzepten",
+          "uri": "http://data.europa.eu/esco/skill/fff1d675-c36a-4c12-9cd4-407f21ccd06a"
+        },
+        {
+          "code": "T2.2",
+          "title": "Planen und Organisieren",
+          "uri": "http://data.europa.eu/esco/skill/66fdc34c-2326-4baa-b8ff-7a1d1015fe3a"
+        },
+        {
+          "code": "T2.3",
+          "title": "Handhaben von Problemen",
+          "uri": "http://data.europa.eu/esco/skill/13d301d0-98cb-414f-a8f9-a3f059228133"
+        },
+        {
+          "code": "T2.4",
+          "title": "Kreatives und innovatives Denken",
+          "uri": "http://data.europa.eu/esco/skill/e84d080a-ff6d-41a7-b7b9-133e97c7bf00"
+        }
+      ]
+    },
+    {
+      "code": "T3",
+      "title": "F\u00e4higkeiten und Kompetenzen im Bereich Selbstmanagement",
+      "uri": "http://data.europa.eu/esco/skill/021a23e1-907e-4627-b05a-555f889cbb65",
+      "narrower": [
+        {
+          "code": "T3.1",
+          "title": "Effizientes Arbeiten",
+          "uri": "http://data.europa.eu/esco/skill/14c41899-0224-4cbc-bd8c-e946ada2da87"
+        },
+        {
+          "code": "T3.2",
+          "title": "Verfolgen eines proaktiven Ansatzes",
+          "uri": "http://data.europa.eu/esco/skill/91860993-1a8b-4473-91f3-600aa1924bd0"
+        },
+        {
+          "code": "T3.3",
+          "title": "Aufrechterhalten einer positiven Einstellung",
+          "uri": "http://data.europa.eu/esco/skill/2b2c3254-7f6c-47e2-84f1-aece946fbfae"
+        },
+        {
+          "code": "T3.4",
+          "title": "Zeigen von Lernbereitschaft",
+          "uri": "http://data.europa.eu/esco/skill/f5c9eef3-0495-4747-9519-d71a58d252bd"
+        }
+      ]
+    },
+    {
+      "code": "T4",
+      "title": "soziale und kommunikative F\u00e4higkeiten und Kompetenzen",
+      "uri": "http://data.europa.eu/esco/skill/552c4f35-a2d1-49c2-8fda-afe26695c44a",
+      "narrower": [
+        {
+          "code": "T4.1",
+          "title": "Kommunizieren",
+          "uri": "http://data.europa.eu/esco/skill/6f142deb-03a9-4cd7-94ce-e0f023ae2169"
+        },
+        {
+          "code": "T4.2",
+          "title": "Andere unterst\u00fctzen",
+          "uri": "http://data.europa.eu/esco/skill/82463bb1-85d1-4e99-a4ce-08508fc3b2a3"
+        },
+        {
+          "code": "T4.3",
+          "title": "Zusammenarbeiten in Teams und Netzwerken",
+          "uri": "http://data.europa.eu/esco/skill/036afa6e-cdde-4b38-a53a-8e7910a840e1"
+        },
+        {
+          "code": "T4.4",
+          "title": "Andere anleiten",
+          "uri": "http://data.europa.eu/esco/skill/fe5eabaa-63f6-4c44-b405-fc3ded8d56cb"
+        },
+        {
+          "code": "T4.5",
+          "title": "Befolgen des Kodex f\u00fcr ethisches Verhalten",
+          "uri": "http://data.europa.eu/esco/skill/925af2b5-2f4d-4cce-92cc-79e1ff887c7d"
+        }
+      ]
+    },
+    {
+      "code": "T5",
+      "title": "K\u00f6rperliche und manuelle F\u00e4higkeiten und Kompetenzen",
+      "uri": "http://data.europa.eu/esco/skill/12022223-8c30-418a-8f83-658396c9fec2",
+      "narrower": [
+        {
+          "code": "T5.1",
+          "title": "Handhaben und Kontrollieren von Objekten und Ger\u00e4ten",
+          "uri": "http://data.europa.eu/esco/skill/ccb6db6a-8538-431c-b740-5f241bdb71cf"
+        },
+        {
+          "code": "T5.2",
+          "title": "Reagieren auf physikalische Bedingungen",
+          "uri": "http://data.europa.eu/esco/skill/e52389a2-1a05-45b0-8db3-4bda0f0c0b48"
+        }
+      ]
+    },
+    {
+      "code": "T6",
+      "title": "F\u00e4higkeiten und Kompetenzen f\u00fcr eine aktive B\u00fcrgerschaft",
+      "uri": "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc",
+      "narrower": [
+        {
+          "code": "T6.1",
+          "title": "Anwenden gesundheitsbezogener F\u00e4higkeiten und Kompetenzen",
+          "uri": "http://data.europa.eu/esco/skill/3d54fec5-d9cb-45a0-bf8d-ffaf3790a5bb"
+        },
+        {
+          "code": "T6.2",
+          "title": "Anwenden umweltbezogener F\u00e4higkeiten und Kompetenzen",
+          "uri": "http://data.europa.eu/esco/skill/80cf002a-6586-4db7-9c9a-88325a9a5e1b"
+        },
+        {
+          "code": "T6.3",
+          "title": "Kompetenzen und F\u00e4higkeiten im Bereich des \u00f6ffentlichen Lebens anwenden",
+          "uri": "http://data.europa.eu/esco/skill/d6e97b91-b75d-45f5-8566-667798957b0f"
+        },
+        {
+          "code": "T6.4",
+          "title": "Anwenden kultureller F\u00e4higkeiten und Kompetenzen",
+          "uri": "http://data.europa.eu/esco/skill/6115ff80-3d84-4e87-8e2b-6ede7ee004b4"
+        },
+        {
+          "code": "T6.5",
+          "title": "Anwenden unternehmerischer und finanzieller F\u00e4higkeiten und Kompetenzen",
+          "uri": "http://data.europa.eu/esco/skill/6c6957bf-cf1f-4483-9c7e-1655f251b01a"
+        },
+        {
+          "code": "T6.6",
+          "title": "Anwenden von Allgemeinwissen",
+          "uri": "http://data.europa.eu/esco/skill/44ff6716-7d71-4a16-821b-61d10e9e290d"
+        }
+      ]
+    }
+  ]
+}

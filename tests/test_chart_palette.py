@@ -1,4 +1,4 @@
-"""Tests for the chart colour tokens (--chart-evidence / --chart-lp21).
+"""Tests for the chart colour tokens (--chart-evidence / --chart-lp21 / --chart-signal).
 
 The radar draws two overlapping series, Future Evidence and Lehrplan-21
 coverage, and tells them apart by colour alone. In dark mode it used the
@@ -144,6 +144,23 @@ class ChartPaletteTests(unittest.TestCase):
         # under the 0.10 floor; band, separation and contrast hold.
         self.assert_pair_passes(LIGHT, "light", check_chroma=False)
 
+    def test_signal_series_stays_apart_from_both_others(self) -> None:
+        # The labour-market corridor is a third series on the same radar: it
+        # must pass band, chroma and contrast itself, and stay apart from the
+        # evidence and the LP21 series under CVD and normal vision.
+        for mode, tokens in (("light", LIGHT), ("dark", DARK)):
+            signal, surface = tokens["--chart-signal"], tokens["--surface"]
+            low, high = BAND[mode]
+            lightness, chroma = lightness_chroma(signal)
+            with self.subTest(mode=mode):
+                self.assertTrue(low <= lightness <= high, f"--chart-signal {signal}: L {lightness:.3f}")
+                self.assertGreaterEqual(chroma, CHROMA_FLOOR, f"--chart-signal {signal}: reads gray")
+                self.assertGreaterEqual(contrast(signal, surface), CONTRAST_MIN)
+                for other in ("--chart-evidence", "--chart-lp21"):
+                    cvd = min(delta_e(signal, tokens[other], kind) for kind in MACHADO)
+                    self.assertGreaterEqual(cvd, CVD_TARGET, f"{mode}: signal vs {other} under CVD")
+                    self.assertGreaterEqual(delta_e(signal, tokens[other]), NORMAL_FLOOR, f"{mode}: signal vs {other}")
+
 
 class ChartTokenWiringTests(unittest.TestCase):
     def test_radar_draws_with_the_chart_tokens(self) -> None:
@@ -157,6 +174,14 @@ class ChartTokenWiringTests(unittest.TestCase):
         self.assertIn("colors.evidence", paint.group(1))
         self.assertIn("colors.lp21", paint.group(1))
 
+    def test_signal_layer_draws_with_its_own_token(self) -> None:
+        colors = re.search(r"function themeColors\(\) \{(.*?)\n\}", APP_JS, re.DOTALL)
+        self.assertIn('read("--chart-signal"', colors.group(1))
+        layer = re.search(r"function paintSignalLayer\([^)]*\) \{(.*?)\n\}", APP_JS, re.DOTALL)
+        self.assertIsNotNone(layer, "paintSignalLayer not found in app.js")
+        self.assertIn("colors.signal", layer.group(1))
+        self.assertNotRegex(layer.group(1), r"colors\.(evidence|lp21|blue|green|amber)\b")
+
     def test_legends_and_matrix_marks_use_the_same_tokens(self) -> None:
         # One series, one colour, in both views and their legends.
         expected = {
@@ -166,6 +191,8 @@ class ChartTokenWiringTests(unittest.TestCase):
             ".matrix-claims-track span": "--chart-evidence",
             ".legend i.legend-bubble": "--chart-lp21",
             ".legend i.legend-bar": "--chart-evidence",
+            ".legend-signal": "--chart-signal",
+            ".legend i.legend-signal-open": "--chart-signal",
         }
         for selector, token in expected.items():
             with self.subTest(selector):

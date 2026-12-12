@@ -1,0 +1,116 @@
+[
+  {
+    "id": "sig-adecco-uzh-job-index-2026-q1",
+    "title": "Adecco Group Swiss Job Market Index, Studie Q1 2026 \u2013 Tabelle A3: Top-10 der \u00fcberfachlichen Einzelkompetenzen und F\u00e4higkeiten",
+    "short_label": "Adecco/UZH Job Index Q1 2026",
+    "publisher": "The Adecco Group Schweiz und Stellenmarkt-Monitor Schweiz (Universit\u00e4t Z\u00fcrich)",
+    "published": "2026-04-23",
+    "url": "https://www.adeccogroup.com/-/media/project/adecco-group/switzerland/job-index/job-index-q1-2026/studie_job_index_2026_q1_de.pdf",
+    "signal_type": "beobachtung",
+    "measure": "Rang nach durchschnittlicher Anzahl Nennungen pro Stelleninserat je \u00fcberfachlicher Subkategorie (ESCO-Ebene 2), inkl. Inserate ohne entsprechende Anforderung",
+    "horizon": {
+      "from": 2015,
+      "to": 2026
+    },
+    "region": "Schweiz",
+    "sample": "\u00dcber 1 Mio. f\u00fcr den Schweizer Stellenmarkt repr\u00e4sentative Stelleninserate 2015\u20132026 (Stellenmarkt-Monitor Schweiz), Anforderungen per Textanalyse der ESCO-Klassifikation zugeordnet",
+    "licence": "\u00a9 The Adecco Group; Studie \u00f6ffentlich als PDF. \u00dcbernommen ist nur die publizierte Rangfolge mit Seitenangabe.",
+    "taxonomy": "esco-transversal-v1-2",
+    "taxonomy_label": "ESCO v1.2 \u00fcberfachliche F\u00e4higkeiten und Kompetenzen, Ebene 2 (24 Gruppen)",
+    "scale": {
+      "kind": "rang",
+      "published_ranks": 10,
+      "universe_codes": [
+        "T1.1",
+        "T1.2",
+        "T1.3",
+        "T2.1",
+        "T2.2",
+        "T2.3",
+        "T2.4",
+        "T3.1",
+        "T3.2",
+        "T3.3",
+        "T3.4",
+        "T4.1",
+        "T4.2",
+        "T4.3",
+        "T4.4",
+        "T4.5",
+        "T5.1",
+        "T5.2",
+        "T6.1",
+        "T6.2",
+        "T6.3",
+        "T6.4",
+        "T6.5",
+        "T6.6"
+      ],
+      "universe_source": "ESCO-API v1.2.1, Taxonomie skill-transversal-groups, abgefragt am 2026-12-12; Aufzeichnung in tests/fixtures/esco/transversal_level2_v1_2_1.json"
+    },
+    "items": [
+      {
+        "code": "T3.2",
+        "label": "Verfolgen eines proaktiven Ansatzes",
+        "rank": 1,
+        "page": 11
+      },
+      {
+        "code": "T4.3",
+        "label": "Zusammenarbeiten in Teams und Netzwerken",
+        "rank": 2,
+        "page": 11
+      },
+      {
+        "code": "T3.1",
+        "label": "Effizientes Arbeiten",
+        "rank": 3,
+        "page": 11
+      },
+      {
+        "code": "T4.2",
+        "label": "Unterst\u00fctzen anderer",
+        "rank": 4,
+        "page": 11
+      },
+      {
+        "code": "T3.4",
+        "label": "Zeigen von Lernbereitschaft",
+        "rank": 5,
+        "page": 11
+      },
+      {
+        "code": "T4.1",
+        "label": "Kommunizieren",
+        "rank": 6,
+        "page": 11
+      },
+      {
+        "code": "T3.3",
+        "label": "Aufrechterhalten einer positiven Einstellung",
+        "rank": 7,
+        "page": 11
+      },
+      {
+        "code": "T4.5",
+        "label": "Befolgen des Kodex f\u00fcr ethisches Verhalten",
+        "rank": 8,
+        "page": 11
+      },
+      {
+        "code": "T2.2",
+        "label": "Planen und Organisieren",
+        "rank": 9,
+        "page": 11
+      },
+      {
+        "code": "T2.1",
+        "label": "Verarbeiten von Informationen, Ideen und Konzepten",
+        "rank": 10,
+        "page": 11
+      }
+    ],
+    "note": "Die Studie publiziert nur die ersten 10 von 24 Gruppen und keine Werte. Gruppen ausserhalb der Top 10 haben deshalb keinen Rangwert; sie erscheinen als \u00abnicht unter den Top 10\u00bb, nie als 0.",
+    "retrieved_at": "2026-12-11"
+  }
+]

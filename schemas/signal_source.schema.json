@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://future-skills-evidence-graph.org/schemas/signal_source.schema.json",
+  "title": "SignalSource",
+  "description": "Eine Arbeitsmarkt-Signalquelle fuer den Korridor-Layer im Netzdiagramm. Signale sind Kontext, keine Evidenz: Sie fliessen in keinen Score ein. Methodik: docs/arbeitsmarkt-signale-methodik.md.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "short_label",
+    "publisher",
+    "published",
+    "url",
+    "signal_type",
+    "measure",
+    "horizon",
+    "region",
+    "sample",
+    "licence",
+    "taxonomy",
+    "taxonomy_label",
+    "scale",
+    "items",
+    "retrieved_at"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^sig-[a-z0-9-]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "short_label": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "publisher": { "type": "string", "minLength": 1 },
+    "published": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}(-[0-9]{2})?$" },
+    "url": { "type": "string", "format": "uri" },
+    "signal_type": {
+      "description": "erwartung = Prognose/Befragung ueber die Zukunft; beobachtung = gemessene Nachfrage (z. B. Stelleninserate).",
+      "type": "string",
+      "enum": ["erwartung", "beobachtung"]
+    },
+    "measure": { "type": "string", "minLength": 1 },
+    "horizon": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "type": "integer", "minimum": 2000, "maximum": 2100 },
+        "to": { "type": "integer", "minimum": 2000, "maximum": 2100 }
+      },
+      "additionalProperties": false
+    },
+    "region": { "type": "string", "minLength": 1 },
+    "sample": { "type": "string", "minLength": 1 },
+    "licence": { "type": "string", "minLength": 1 },
+    "taxonomy": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "taxonomy_label": { "type": "string", "minLength": 1 },
+    "scale": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["kind", "unit"],
+          "properties": {
+            "kind": { "const": "wert" },
+            "unit": { "type": "string", "minLength": 1 }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["kind", "published_ranks", "universe_codes", "universe_source"],
+          "properties": {
+            "kind": { "const": "rang" },
+            "published_ranks": { "type": "integer", "minimum": 1 },
+            "universe_codes": {
+              "type": "array",
+              "minItems": 2,
+              "uniqueItems": true,
+              "items": { "type": "string", "minLength": 1 }
+            },
+            "universe_source": { "type": "string", "minLength": 1 }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["code", "label", "page"],
+        "properties": {
+          "code": { "type": "string", "minLength": 1 },
+          "label": { "type": "string", "minLength": 1 },
+          "value": { "type": "number" },
+          "rank": { "type": "integer", "minimum": 1 },
+          "page": { "type": "integer", "minimum": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "note": { "type": "string" },
+    "retrieved_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+  },
+  "additionalProperties": false
+}

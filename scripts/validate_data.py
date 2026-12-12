@@ -9,6 +9,7 @@ from typing import Any
 from jsonschema import Draft202012Validator, FormatChecker
 
 import appraisal
+import market_signals
 from common import (
     ROOT,
     load_json,
@@ -32,6 +33,8 @@ SCHEMA_FILES = {
     "claims": "claim.schema.json",
     "skills": "skill.schema.json",
     "frameworks": "framework_mapping.schema.json",
+    "signals": "signal_source.schema.json",
+    "signal_crosswalks": "signal_crosswalk.schema.json",
 }
 
 
@@ -115,12 +118,16 @@ def validate_repository() -> list[str]:
     claims = load_records("claims")
     skills = load_records("skills")
     mappings = load_records("frameworks")
+    signals = load_records("signals")
+    crosswalks = load_records("signal_crosswalks")
 
     collections = {
         "sources": sources,
         "claims": claims,
         "skills": skills,
         "frameworks": mappings,
+        "signals": signals,
+        "signal_crosswalks": crosswalks,
     }
     for kind, records in collections.items():
         _check_schema(kind, validators[kind], records, errors)
@@ -203,7 +210,30 @@ def validate_repository() -> list[str]:
                     f"coverage_score {score} (expected {lp21_coverage_label(score)!r})"
                 )
 
+    _check_market_signals(signals, crosswalks, skills, errors)
     return errors
+
+
+def _check_market_signals(
+    signals: list[dict[str, Any]],
+    crosswalks: list[dict[str, Any]],
+    skills: list[dict[str, Any]],
+    errors: list[str],
+) -> None:
+    # Arbeitsmarkt-Signale: Kontext fuer das Netzdiagramm, keine Evidenz.
+    # Die semantischen Pruefungen laufen nur auf schema-gueltigen Datensaetzen;
+    # deren Fehler hat _check_schema schon gemeldet.
+    before = len(errors)
+    if crosswalks and not signals:
+        errors.append("signal_crosswalks: Zuordnungen ohne jede Signalquelle")
+    for source in signals:
+        errors.extend(market_signals.source_problems(source))
+    if len(errors) > before or any(
+        error.startswith(("signals:", "signal_crosswalks:")) for error in errors[:before]
+    ):
+        return
+    errors.extend(market_signals.two_source_problems(signals))
+    errors.extend(market_signals.crosswalk_problems(signals, crosswalks, skills))
 
 
 def main() -> int:

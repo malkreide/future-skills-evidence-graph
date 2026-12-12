@@ -1,0 +1,233 @@
+[
+  {
+    "id": "sig-wef-future-of-jobs-2027-europe",
+    "title": "Future of Jobs Report 2027 \u2013 Skill evolution 2027\u20132032, by region (Figure 3.7), Spalte Europa",
+    "short_label": "WEF Future of Jobs 2027",
+    "publisher": "World Economic Forum",
+    "published": "2026-12",
+    "url": "https://www.weforum.org/reports/the-future-of-jobs-report-2027/",
+    "signal_type": "erwartung",
+    "measure": "Nettoanteil der Arbeitgeber mit Hauptsitz in Europa, die eine steigende minus sinkende Bedeutung der F\u00e4higkeit f\u00fcr ihre Mitarbeitenden erwarten (Prozentpunkte)",
+    "horizon": {
+      "from": 2027,
+      "to": 2032
+    },
+    "region": "Europa (Arbeitgeber mit Hauptsitz in Europa; kein Schweiz-Wert)",
+    "sample": "Future of Jobs Survey 2026: 1568 Arbeitgeber (ab 500 Mitarbeitende), 55 Volkswirtschaften, 28 Branchen, Mai\u2013September 2026; Europa-Teilstichprobe im Bericht nicht separat ausgewiesen",
+    "licence": "\u00a9 World Economic Forum, alle Rechte vorbehalten. \u00dcbernommen sind nur einzelne Kennzahlen mit Seitenangabe; der Bericht selbst liegt nicht im Repository.",
+    "taxonomy": "wef-global-skills-taxonomy",
+    "taxonomy_label": "WEF Global Skills Taxonomy (34 F\u00e4higkeiten)",
+    "scale": {
+      "kind": "wert",
+      "unit": "Prozentpunkte netto"
+    },
+    "items": [
+      {
+        "code": "business-ethics-and-governance",
+        "label": "Business ethics and governance",
+        "value": 30,
+        "page": 45
+      },
+      {
+        "code": "economic-and-financial-literacy",
+        "label": "Economic and financial literacy",
+        "value": 22,
+        "page": 45
+      },
+      {
+        "code": "financial-and-operations-management",
+        "label": "Financial and operations management",
+        "value": 16,
+        "page": 45
+      },
+      {
+        "code": "quality-and-risk-management",
+        "label": "Quality and risk management",
+        "value": 36,
+        "page": 45
+      },
+      {
+        "code": "talent-management",
+        "label": "Talent management",
+        "value": 36,
+        "page": 45
+      },
+      {
+        "code": "analytical-and-systems-thinking",
+        "label": "Analytical and systems thinking",
+        "value": 45,
+        "page": 45
+      },
+      {
+        "code": "creative-thinking",
+        "label": "Creative thinking",
+        "value": 46,
+        "page": 45
+      },
+      {
+        "code": "mathematical-and-statistical-thinking",
+        "label": "Mathematical and statistical thinking",
+        "value": 18,
+        "page": 45
+      },
+      {
+        "code": "multilingualism",
+        "label": "Multilingualism",
+        "value": 1,
+        "page": 45
+      },
+      {
+        "code": "verbal-and-written-communication",
+        "label": "Verbal and written communication",
+        "value": 13,
+        "page": 45
+      },
+      {
+        "code": "energy-and-environmental-systems-literacy",
+        "label": "Energy and environmental systems literacy",
+        "value": 19,
+        "page": 45
+      },
+      {
+        "code": "energy-and-utilities-management",
+        "label": "Energy and utilities management",
+        "value": 10,
+        "page": 45
+      },
+      {
+        "code": "sustainable-resource-management",
+        "label": "Sustainable resource management",
+        "value": 29,
+        "page": 45
+      },
+      {
+        "code": "assisting-and-caring",
+        "label": "Assisting and caring",
+        "value": 4,
+        "page": 45
+      },
+      {
+        "code": "customer-service-and-service-orientation",
+        "label": "Customer service and service orientation",
+        "value": 22,
+        "page": 45
+      },
+      {
+        "code": "marketing-and-media",
+        "label": "Marketing and media",
+        "value": 2,
+        "page": 45
+      },
+      {
+        "code": "constructing-and-installing",
+        "label": "Constructing and installing",
+        "value": -3,
+        "page": 45
+      },
+      {
+        "code": "handling-and-processing-material-resources",
+        "label": "Handling and processing material resources",
+        "value": -9,
+        "page": 45
+      },
+      {
+        "code": "operating-equipment-and-machinery",
+        "label": "Operating equipment and machinery",
+        "value": -1,
+        "page": 45
+      },
+      {
+        "code": "agility-flexibility-and-resilience",
+        "label": "Agility, flexibility and resilience",
+        "value": 53,
+        "page": 45
+      },
+      {
+        "code": "attention-to-detail-and-dependability",
+        "label": "Attention to detail and dependability",
+        "value": 19,
+        "page": 45
+      },
+      {
+        "code": "curiosity-and-lifelong-learning",
+        "label": "Curiosity and lifelong learning",
+        "value": 47,
+        "page": 45
+      },
+      {
+        "code": "motivation-and-self-awareness",
+        "label": "Motivation and self-awareness",
+        "value": 34,
+        "page": 45
+      },
+      {
+        "code": "ai-literacy",
+        "label": "AI literacy",
+        "value": 70,
+        "page": 45
+      },
+      {
+        "code": "ai-automation-and-data-application",
+        "label": "AI, automation and data application",
+        "value": 69,
+        "page": 45
+      },
+      {
+        "code": "autonomous-systems-application-and-design",
+        "label": "Autonomous systems application and design",
+        "value": 28,
+        "page": 45
+      },
+      {
+        "code": "cybersecurity-and-networks",
+        "label": "Cybersecurity and networks",
+        "value": 57,
+        "page": 45
+      },
+      {
+        "code": "design-and-user-experience",
+        "label": "Design and user experience",
+        "value": 24,
+        "page": 45
+      },
+      {
+        "code": "programming",
+        "label": "Programming",
+        "value": 0,
+        "page": 45
+      },
+      {
+        "code": "technological-literacy",
+        "label": "Technological literacy (excluding AI)",
+        "value": 52,
+        "page": 45
+      },
+      {
+        "code": "active-listening-and-empathy",
+        "label": "Active listening and empathy",
+        "value": 32,
+        "page": 45
+      },
+      {
+        "code": "collaboration",
+        "label": "Collaboration",
+        "value": 38,
+        "page": 45
+      },
+      {
+        "code": "leadership-and-social-influence",
+        "label": "Leadership and social influence",
+        "value": 43,
+        "page": 45
+      },
+      {
+        "code": "mentoring-and-teaching",
+        "label": "Mentoring and teaching",
+        "value": 24,
+        "page": 45
+      }
+    ],
+    "note": "Gew\u00e4hlt wurde die Europa-Spalte statt des Schweizer Profils: F\u00fcr die Schweiz weist der Bericht nur rund 34 antwortende Firmen aus, zu wenige f\u00fcr eine Rangfolge \u00fcber 34 F\u00e4higkeiten.",
+    "retrieved_at": "2026-12-11"
+  }
+]

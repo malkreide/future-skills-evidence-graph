@@ -98,6 +98,14 @@ catalog approaches ~5,000 sources.
   coverage scores are editorial judgments; how they were assessed, the label
   thresholds, and the method's limits are documented in
   [docs/lehrplan21-coverage-methodik.md](docs/lehrplan21-coverage-methodik.md).
+- `SignalSource` / `SignalCrosswalk` (`data/signals/`, `data/signal_crosswalks/`):
+  labour-market signals for the optional corridor layer in the radar (off by
+  default). Each source is ranked only within itself; a corridor appears only
+  where two sources of different signal type (expectation vs. observation) and
+  different publishers cover a skill, and `validate_data.py` refuses a data set
+  with fewer than two such sources. Signals are context, not evidence: they
+  never enter a score. Method, sources and limits:
+  [docs/arbeitsmarkt-signale-methodik.md](docs/arbeitsmarkt-signale-methodik.md).
 
 Each active skill must reference at least one supporting claim. Each claim must reference
 at least one source. Candidate records may be incomplete, but must remain visibly marked
