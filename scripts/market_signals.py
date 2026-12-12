@@ -16,6 +16,10 @@ Regeln (Methodik: docs/arbeitsmarkt-signale-methodik.md):
   "keine_quelle" - nie ein Wert 0.
 - Eine Rangquelle, die nur die ersten N Raenge publiziert, liefert fuer
   alles darunter "nicht unter den Top N", keinen Rangwert.
+- Eine Quelle, die sich nicht ranken laesst (weniger als MIN_UNIVERSE
+  Eintraege in ihrer Taxonomie), liefert keine Position - nie die hoechste.
+  Ein einzelner Anteil ("1,8 % der Inserate") ist Rang 1 von 1, sagt aber
+  nichts darueber, wie weit oben der Skill steht.
 """
 
 from __future__ import annotations
@@ -25,6 +29,9 @@ from itertools import combinations
 from typing import Any
 
 MAX_POSITION = 3.0
+# Ein Rang braucht etwas, womit verglichen wird. Mit weniger Eintraegen im
+# Universum einer Quelle gibt es keine Position (Formel: N - 1 im Nenner).
+MIN_UNIVERSE = 2
 SIGNAL_TYPES = ("erwartung", "beobachtung")
 CORRIDOR_MATCHES = ("direkt", "teilweise")
 
@@ -42,9 +49,9 @@ def _universe(source: dict[str, Any]) -> int:
     return len(source["items"])
 
 
-def _position(rank: float, universe: int) -> float:
-    if universe < 2:
-        return MAX_POSITION
+def _position(rank: float, universe: int) -> float | None:
+    if universe < MIN_UNIVERSE:
+        return None
     return round(MAX_POSITION * (1 - (rank - 1) / (universe - 1)), 3)
 
 
@@ -70,23 +77,35 @@ def source_ranks(source: dict[str, Any]) -> dict[str, float]:
     return ranks
 
 
-def source_positions(source: dict[str, Any]) -> dict[str, float]:
-    """Position 0-3 je Eintrag: 3 = Rang 1, 0 = letzter Rang der Quelle."""
+def source_positions(source: dict[str, Any]) -> dict[str, float | None]:
+    """Position 0-3 je Eintrag: 3 = Rang 1, 0 = letzter Rang der Quelle.
+
+    None, wenn sich die Quelle nicht ranken laesst (siehe MIN_UNIVERSE).
+    """
     universe = _universe(source)
     return {code: _position(rank, universe) for code, rank in source_ranks(source).items()}
 
 
+def _value_text(source: dict[str, Any], item: dict[str, Any]) -> str:
+    value = item["value"]
+    sign = "+" if value > 0 else ""
+    return f"{sign}{value:g} {source['scale']['unit']}"
+
+
 def _raw_label(source: dict[str, Any], item: dict[str, Any] | None, rank: float | None) -> str:
     universe = _universe(source)
+    if universe < MIN_UNIVERSE:
+        text = f"nicht rangierbar: {universe} Eintrag in der Quelle, ein Rang braucht mindestens {MIN_UNIVERSE}"
+        if item is not None and source["scale"]["kind"] == "wert":
+            text += f" ({_value_text(source, item)})"
+        return text
     if item is None:
         published = source["scale"].get("published_ranks", universe)
         return f"nicht unter den Top {published} (von {universe})"
     rank_text = f"{rank:g}"
     if source["scale"]["kind"] == "rang":
         return f"Rang {rank_text} von {universe}"
-    value = item["value"]
-    sign = "+" if value > 0 else ""
-    return f"Rang {rank_text} von {universe} ({sign}{value:g} {source['scale']['unit']})"
+    return f"Rang {rank_text} von {universe} ({_value_text(source, item)})"
 
 
 def _corridor_pair(entries: list[dict[str, Any]]) -> bool:
@@ -112,7 +131,8 @@ def skill_signal(
                 continue
             item = items.get(mapping["item_code"])
             rank = ranks.get(mapping["item_code"])
-            ranked = item is not None and rank is not None
+            position = _position(rank, universe) if item is not None and rank is not None else None
+            ranked = position is not None
             entries.append(
                 {
                     "source_id": source["id"],
@@ -123,7 +143,7 @@ def skill_signal(
                     "item_label": item["label"] if item else mapping["item_label"],
                     "match": mapping["match"],
                     "rank": rank if ranked else None,
-                    "position": _position(rank, universe) if ranked else None,
+                    "position": position,
                     "raw_label": _raw_label(source, item, rank),
                     "page": item["page"] if item else None,
                     "in_corridor": ranked and mapping["match"] in CORRIDOR_MATCHES,
@@ -230,6 +250,12 @@ def source_problems(source: dict[str, Any]) -> list[str]:
         if count > 1:
             problems.append(f"signals:{source_id} item {code} kommt {count}-mal vor")
     scale = source.get("scale", {})
+    countable = items if scale.get("kind") == "wert" else scale.get("universe_codes", [])
+    if scale.get("kind") in ("wert", "rang") and len(countable) < MIN_UNIVERSE:
+        problems.append(
+            f"signals:{source_id} laesst sich nicht ranken: {len(countable)} Eintrag/Eintraege "
+            f"in der Taxonomie, mindestens {MIN_UNIVERSE} noetig"
+        )
     if scale.get("kind") == "wert":
         for item in items:
             if "value" not in item or "rank" in item:
