@@ -90,6 +90,20 @@ von 24 Gruppen. Eine Gruppe ausserhalb der Top 10 hat keinen Rangwert; sie
 erscheint als «nicht unter den Top 10 (von 24)» und zählt nicht für den
 Korridor. Sie wird nie als 0 gezeichnet.
 
+**Nicht rangierbar ist nicht stark.** Ein Rang braucht etwas, womit
+verglichen wird. Eine Quelle mit nur einem Eintrag in ihrer Taxonomie,
+etwa ein einzelner Anteil wie «1,8 % der Schweizer Inserate verlangen einen
+KI-Skill» (PwC AI Jobs Barometer 2026), ist Rang 1 von 1. Das sagt nichts
+darüber, wie weit oben der Skill steht. Die Formel oben hätte für `N = 1`
+keinen Nenner; früher setzte der Code solche Einträge auf die Höchstposition
+3 und hätte zusammen mit dem WEF-Rang 1 einen Korridor 3–3 gezeichnet,
+also eine Bestätigung, die die Quelle nicht hergibt. Deshalb gilt doppelt:
+`validate_data.py` lehnt Quellen mit weniger als zwei Einträgen
+(Wertquellen) beziehungsweise weniger als zwei Codes im Universum
+(Rangquellen) ab, und die Berechnung gibt ihnen keine Position, auch dann,
+wenn sie ohne Validierung gebaut wird. Im Tooltip steht «nicht rangierbar».
+Ein solcher Anteil kann Kontext sein, aber kein Korridor.
+
 ## Zuordnung: Crosswalks
 
 Jede Quelle hat ihre eigene Taxonomie. Die Brücke zu den Future Skills
@@ -152,8 +166,9 @@ gleich lautend im Zyklus-Filter des Dashboards; ein Test prüft das.
 2. Für eine neue Taxonomie die Zuordnungen nach
    `schemas/signal_crosswalk.schema.json` in `data/signal_crosswalks/`
    anlegen, jede mit Stärke und Begründung.
-3. `python scripts/validate_data.py` prüft Schema, Ränge, Codes, Lernenden-Skills
-   und die Zwei-Quellen-Regel.
+3. `python scripts/validate_data.py` prüft Schema, Ränge, Codes, Lernenden-Skills,
+   die Rangierbarkeit (mindestens zwei Einträge im Universum) und die
+   Zwei-Quellen-Regel.
 
 ## Grenzen
 

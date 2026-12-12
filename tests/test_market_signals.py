@@ -8,6 +8,8 @@ rule is taken out (see the Gegenprobe table in the pull request):
 - a corridor needs two sources of different signal type AND publisher;
 - proxy mappings and ranks below a source's published top N never make a
   corridor, and an unpublished rank is never read as 0;
+- a source that cannot be ranked (fewer than two entries in its universe)
+  gets no position, never the top one, and the validator rejects it;
 - a cycle whose children enter the labour market after every expectation
   horizon gets no signal;
 - the repository must hold at least two independent sources (Zwei-Quellen-Regel);
@@ -108,6 +110,14 @@ class NormalizationTests(unittest.TestCase):
         self.assertAlmostEqual(positions["T2"], 2.870, places=3)
         self.assertAlmostEqual(positions["T10"], 1.826, places=3)
 
+    def test_a_source_that_cannot_be_ranked_has_no_position_not_the_top_one(self) -> None:
+        # One share ("1.8 % of postings ask for AI skills") is rank 1 of 1.
+        # That says nothing about how high the skill stands, so: no position.
+        single_value = value_source("s", "beobachtung", "P", {"ai": 1.8})
+        self.assertEqual(ms.source_positions(single_value), {"ai": None})
+        single_rank = rank_source("r", "beobachtung", "B", {"T1": 1}, ["T1"], 1)
+        self.assertEqual(ms.source_positions(single_rank), {"T1": None})
+
 
 class CorridorTests(unittest.TestCase):
     def setUp(self) -> None:
@@ -154,6 +164,23 @@ class CorridorTests(unittest.TestCase):
         self.assertIsNone(unranked["rank"])
         self.assertFalse(unranked["in_corridor"])
         self.assertIn("nicht unter den Top 10 (von 24)", unranked["raw_label"])
+
+    def test_a_source_that_cannot_be_ranked_never_completes_a_corridor(self) -> None:
+        # The case found while checking the PwC AI Jobs Barometer: a single
+        # share next to the WEF rank 1 used to draw a corridor 3.0-3.0, i.e.
+        # "the observation confirms rank 1" although the share was 1.8 %.
+        share = value_source("pwc", "beobachtung", "PwC", {"ai": 1.8}, taxonomy="tax-p", horizon=(2025, 2025))
+        share["scale"]["unit"] = "% der Inserate"
+        mappings = [crosswalk("skill-a", "tax-a", "x"), crosswalk("skill-a", "tax-p", "ai", "teilweise")]
+        result = ms.skill_signal("skill-a", [self.expectation, share], mappings)
+        self.assertEqual(result["status"], "eine_quelle")
+        self.assertIsNone(result["low"])
+        unrankable = next(entry for entry in result["entries"] if entry["source_id"] == "pwc")
+        self.assertIsNone(unrankable["position"])
+        self.assertIsNone(unrankable["rank"])
+        self.assertFalse(unrankable["in_corridor"])
+        self.assertIn("nicht rangierbar", unrankable["raw_label"])
+        self.assertIn("1.8 % der Inserate", unrankable["raw_label"])
 
     def test_skill_without_mapping_has_no_source(self) -> None:
         result = ms.skill_signal("skill-b", [self.expectation, self.observation], [])
@@ -246,6 +273,22 @@ class ValidationTests(unittest.TestCase):
         del expectation["items"][0]["value"]
         errors = self.signal_errors([expectation, self.source("beobachtung")])
         self.assertTrue(any("braucht value" in error for error in errors), errors)
+
+    def test_value_source_with_a_single_item_is_rejected(self) -> None:
+        expectation = self.source("erwartung")
+        expectation["items"] = expectation["items"][:1]
+        errors = self.signal_errors([expectation, self.source("beobachtung")])
+        self.assertTrue(any("laesst sich nicht ranken" in error for error in errors), errors)
+
+    def test_rank_source_with_a_single_code_universe_is_rejected(self) -> None:
+        observation = self.source("beobachtung")
+        first = observation["items"][0]
+        first["rank"] = 1
+        observation["items"] = [first]
+        observation["scale"]["universe_codes"] = [first["code"]]
+        observation["scale"]["published_ranks"] = 1
+        errors = self.signal_errors([self.source("erwartung"), observation])
+        self.assertTrue(any("laesst sich nicht ranken" in error for error in errors), errors)
 
     def test_crosswalk_to_an_unknown_code_is_rejected(self) -> None:
         crosswalks = copy.deepcopy(self.crosswalks)

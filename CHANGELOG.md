@@ -60,6 +60,16 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Fixed
 
+- **Arbeitsmarkt-Signale: keine Scheinkorridore aus nicht rangierbaren
+  Quellen.** Eine Quelle mit nur einem Eintrag in ihrer Taxonomie (etwa ein
+  einzelner Anteil «1,8 % der Inserate verlangen KI-Skills») erhielt die
+  Höchstposition 3, und die Validierung liess sie durch. Zusammen mit dem
+  WEF-Rang 1 hätte das auf der Achse AI Literacy einen Korridor 3–3
+  gezeichnet. Gefunden bei der Prüfung des PwC AI Jobs Barometer 2026 als
+  KI-Beobachtungsquelle; im Repository war keine solche Quelle. Jetzt
+  lehnt `validate_data.py` Quellen mit weniger als zwei Einträgen im
+  Universum ab, und `market_signals.py` gibt ihnen keine Position, auch
+  ohne Validierung. Der Tooltip zeigt «nicht rangierbar».
 - **Netzdiagramm im dunklen Modus: eigene Diagrammfarben.** Das Netz
   zeichnete «Future Evidence» und «LP21-Abdeckung» mit den Texttokens
   `--blue`/`--green`. Für Text sind sie richtig (hell genug für Kontrast),
