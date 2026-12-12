@@ -15,7 +15,7 @@
     ],
     "coverage_score": 1.6,
     "coverage_label": "teilweise",
-    "evidence_path": "Future Skill wird durch UNESCO AI Competency Framework und AI-Literacy-Forschung gestuetzt; LP21-Bezug liegt primaer im Modullehrplan Medien und Informatik.",
+    "evidence_path": "Future Skill wird durch UNESCO AI Competency Framework und AI-Literacy-Forschung gest\u00fctzt; LP21-Bezug liegt prim\u00e4r im Modullehrplan Medien und Informatik.",
     "created_at": "2026-04-28"
   },
   {
@@ -23,9 +23,9 @@
     "skill_id": "skill-critical-thinking",
     "framework": "Lehrplan 21",
     "framework_url": "https://v-ef.lehrplan.ch/index.php?code=e%7C200%7C3",
-    "competency": "Methodische Kompetenzen: Informationen nutzen und Aufgaben/Probleme loesen",
+    "competency": "Methodische Kompetenzen: Informationen nutzen und Aufgaben/Probleme l\u00f6sen",
     "mapping_strength": "strong",
-    "rationale": "Kritisches Pruefen von Informationen ist in den methodischen Kompetenzen und im Medienbereich angelegt.",
+    "rationale": "Kritisches Pr\u00fcfen von Informationen ist in den methodischen Kompetenzen und im Medienbereich angelegt.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "\u00dcberfachliche Kompetenzen",
     "cycles": [
@@ -35,7 +35,7 @@
     ],
     "coverage_score": 2.3,
     "coverage_label": "teilweise",
-    "evidence_path": "Future Skill wird durch GenAI-Guidance und digitale Informationskompetenz gestuetzt; LP21-Bezug liegt bei Informationen nutzen, Problemloesen und Medienreflexion.",
+    "evidence_path": "Future Skill wird durch GenAI-Guidance und digitale Informationskompetenz gest\u00fctzt; LP21-Bezug liegt bei Informationen nutzen, Probleml\u00f6sen und Medienreflexion.",
     "created_at": "2026-04-28"
   },
   {
@@ -45,7 +45,7 @@
     "framework_url": "https://www.lehrplan21.ch/medien-und-informatik",
     "competency": "Informatik: Daten darstellen, strukturieren und auswerten",
     "mapping_strength": "strong",
-    "rationale": "Der Informatikbereich enthaelt einen direkten Datenbezug; AI-Modellgrenzen und datenbasierte Evidenzurteile muessen ergaenzt werden.",
+    "rationale": "Der Informatikbereich enth\u00e4lt einen direkten Datenbezug; AI-Modellgrenzen und datenbasierte Evidenzurteile m\u00fcssen erg\u00e4nzt werden.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "Medien und Informatik",
     "cycles": [
@@ -54,7 +54,7 @@
     ],
     "coverage_score": 2.6,
     "coverage_label": "gut abgedeckt",
-    "evidence_path": "Future Skill wird durch DigComp und AI/Big-Data-Signale gestuetzt; LP21-Bezug ist der Daten-Kompetenzbereich im Modullehrplan Medien und Informatik.",
+    "evidence_path": "Future Skill wird durch DigComp und AI/Big-Data-Signale gest\u00fctzt; LP21-Bezug ist der Daten-Kompetenzbereich im Modullehrplan Medien und Informatik.",
     "created_at": "2026-04-28"
   },
   {
@@ -74,7 +74,7 @@
     ],
     "coverage_score": 2.8,
     "coverage_label": "gut abgedeckt",
-    "evidence_path": "Future Skill wird durch DigComp und Bildungs-Evidenz gestuetzt; LP21-Bezug ist direkt im Medienbereich sichtbar.",
+    "evidence_path": "Future Skill wird durch DigComp und Bildungs-Evidenz gest\u00fctzt; LP21-Bezug ist direkt im Medienbereich sichtbar.",
     "created_at": "2026-04-28"
   },
   {
@@ -93,7 +93,7 @@
     ],
     "coverage_score": 1.7,
     "coverage_label": "teilweise",
-    "evidence_path": "Future Skill wird durch UNESCO, UNICEF und NIST gestuetzt; LP21-Bezug liegt bei Verantwortung, Datenschutz und sicherer Datenverarbeitung.",
+    "evidence_path": "Future Skill wird durch UNESCO, UNICEF und NIST gest\u00fctzt; LP21-Bezug liegt bei Verantwortung, Datenschutz und sicherer Datenverarbeitung.",
     "created_at": "2026-04-28"
   },
   {
@@ -101,7 +101,7 @@
     "skill_id": "skill-self-regulated-learning",
     "framework": "Lehrplan 21",
     "framework_url": "https://v-ef.lehrplan.ch/index.php?code=e%7C200%7C3",
-    "competency": "Personale Kompetenzen: Selbstreflexion, Selbststaendigkeit und Eigenstaendigkeit",
+    "competency": "Personale Kompetenzen: Selbstreflexion, Selbstst\u00e4ndigkeit und Eigenst\u00e4ndigkeit",
     "mapping_strength": "strong",
     "rationale": "Selbstreguliertes Lernen ist eng mit den personalen Kompetenzen des LP21 verbunden.",
     "framework_group": "Lehrplan 21",
@@ -113,7 +113,7 @@
     ],
     "coverage_score": 2.8,
     "coverage_label": "gut abgedeckt",
-    "evidence_path": "Future Skill wird durch Lernwissenschaft und OECD-Kompetenzen gestuetzt; LP21-Bezug liegt in Selbstreflexion und Selbststaendigkeit.",
+    "evidence_path": "Future Skill wird durch Lernwissenschaft und OECD-Kompetenzen gest\u00fctzt; LP21-Bezug liegt in Selbstreflexion und Selbstst\u00e4ndigkeit.",
     "created_at": "2026-04-28"
   },
   {
@@ -121,9 +121,9 @@
     "skill_id": "skill-creative-problem-solving",
     "framework": "Lehrplan 21",
     "framework_url": "https://v-ef.lehrplan.ch/index.php?code=e%7C200%7C3",
-    "competency": "Methodische Kompetenzen: Aufgaben/Probleme loesen",
+    "competency": "Methodische Kompetenzen: Aufgaben/Probleme l\u00f6sen",
     "mapping_strength": "moderate",
-    "rationale": "Problemloesen ist im LP21 angelegt; kreative Ideengenerierung und Bewertung offener Loesungen sind weniger explizit ausgewiesen.",
+    "rationale": "Probleml\u00f6sen ist im LP21 angelegt; kreative Ideengenerierung und Bewertung offener L\u00f6sungen sind weniger explizit ausgewiesen.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "\u00dcberfachliche Kompetenzen",
     "cycles": [
@@ -133,7 +133,7 @@
     ],
     "coverage_score": 2.1,
     "coverage_label": "teilweise",
-    "evidence_path": "Future Skill wird durch OECD/PISA Creative Thinking und transformative Kompetenzen gestuetzt; LP21-Bezug liegt bei methodischem Problemloesen.",
+    "evidence_path": "Future Skill wird durch OECD/PISA Creative Thinking und transformative Kompetenzen gest\u00fctzt; LP21-Bezug liegt bei methodischem Probleml\u00f6sen.",
     "created_at": "2026-04-28"
   },
   {
@@ -141,9 +141,9 @@
     "skill_id": "skill-collaborative-problem-solving",
     "framework": "Lehrplan 21",
     "framework_url": "https://v-ef.lehrplan.ch/index.php?code=e%7C200%7C3",
-    "competency": "Soziale Kompetenzen: Dialog, Kooperation, Konfliktfaehigkeit und Umgang mit Vielfalt",
+    "competency": "Soziale Kompetenzen: Dialog, Kooperation, Konfliktf\u00e4higkeit und Umgang mit Vielfalt",
     "mapping_strength": "strong",
-    "rationale": "Kollaboratives Problemloesen ist stark mit den sozialen Kompetenzen des LP21 verbunden.",
+    "rationale": "Kollaboratives Probleml\u00f6sen ist stark mit den sozialen Kompetenzen des LP21 verbunden.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "\u00dcberfachliche Kompetenzen",
     "cycles": [
@@ -153,7 +153,7 @@
     ],
     "coverage_score": 2.7,
     "coverage_label": "gut abgedeckt",
-    "evidence_path": "Future Skill wird durch UNESCO-Futures und Future-School-Modelle gestuetzt; LP21-Bezug liegt bei Kooperation und Konfliktfaehigkeit.",
+    "evidence_path": "Future Skill wird durch UNESCO-Futures und Future-School-Modelle gest\u00fctzt; LP21-Bezug liegt bei Kooperation und Konfliktf\u00e4higkeit.",
     "created_at": "2026-04-28"
   },
   {
@@ -163,7 +163,7 @@
     "framework_url": "https://www.lehrplan21.ch/medien-und-informatik",
     "competency": "Informatik: Aufbau und Funktionsweise informationsverarbeitender Systeme",
     "mapping_strength": "moderate",
-    "rationale": "LP21 enthaelt Systemaspekte in Informatik und fachuebergreifenden Themen; komplexes sozio-technisches Systemdenken ist aber nur teilweise sichtbar.",
+    "rationale": "LP21 enth\u00e4lt Systemaspekte in Informatik und fach\u00fcbergreifenden Themen; komplexes sozio-technisches Systemdenken ist aber nur teilweise sichtbar.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "Medien und Informatik",
     "cycles": [
@@ -172,7 +172,7 @@
     ],
     "coverage_score": 1.5,
     "coverage_label": "teilweise",
-    "evidence_path": "Future Skill wird durch AI-Systemdesign, AI-Risk-Reasoning und OECD-Komplexitaet gestuetzt; LP21-Bezug liegt bei Informationssystemen und Problemloesen.",
+    "evidence_path": "Future Skill wird durch AI-Systemdesign, AI-Risk-Reasoning und OECD-Komplexit\u00e4t gest\u00fctzt; LP21-Bezug liegt bei Informationssystemen und Probleml\u00f6sen.",
     "created_at": "2026-04-28"
   },
   {
@@ -180,9 +180,9 @@
     "skill_id": "skill-resilience-adaptability",
     "framework": "Lehrplan 21",
     "framework_url": "https://v-ef.lehrplan.ch/index.php?code=e%7C200%7C3",
-    "competency": "Personale Kompetenzen: Selbstreflexion, Selbststaendigkeit und Eigenstaendigkeit",
+    "competency": "Personale Kompetenzen: Selbstreflexion, Selbstst\u00e4ndigkeit und Eigenst\u00e4ndigkeit",
     "mapping_strength": "moderate",
-    "rationale": "LP21 deckt personale Entwicklung ab; Resilienz, Anpassungsfaehigkeit und Lernen unter technologischer Unsicherheit sollten expliziter gemacht werden.",
+    "rationale": "LP21 deckt personale Entwicklung ab; Resilienz, Anpassungsf\u00e4higkeit und Lernen unter technologischer Unsicherheit sollten expliziter gemacht werden.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "\u00dcberfachliche Kompetenzen",
     "cycles": [
@@ -192,7 +192,7 @@
     ],
     "coverage_score": 1.9,
     "coverage_label": "teilweise",
-    "evidence_path": "Future Skill wird durch WEF-Skill-Signale und OECD-Agency gestuetzt; LP21-Bezug liegt bei personalen Kompetenzen.",
+    "evidence_path": "Future Skill wird durch WEF-Skill-Signale und OECD-Agency gest\u00fctzt; LP21-Bezug liegt bei personalen Kompetenzen.",
     "created_at": "2026-04-28"
   },
   {
@@ -211,7 +211,7 @@
     ],
     "coverage_score": 1.4,
     "coverage_label": "Zukunftsluecke",
-    "evidence_path": "Future Skill wird durch AI4K12-Big-Ideas, einen K-12-Systematic-Review und empirische Klassenzimmer-Studien gestuetzt; LP21-Bezug liegt bei Algorithmen und Datenverarbeitung, ohne explizite ML-/KI-Konzepte.",
+    "evidence_path": "Future Skill wird durch AI4K12-Big-Ideas, einen K-12-Systematic-Review und empirische Klassenzimmer-Studien gest\u00fctzt; LP21-Bezug liegt bei Algorithmen und Datenverarbeitung, ohne explizite ML-/KI-Konzepte.",
     "created_at": "2026-06-22"
   },
   {
@@ -219,7 +219,7 @@
     "skill_id": "skill-ai-everyday-recognition",
     "framework": "Lehrplan 21",
     "framework_url": "https://www.lehrplan21.ch/medien-und-informatik",
-    "competency": "Medien: Medien und Medienbeitraege verstehen; Informatiksysteme im Alltag erkennen und reflektieren",
+    "competency": "Medien: Medien und Medienbeitr\u00e4ge verstehen; Informatiksysteme im Alltag erkennen und reflektieren",
     "mapping_strength": "moderate",
     "rationale": "LP21 adressiert das Verstehen und Reflektieren von Medien und digitalen Systemen im Alltag; das gezielte Erkennen von KI/Algorithmen in Alltagswerkzeugen bleibt aber nur teilweise ausgewiesen.",
     "framework_group": "Lehrplan 21",
@@ -231,7 +231,7 @@
     ],
     "coverage_score": 1.7,
     "coverage_label": "teilweise",
-    "evidence_path": "Future Skill wird durch Early-Childhood- und Familien-Studien zu algorithmischer Wahrnehmung gestuetzt; LP21-Bezug liegt bei Medienreflexion und dem Erkennen von Informatiksystemen im Alltag.",
+    "evidence_path": "Future Skill wird durch Early-Childhood- und Familien-Studien zu algorithmischer Wahrnehmung gest\u00fctzt; LP21-Bezug liegt bei Medienreflexion und dem Erkennen von Informatiksystemen im Alltag.",
     "created_at": "2026-06-22"
   },
   {
@@ -241,7 +241,7 @@
     "framework_url": "https://www.lehrplan21.ch/medien-und-informatik",
     "competency": "Medien und Informatik: verantwortungsvoller Umgang mit Medien, Daten und digitalen Werkzeugen",
     "mapping_strength": "weak",
-    "rationale": "Generative KI ist im LP21 nicht vorgesehen; Anknuepfungspunkte bestehen nur ueber den allgemeinen verantwortungsvollen Umgang mit Medien und Daten.",
+    "rationale": "Generative KI ist im LP21 nicht vorgesehen; Ankn\u00fcpfungspunkte bestehen nur \u00fcber den allgemeinen verantwortungsvollen Umgang mit Medien und Daten.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "Medien und Informatik",
     "cycles": [
@@ -249,7 +249,7 @@
     ],
     "coverage_score": 0.8,
     "coverage_label": "Zukunftsluecke",
-    "evidence_path": "Future Skill wird durch UNESCO-GenAI-Guidance und einen ChatGPT-Rapid-Review gestuetzt; LP21 enthaelt keinen expliziten Bezug zu generativer KI.",
+    "evidence_path": "Future Skill wird durch UNESCO-GenAI-Guidance und einen ChatGPT-Rapid-Review gest\u00fctzt; LP21 enth\u00e4lt keinen expliziten Bezug zu generativer KI.",
     "created_at": "2026-06-22"
   },
   {
@@ -259,7 +259,7 @@
     "framework_url": "https://www.lehrplan21.ch/medien-und-informatik",
     "competency": "Medien und Informatik: entwicklungsorientierte erste Begegnungen mit Medien im Zyklus 1 (ohne explizite Informatik-/KI-Kompetenzen)",
     "mapping_strength": "weak",
-    "rationale": "Der Lehrplan 21 sieht im Zyklus 1 (Kindergarten) keine expliziten Informatik- oder KI-Kompetenzen vor; formale Medien-und-Informatik-Kompetenzen beginnen erst im Zyklus 2. Fruehkindliche KI-Grundbildung ist damit im LP21 eine Zukunftsluecke.",
+    "rationale": "Der Lehrplan 21 sieht im Zyklus 1 (Kindergarten) keine expliziten Informatik- oder KI-Kompetenzen vor; formale Medien-und-Informatik-Kompetenzen beginnen erst im Zyklus 2. Fr\u00fchkindliche KI-Grundbildung ist damit im LP21 eine Zukunftsl\u00fccke.",
     "framework_group": "Lehrplan 21",
     "curriculum_area": "Medien und Informatik",
     "cycles": [
@@ -267,7 +267,7 @@
     ],
     "coverage_score": 0.8,
     "coverage_label": "Zukunftsluecke",
-    "evidence_path": "Gestuetzt durch reviewte Vorschul-Studien (Hongkong-Kindergarten-Interventionsstudie, validiertes AI4KGA-Assessment, Elternperzeptionen); ein expliziter LP21-Bezug fehlt im Zyklus 1 weitgehend.",
+    "evidence_path": "Gest\u00fctzt durch reviewte Vorschul-Studien (Hongkong-Kindergarten-Interventionsstudie, validiertes AI4KGA-Assessment, Elternperzeptionen); ein expliziter LP21-Bezug fehlt im Zyklus 1 weitgehend.",
     "created_at": "2026-06-23"
   }
 ]
