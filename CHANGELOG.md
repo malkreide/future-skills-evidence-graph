@@ -14,6 +14,23 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Added
 
+- **Die PDF-Anleitung für Bewertende lässt sich aus dem Repository bauen.**
+  `scripts/build_rater_guide.py` macht aus `docs/anleitung-bewertungsbogen.md`
+  das PDF, das mit dem Excel-Bogen verschickt wird, dazu die Seite, aus der
+  es gedruckt wird, und eine Fassung für den Bildschirm. Bisher lag dieses
+  Skript nur in einem Arbeitsverzeichnis und ging mit ihm verloren. Die
+  Abbildung des Blatts «Bewertung» wird aus dem Bogen gezeichnet, der
+  mitgegeben wird (`--worksheet`): seine Spalten in seiner Reihenfolge, die
+  Auswahlliste der ersten Spalte vollständig. Die Notiz für die
+  Projektleitung am Anfang der Anleitung wird abgeschnitten; jeder andere
+  Kommentar und jede Abbildungsmarke, die das Skript nicht kennt, hält den
+  Bau an. Gedruckt wird mit einem Chromium oder Chrome ohne Fenster
+  (`--browser`, `$CHROME` oder Suchpfad). Ohne Browser entstehen die Seiten,
+  ein älteres PDF im Zielordner wird gelöscht, und der Lauf endet mit einem
+  Fehler; `--html-only` verlangt das ausdrücklich. `make rater-handout`
+  erzeugt Bogen und Anleitung zusammen. Neue Entwicklungsabhängigkeit:
+  `Markdown==3.11.4`, nur in diesem Skript und dort verzögert importiert.
+
 - **Netzdiagramm: zuschaltbarer Layer «Arbeitsmarkt-Signale».** Die Kinder
   von heute wechseln irgendwann in den Beruf; der Layer zeigt neben Evidenz
   und LP21-Abdeckung, wie unabhängige Arbeitsmarktquellen die Skills
