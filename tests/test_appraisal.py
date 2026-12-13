@@ -875,8 +875,9 @@ class NarrowedWorksheetTests(unittest.TestCase):
             path = Path(tmp) / "w.json"
             path.write_text(json.dumps(worksheet), encoding="utf-8")
             comparisons = ea.second_rater_comparisons(path)
+        # Exactly the two fields asked for, in the sheet's column order.
         self.assertEqual(
-            [c.field for c in comparisons], ["evidence_certainty", "claim_type"]
+            [c.field for c in comparisons], ["claim_type", "evidence_certainty"]
         )
         for comparison in comparisons:
             with self.subTest(comparison.field):
@@ -1373,10 +1374,19 @@ class DirectionAndDesignAnchorTests(unittest.TestCase):
     def test_the_definitions_read_as_plain_text_in_the_sheet(self) -> None:
         # The rubric reaches the rater as cell text in Excel, where
         # Markdown is not rendered: "**per Zufall**" shows its asterisks.
-        for value, definition in ea.design_rubric().items():
-            with self.subTest(value):
-                self.assertNotIn("**", definition)
-                self.assertNotIn("`", definition)
+        # Every table the sheet reads from the document, not only the
+        # design one: two anchors kept their asterisks until 1.5.0.
+        tables = {
+            "study_design": ea.design_rubric(),
+            "evidence_certainty": ea.anchor_rubric(),
+            "claim_supported_by_source": ea.support_rubric(),
+            "effect_direction": ea.direction_rubric(),
+        }
+        for field, table in tables.items():
+            for value, definition in table.items():
+                with self.subTest(field, value=value):
+                    self.assertNotIn("**", definition)
+                    self.assertNotIn("`", definition)
 
     def test_the_design_anchor_names_no_case(self) -> None:
         # The definitions are written for every case at once. A case named
@@ -1572,7 +1582,7 @@ class SupportAnchorTests(unittest.TestCase):
         sys.path.insert(0, str(ROOT / "scripts"))
         from common import load_records
 
-        self.assertEqual(ap.APPRAISAL_VERSION, "1.4.0")
+        self.assertEqual(ap.APPRAISAL_VERSION, "1.5.0")
         for claim in load_records("claims"):
             if claim.get("appraisal"):
                 with self.subTest(claim["id"]):
@@ -1616,6 +1626,270 @@ class SupportAnchorTests(unittest.TestCase):
                 self.assertEqual(ap.certainty_conflicts(block), [])
             supported += block["claim_supported_by_source"] == "supported"
         self.assertEqual(supported, 57)
+
+
+class CertaintyProcedureTests(unittest.TestCase):
+    """1.5.0: the worksheet shows the rules the recorded certainty follows.
+
+    Every step the rater reads is tied here to what derive_certainty()
+    does, not to the constants the step text was built from: a step that
+    drifted from the derivation would otherwise pass on two matching
+    copies of the same mistake.
+    """
+
+    CAUSAL = {"claim_type": "causal_effect", "claim_supported_by_source": "supported"}
+    FIT = {"claim_type": "descriptive", "claim_supported_by_source": "supported"}
+
+    def setUp(self) -> None:
+        self.steps = ea.certainty_procedure()
+
+    @staticmethod
+    def _level(**fields):
+        return ap.derive_certainty(fields)[0]
+
+    def test_the_recorded_certainty_is_what_the_derivation_returns(self) -> None:
+        # The premise of showing the procedure at all, and the sentence in
+        # step 1 that says the stored rating comes about this way. A
+        # reviewer may override the derivation -- it is advisory -- so this
+        # is a tripwire, not a ban: if overrides become common, the steps
+        # no longer describe the stored rating and the comparison with a
+        # second rater has to be rethought.
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from common import load_records
+
+        gold = json.loads((ROOT / "eval" / "claim_prefill_labeled.json").read_text("utf-8"))
+        blocks = [e["gold_appraisal"] for e in gold["examples"]]
+        blocks += [c["appraisal"] for c in load_records("claims") if c.get("appraisal")]
+        same = sum(1 for b in blocks if b.get("evidence_certainty") == ap.derive_certainty(b)[0])
+        self.assertGreaterEqual(len(blocks), 100)
+        self.assertGreaterEqual(same / len(blocks), 0.95)
+        self.assertIn("So entsteht auch die gespeicherte Bewertung", self.steps["Schritt 1"])
+
+    def test_every_design_starts_where_the_derivation_starts_it(self) -> None:
+        step = self.steps["Schritt 3"]
+        ladder = step[: step.index("Bei jedem anderen claim_type")]
+        for design in ap.STUDY_DESIGN_VALUES:
+            level = self._level(**self.CAUSAL, study_design=design)
+            with self.subTest(design, level=level):
+                if level is None:
+                    # No start level: the cell stays empty, and step 2 says so.
+                    self.assertIn(design, self.steps["Schritt 2"])
+                    self.assertNotRegex(ladder, rf"(?<![a-z_]){design}(?![a-z_])")
+                    continue
+                listed = re.search(rf"(?m)^{level}: ([a-z_, ]+)$", ladder)
+                self.assertIsNotNone(listed, f"no '{level}:' line in step 3")
+                self.assertIn(design, listed.group(1).split(", "))
+
+    def test_a_claim_without_an_effect_starts_from_what_the_source_witnesses(self) -> None:
+        step = self.steps["Schritt 3"]
+        self.assertEqual(set(ea.FIT_PATH_WORDS), set(ap.FIT_BASELINE_BY_DIRECTNESS))
+        for directness, words in ea.FIT_PATH_WORDS.items():
+            level = self._level(**self.FIT, directness=directness, study_design="policy_report")
+            with self.subTest(directness):
+                self.assertIn(f"\n{level}: {words}", step)
+        # The design plays no part on this path -- which is what the old
+        # very_low anchor got wrong for a report behind a recommendation.
+        levels = {
+            self._level(**self.FIT, directness="direct", study_design=design)
+            for design in ap.STUDY_DESIGN_VALUES
+        }
+        self.assertEqual(levels, {"moderate"})
+        self.assertIn("zählt nicht das Design", step)
+        # And only causal_effect takes the design path.
+        for claim_type in ap.CLAIM_TYPE_VALUES:
+            level = self._level(claim_type=claim_type, study_design="single_case",
+                                directness="direct", claim_supported_by_source="supported")
+            with self.subTest(claim_type):
+                self.assertEqual(level, "very_low" if claim_type == "causal_effect" else "moderate")
+        self.assertIn("(claim_type = causal_effect)", step)
+
+    def test_the_sheet_says_when_the_cell_stays_empty(self) -> None:
+        step = self.steps["Schritt 2"]
+        self.assertIsNone(
+            self._level(claim_type="causal_effect", study_design="rct",
+                        claim_supported_by_source="cannot_determine")
+        )
+        self.assertIn("claim_supported_by_source = cannot_determine", step)
+        # Empty is "not determinable", never "weak": the two must not be
+        # folded into very_low, which is what both calibration raters did.
+        self.assertIn("nicht «schwach»", step)
+        self.assertIn("(claim_type = causal_effect)", step)
+
+    def test_every_downgrade_the_derivation_applies_is_named(self) -> None:
+        base = dict(self.CAUSAL, study_design="rct")
+        self.assertEqual(self._level(**base), "moderate")
+        step = self.steps["Schritt 4"]
+        cases = [
+            ({"risk_of_bias": "high"}, 1, "hohes Verzerrungsrisiko"),
+            ({"consistency": "inconsistent"}, 1, "widersprüchliche Ergebnisse"),
+            ({"heterogeneity": "high"}, 1, "hohe Heterogenität"),
+            ({"consistency": "inconsistent", "heterogeneity": "high"}, 1, "zusammen nur einmal"),
+            ({"precision": "imprecise"}, 1, "ausdrücklich unsicheres Ergebnis"),
+            ({"claim_supported_by_source": "partially_supported"}, 1,
+             "claim_supported_by_source = partially_supported"),
+            ({"comparator": "historical_control"}, 1, "früheren Jahrgang"),
+            ({"directness": "partially_direct"}, 1, "eine Stufe, wenn es nur teilweise passt"),
+            ({"directness": "indirect"}, 2, "zwei, wenn es kaum passt"),
+        ]
+        scale = ap.ORDERED_CERTAINTY
+        for change, steps_down, words in cases:
+            with self.subTest(change=change):
+                level = self._level(**{**base, **change})
+                self.assertEqual(scale.index("moderate") - scale.index(level), steps_down)
+                self.assertIn(words, step)
+        # The floor: three downgrades from moderate still end at very_low.
+        floor = self._level(**base, risk_of_bias="high", precision="imprecise",
+                            heterogeneity="high")
+        self.assertEqual(floor, "very_low")
+        self.assertIn("Tiefer als very_low geht es nicht", step)
+
+    def test_two_downgrades_apply_to_effect_claims_only(self) -> None:
+        step = self.steps["Schritt 4"]
+        marker = step.index("Nur bei Wirkungsaussagen")
+        fit = dict(self.FIT, directness="direct")
+        self.assertEqual(self._level(**fit), "moderate")
+        # After the marker: what the derivation ignores on the fit path.
+        self.assertEqual(self._level(**fit, comparator="historical_control"), "moderate")
+        for words in ("früheren Jahrgang", "nicht genau das, was die Aussage behauptet"):
+            with self.subTest(words):
+                self.assertGreater(step.index(words), marker)
+        # Before it: what applies on both paths.
+        both = [
+            ({"risk_of_bias": "high"}, "Verzerrungsrisiko"),
+            ({"heterogeneity": "high"}, "Heterogenität"),
+            ({"precision": "imprecise"}, "ausdrücklich unsicheres"),
+            ({"claim_supported_by_source": "partially_supported"}, "partially_supported"),
+        ]
+        for change, words in both:
+            with self.subTest(change=change):
+                self.assertEqual(self._level(**{**fit, **change}), "low")
+                self.assertLess(step.index(words), marker)
+
+    def test_the_upgrade_and_the_caps(self) -> None:
+        step = self.steps["Schritt 5"]
+        clean = dict(self.CAUSAL, study_design="rct", consistency="consistent",
+                     risk_of_bias="low")
+        self.assertEqual(self._level(**clean, replication="single_study"), "moderate")
+        self.assertIn("Eine einzelne Studie erreicht deshalb nie strong", step)
+        self.assertEqual(self._level(**clean, replication="multiple_studies"), "strong")
+        self.assertIn("übereinstimmende Ergebnisse aus mehreren Studien oder Kontexten", step)
+        # The bias condition holds for effect claims only.
+        unknown_bias = {**clean, "risk_of_bias": "unknown"}
+        self.assertEqual(self._level(**unknown_bias, replication="multiple_studies"), "moderate")
+        self.assertEqual(
+            self._level(**self.FIT, directness="direct", consistency="consistent",
+                        replication="multiple_contexts"),
+            "strong",
+        )
+        self.assertIn("bei Wirkungsaussagen muss er zusätzlich ein geringes Verzerrungsrisiko", step)
+        # No upgrade on top of a downgrade.
+        self.assertEqual(
+            self._level(**clean, replication="multiple_studies", precision="imprecise"), "low"
+        )
+        self.assertIn("nur, wenn in Schritt 4 nichts abgezogen wurde", step)
+        # The cap.
+        capped = {**clean, "claim_supported_by_source": "not_supported"}
+        self.assertEqual(self._level(**capped, replication="multiple_studies"), "very_low")
+        self.assertIn("not_supported gilt am Ende very_low", step)
+
+    def test_the_inputs_are_asked_before_the_certainty(self) -> None:
+        # Until 1.5.0 the first yellow column was evidence_certainty: the
+        # one answer that depends on three the rater had not reached yet.
+        for set_name in ("claim_prefill", "catalog"):
+            fields = ea.build_worksheet(set_name)["protocol"]["rated_fields"]
+            for needed in ("claim_type", "study_design", "claim_supported_by_source"):
+                with self.subTest(set_name, needed=needed):
+                    self.assertLess(fields.index(needed), fields.index("evidence_certainty"))
+        self.assertIn(
+            "Zuerst claim_type, study_design und claim_supported_by_source",
+            self.steps["Schritt 1"],
+        )
+
+    def test_the_rubric_reads_in_the_order_of_the_columns(self) -> None:
+        sheet = ea.build_worksheet("claim_prefill")
+        blocks = [key for key in sheet if key.startswith("rubrik_")]
+        first = [
+            min(blocks.index(key) for key in ea.RUBRIC_FOR_FIELD[field])
+            for field in sheet["protocol"]["rated_fields"]
+        ]
+        self.assertEqual(first, sorted(first))
+        # Within the certainty blocks, the procedure comes before the levels.
+        self.assertLess(
+            blocks.index("rubrik_evidence_certainty_vorgehen"),
+            blocks.index("rubrik_evidence_certainty"),
+        )
+        self.assertEqual(sheet["rubrik_evidence_certainty_vorgehen"], self.steps)
+
+    def test_the_stored_sheets_carry_the_current_order(self) -> None:
+        # The freshness test compares each rubric block, not the order of
+        # the columns or of the blocks. A sheet regenerated before the
+        # order changed would pass it and still open with the certainty.
+        stored = StoredWorksheetFreshnessTests()._stored()
+        self.assertTrue(stored)
+        for path in stored:
+            document = json.loads(path.read_text(encoding="utf-8"))
+            set_name = document["protocol"]["source_set"]
+            asked = document["protocol"]["rated_fields"]
+            fresh = ea.build_worksheet(set_name, asked)
+            with self.subTest(path.name):
+                self.assertEqual(asked, fresh["protocol"]["rated_fields"])
+                self.assertEqual(
+                    [key for key in document if key.startswith("rubrik_")],
+                    [key for key in fresh if key.startswith("rubrik_")],
+                )
+                self.assertEqual(
+                    [key for key in document["labels"][0] if key in asked], asked
+                )
+
+    def test_very_low_no_longer_claims_reports_behind_a_recommendation(self) -> None:
+        # The anchor said "or a document that measures no results of its
+        # own" without restriction. A rater who applied it to a policy
+        # report behind a recommendation landed on very_low; the stored
+        # rating, on the fit path, is moderate.
+        report = {"study_design": "policy_report", "directness": "direct",
+                  "claim_supported_by_source": "supported"}
+        self.assertEqual(self._level(claim_type="normative", **report), "moderate")
+        self.assertEqual(self._level(claim_type="causal_effect", **report), "very_low")
+        self.assertIn(
+            "bei einer Wirkungsaussage, ein Dokument, das gar keine eigenen Ergebnisse misst",
+            ea.anchor_rubric()["very_low"],
+        )
+
+    def test_unverifiable_is_not_the_answer_to_a_hard_case(self) -> None:
+        # It was read as "I cannot judge this". The derivation returns it
+        # for an unidentifiable source only; "cannot judge" is an empty cell.
+        self.assertEqual(
+            self._level(source_provenance="unverified_source", source_verified="false",
+                        **self.CAUSAL, study_design="rct"),
+            "unverifiable",
+        )
+        self.assertIsNone(self._level(**self.CAUSAL, study_design="unknown"))
+        self.assertIn("Dann bleibt das Feld leer", ea.anchor_rubric()["unverifiable"])
+        self.assertIn("unverifiable nur, wenn die Quelle nicht auffindbar ist",
+                      self.steps["Schritt 5"])
+
+    def test_support_compares_the_claim_with_what_the_source_says(self) -> None:
+        # The anchor read "more causal than the DESIGN supports", which
+        # makes a sentence quoted from a weak study "partially supported"
+        # and charges the weak design twice: once here, once in the start
+        # level. The stored practice never did that.
+        self.assertNotIn("Design", ea.support_rubric()["partially_supported"])
+        hint = ea.build_worksheet("catalog")["rubrik_claim_supported_by_source"]["_hinweis"]
+        self.assertIn("nicht mit dem, was ihr Design beweisen kann", hint)
+        self.assertIn("auch bei einem schwachen Design", hint)
+        gold = json.loads((ROOT / "eval" / "claim_prefill_labeled.json").read_text("utf-8"))
+        quoted = [e for e in gold["examples"] if e["statement"] in e["abstract"]]
+        self.assertGreaterEqual(len(quoted), 40)
+        for example in quoted:
+            with self.subTest(example["id"]):
+                self.assertEqual(
+                    example["gold_appraisal"]["claim_supported_by_source"], "supported"
+                )
+        # Including the designs that cannot carry a causal sentence at all.
+        weak = {e["gold_appraisal"]["study_design"] for e in quoted} & {
+            "uncontrolled_pre_post", "single_case", "narrative_review"
+        }
+        self.assertEqual(len(weak), 3)
 
 
 class CalibrationTests(unittest.TestCase):

@@ -85,7 +85,19 @@ from typing import Any
 #        quasi-experimental / pre-post / unknown boundaries). The five
 #        reviews were then corrected to narrative_review, very_low; the
 #        three boundary cases wait for the calibration round.
-APPRAISAL_VERSION = "1.4.0"
+# 1.5.0  the worksheet shows the rules the recorded certainty follows.
+#        Every recorded evidence_certainty, catalogue and eval set alike,
+#        equals what derive_certainty() returns -- and a second rater was
+#        handed prose anchors and asked to arrive at the same value without
+#        the start levels, the two paths or the named downgrades. The first
+#        two calibration passes agreed with each other on one case in ten.
+#        Three wordings that contradicted that derivation are corrected:
+#        very_low applied "a document that measures no results" to claims
+#        that assert no effect; partially_supported compared the claim with
+#        what the DESIGN supports rather than with what the source says;
+#        unverifiable was read as "cannot judge". No permitted value and no
+#        recorded value changed.
+APPRAISAL_VERSION = "1.5.0"
 
 
 # --- Controlled vocabularies ----------------------------------------------

@@ -109,14 +109,18 @@ Die Spalten und ihre Fragen:
 
 | Spalte | Frage | Wie ausfüllen |
 | --- | --- | --- |
-| evidence_certainty | Wie sicher? | Liste |
 | claim_type | Art der Aussage | Liste |
-| claim_supported_by_source | Deckt die Quelle sie? | Liste |
 | study_design | Studiendesign | Liste |
+| claim_supported_by_source | Deckt die Quelle sie? | Liste |
+| evidence_certainty | Wie sicher? | Liste, nach dem Vorgehen im Blatt «Rubrik» |
 | effect_direction | Richtung des gemessenen Effekts | Liste |
 | age_range_explicit | Alter, nur wörtlich genannt (von-bis) | keine Liste: Jahre eintippen, z. B. `8-10` |
 | evidence_strength | ALT: Evidenzstärke | darfst du leer lassen |
 | age_range | ALT: Alter inkl. Schätzung (von-bis) | darfst du leer lassen |
+
+Fülle die Spalten **von links nach rechts** aus. Die Reihenfolge ist
+Absicht: Für `evidence_certainty` gibt das Blatt **Rubrik** ein Vorgehen in
+Schritten vor, und es baut auf den drei Spalten davor auf.
 
 Nicht jeder Bogen enthält alle Spalten. Was die Werte bedeuten, steht im
 Blatt **Rubrik**. Lies dort nach, so oft du willst.

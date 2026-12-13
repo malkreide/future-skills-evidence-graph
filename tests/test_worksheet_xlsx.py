@@ -348,6 +348,22 @@ class WorkbookShapeTests(_Workbook):
                     sheet = self._xml(f"xl/worksheets/sheet{index}.xml")
                     self.assertNotIn('tabSelected="1"', sheet)
 
+    def test_a_rubric_row_is_tall_enough_for_its_line_breaks(self) -> None:
+        # The certainty steps are laid out one level per line. A row sized
+        # from the text length alone shows the first lines and hides the
+        # rest, and the hidden part is the list of start levels.
+        wb, _ = self.open()
+        rub = wb[wx.SHEET_RUBRIC]
+        broken = 0
+        for row in range(2, rub.max_row + 1):
+            text = str(rub.cell(row, 3).value or "")
+            lines = text.count("\n") + 1
+            if lines > 1:
+                broken += 1
+                with self.subTest(rub.cell(row, 2).value):
+                    self.assertGreaterEqual(rub.row_dimensions[row].height, 13 * lines)
+        self.assertGreaterEqual(broken, 3)
+
     def test_the_rubric_sheet_carries_every_definition_verbatim(self) -> None:
         wb, _ = self.open()
         texts = {str(c.value) for row in wb[wx.SHEET_RUBRIC].iter_rows() for c in row if c.value}
@@ -426,6 +442,25 @@ class InstructionsSheetTests(_Workbook):
         self.assertIn("Es sind 2 gelbe Spalten", text)
         self.assertNotIn("effect_direction", text)
         self.assertNotIn("«ALT:»", text)
+
+    def test_the_sheet_sends_the_rater_to_the_procedure_in_column_order(self) -> None:
+        # The certainty is derived from three earlier answers, so the sheet
+        # says to work left to right and where the steps are. A sheet that
+        # does not ask for the certainty carries no procedure to point to.
+        wb, col = self.open()
+        text = self._text(wb)
+        self.assertIn("von links nach rechts ausfüllen", text)
+        self.assertIn("für evidence_certainty steht dort ein Vorgehen in Schritten", text)
+        for needed in ("claim_type", "study_design", "claim_supported_by_source"):
+            with self.subTest(needed):
+                self.assertLess(col[needed], col["evidence_certainty"])
+        steps = [c.value for row in wb[wx.SHEET_RUBRIC].iter_rows(min_col=2, max_col=2)
+                 for c in row if str(c.value).startswith("Schritt ")]
+        self.assertEqual(steps, list(ea.certainty_procedure()))
+        without = ea.build_worksheet("claim_prefill", ["claim_type", "study_design"])
+        path = self.tmp / "ohne_sicherheit.xlsx"
+        wx.export_workbook(without, path)
+        self.assertNotIn("Vorgehen in Schritten", self._text(openpyxl.load_workbook(path)))
 
     def test_ai_tools_are_ruled_out_by_name(self) -> None:
         # "Nichts nachschlagen" does not cover them: an AI can translate a
@@ -566,6 +601,16 @@ class RaterGuideTests(_Workbook):
                 if line.startswith("| **")}
         self.assertIn("keine KI benutzt", rows["**Blind bewertet?**"])
         self.assertIn("KI", rows["**Notizen**"])
+
+    def test_the_guide_lists_the_columns_in_the_order_of_the_sheet(self) -> None:
+        # The guide tells the rater to work left to right, so its table
+        # has to run the way the yellow columns do.
+        rated = self.original["protocol"]["rated_fields"]
+        rows = [line.split("|")[1].strip() for line in self.guide.splitlines()
+                if line.startswith("| ") and line.split("|")[1].strip() in rated]
+        self.assertEqual(rows, rated)
+        self.assertIn("**von links nach rechts**", self.guide)
+        self.assertIn("nach dem Vorgehen im Blatt «Rubrik»", self.guide)
 
     def test_the_columns_it_lets_go_are_the_ones_the_rubric_lets_go(self) -> None:
         # "Die Spalten mit «ALT:» darfst du ganz leer lassen" restates the
