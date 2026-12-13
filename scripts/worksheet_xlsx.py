@@ -344,7 +344,11 @@ def export_workbook(worksheet: dict[str, Any], out: Path) -> None:
             for col, content in enumerate((field, label, text), start=1):
                 cell = rub.cell(row=r, column=col, value=content)
                 cell.font, cell.alignment, cell.border = base, wrap_top, box
-            rub.row_dimensions[r].height = min(409, max(15, 13 * math.ceil(len(str(text)) / 95) + 4))
+            # Counted per line: a definition may carry line breaks (the
+            # certainty steps do), and a height taken from the length alone
+            # would cut the last lines off.
+            lines = sum(max(1, math.ceil(len(part) / 95)) for part in str(text).split("\n"))
+            rub.row_dimensions[r].height = min(409, max(15, 13 * lines + 4))
             r += 1
     rub.column_dimensions["A"].width = 26
     rub.column_dimensions["B"].width = 20
@@ -382,21 +386,31 @@ def export_workbook(worksheet: dict[str, Any], out: Path) -> None:
         "Mehrere Personen bewerten unabhängig voneinander dieselben Fälle. Verglichen "
         f"wird, ob die Regeln im Blatt «{SHEET_RUBRIC}» alle zu den gleichen Antworten führen.",
     )
+    # Only a sheet that asks for the certainty carries its procedure.
+    procedure = (
+        "; für evidence_certainty steht dort ein Vorgehen in Schritten"
+        if "rubrik_evidence_certainty_vorgehen" in worksheet
+        else ""
+    )
     # (text, numbered). An unnumbered line continues the step above it.
     steps: list[tuple[str, bool]] = [
         ("Erscheint oben ein gelber Balken «Geschützte Ansicht», zuerst auf «Bearbeitung "
          "aktivieren» klicken. Sonst lässt sich nichts eintragen.", True),
         (f"Im Blatt «{SHEET_RATING}» steht pro Zeile ein Fall. Links die Aussage und das "
          "Abstract lesen (die Texte sind auf Englisch).", True),
-        (f"Rechts davon die gelben Zellen ausfüllen: Zelle anklicken, auf den kleinen Pfeil "
-         f"klicken, Wert wählen. Es sind {len(rated)} gelbe Spalten, nach rechts scrollen.", True),
+        # Left to right on purpose: the columns are in the order of the
+        # derivation, so the answers a later column builds on come first.
+        (f"Rechts davon die gelben Zellen von links nach rechts ausfüllen: Zelle anklicken, auf "
+         f"den kleinen Pfeil klicken, Wert wählen. Es sind {len(rated)} gelbe Spalten, nach rechts "
+         "scrollen.", True),
         # AI tools named outright: "nichts nachschlagen" does not cover them,
         # and an AI can translate and fill in a sheet without looking
         # anything up. That measures nothing about whether people read the
         # rubric alike.
-        (f"Was die Werte bedeuten, steht im Blatt «{SHEET_RUBRIC}». Sie ist vollständig – bitte "
-         "nichts anderes nachschlagen, auch nicht im Internet. Keine KI-Werkzeuge (z. B. "
-         "ChatGPT, Copilot, Claude), auch nicht zum Übersetzen oder Erklären.", True),
+        (f"Was die Werte bedeuten, steht im Blatt «{SHEET_RUBRIC}»{procedure}. Die Rubrik "
+         "ist vollständig – bitte nichts anderes nachschlagen, auch nicht im Internet. Keine "
+         "KI-Werkzeuge (z. B. ChatGPT, Copilot, Claude), auch nicht zum Übersetzen oder "
+         "Erklären.", True),
         ("Gibt der Text auf eine Frage keine Antwort her, die Zelle LEER lassen. Steht in der "
          "Rubrik «null», heisst das ebenfalls: leer lassen.", True),
     ]

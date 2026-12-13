@@ -40,6 +40,38 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Changed
 
+- **Der Bewertungsbogen zeigt, wie die gespeicherte Sicherheit entsteht
+  (`APPRAISAL_VERSION` 1.5.0).** Jede gespeicherte `evidence_certainty`,
+  59 im Katalog und 50 im Eval-Set, ist genau der Wert, den
+  `derive_certainty()` liefert. Eine zweitbewertende Person bekam aber nur
+  fünf Ankertexte und sollte daraus denselben Wert treffen, ohne die
+  Startstufe pro Design, ohne den zweiten Pfad für Aussagen ohne
+  Wirkungsbehauptung und ohne die Liste der Abwertungen. Die ersten zwei
+  Durchgänge der Kalibrierrunde stimmten bei diesem Feld untereinander in
+  einem von zehn Fällen überein (Bögen noch nicht abgelegt). Der Bogen
+  trägt jetzt das Vorgehen in fünf Schritten; die Startstufen werden aus
+  den Tabellen der Herleitung erzeugt, und Tests binden jeden Schritt an
+  das Verhalten von `derive_certainty()`. Die Spalten stehen in der
+  Reihenfolge der Herleitung: `claim_type`, `study_design`,
+  `claim_supported_by_source`, erst dann `evidence_certainty`; vorher
+  begann der Bogen mit der einen Antwort, die von drei späteren abhängt.
+  Drei Ankertexte widersprachen der Herleitung und sind berichtigt:
+  `very_low` galt für «ein Dokument ohne eigene Ergebnisse» auch dort, wo
+  der Eignungspfad `moderate` ergibt; `partially_supported` verglich die
+  Aussage mit dem, was das Design hergibt, statt mit dem, was die Quelle
+  sagt, und zählte ein schwaches Design so doppelt; `unverifiable` wurde
+  als «kann ich nicht beurteilen» gelesen. **Keine Regel, kein zulässiger
+  Wert und keine gespeicherte Stufe ändert sich.** Die 59
+  Katalog-Begutachtungen sind neu gestempelt, das Eval-Gold bleibt, der
+  Extraktor-Prompt bleibt `claim-appraisal-v3`. Alle drei leeren Bögen
+  sind neu erzeugt; ein Test prüft neu auch ihre Spalten- und
+  Rubrikreihenfolge, weil der bestehende Frische-Test nur die
+  Rubriktexte vergleicht. **Offen bleibt `claim_type`**: Die zwei
+  Durchgänge gingen dort in sechs von zehn Fällen auseinander, eine
+  Schärfung berührt aber gespeicherte Katalogwerte und ist eine eigene
+  Entscheidung. Das Vorgehen allein behebt die Streuung nicht; es macht
+  sichtbar, an welcher der drei Eingaben eine Abweichung liegt.
+
 - **Bewertungsbogen und Anleitung schliessen KI-Werkzeuge ausdrücklich
   aus**, auch zum Übersetzen oder Erklären. Bisher hiess es nur «nichts
   nachschlagen», und das deckt KI nicht ab: Mit ihr lässt sich ein Bogen

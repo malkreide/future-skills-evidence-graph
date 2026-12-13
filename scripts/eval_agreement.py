@@ -65,24 +65,31 @@ MIN_N_FOR_GATE = math.ceil(1 / MAX_ONE_FLIP_FOR_GATE)
 # rated twice is what actually requires a judgement call, and what a wrong
 # value would mislead a reviewer about:
 #
-#   evidence_certainty        the central variable; ordinal
-#   claim_supported_by_source the claim-vs-source check, which is the one
-#                             judgement no metadata field can stand in for
+#   claim_type                decides which derivation path applies
 #   study_design              nominal, and the input the certainty
 #                             derivation is most sensitive to
+#   claim_supported_by_source the claim-vs-source check, which is the one
+#                             judgement no metadata field can stand in for
+#   evidence_certainty        the central variable; ordinal
 #   effect_direction          nominal; kept separate from certainty on
 #                             purpose, so a rater who conflates the two
 #                             becomes visible instead of invisible
 #   age_range_explicit        reported ages only -- the field whose old
 #                             version silently mixed reported and inferred
+#
+# The order is the order of the columns a rater fills in, and it follows
+# the derivation: the recorded certainty is computed from the claim type,
+# the design and the support judgement, so those three are asked first.
+# Until 1.5.0 the sheet opened with evidence_certainty, the one answer
+# that depends on three questions the rater had not yet reached.
 SECOND_RATER_APPRAISAL_FIELDS = [
-    "evidence_certainty",
     # Rated because it decides which derivation path applies: two raters
     # who disagree here are answering different questions, and that would
     # otherwise surface as unexplained scatter in evidence_certainty.
     "claim_type",
-    "claim_supported_by_source",
     "study_design",
+    "claim_supported_by_source",
+    "evidence_certainty",
     "effect_direction",
     "age_range_explicit",
 ]
@@ -889,6 +896,111 @@ def design_rubric() -> dict[str, str]:
     return _anchor_table(DESIGN_ANCHOR_SECTION, set(appraisal.STUDY_DESIGN_VALUES))
 
 
+# Plain words for the three directness levels of the fit path. A rater does
+# not record `directness`; what they can judge from the text is whether the
+# source itself witnesses what the claim describes.
+FIT_PATH_WORDS: dict[str, str] = {
+    "direct": (
+        "die Quelle bezeugt es selbst (ein Bericht seine eigene Empfehlung, "
+        "eine Befragung die Antworten, die sie erhoben hat)"
+    ),
+    "partially_direct": (
+        "sie bezeugt es nur teilweise (andere Gruppe oder anderer Gegenstand "
+        "als in der Aussage)"
+    ),
+    "indirect": "sie berührt es nur am Rand",
+}
+
+
+def certainty_procedure() -> dict[str, str]:
+    """How the recorded evidence_certainty comes about, as steps for a rater.
+
+    Every recorded certainty -- 59 catalogue claims, 50 eval cases -- equals
+    what appraisal.derive_certainty() returns. Until 1.5.0 a second rater got
+    five prose anchors and was asked to land on the same value, without the
+    start level per design, without the second path for claims that assert
+    no effect, and without the list of named downgrades. That measured how
+    well a person guesses a procedure, not how reproducibly they read a text:
+    the first two calibration passes agreed with each other on one case in
+    ten.
+
+    The start levels are built from the derivation's own tables rather than
+    restated, so a changed baseline reaches the worksheet without anyone
+    editing a second list. The downgrades are prose, because a rater applies
+    them from what the text says, not from recorded fields; the tests tie
+    each one to the derivation's behaviour.
+    """
+    by_level: dict[str | None, list[str]] = {}
+    for design in appraisal.STUDY_DESIGN_VALUES:
+        by_level.setdefault(appraisal.BASELINE_BY_DESIGN[design], []).append(design)
+    # One line per level: the steps reach the rater as cell text in Excel,
+    # where a paragraph of fifteen design names is not something anyone
+    # looks a value up in.
+    ladder = "\n".join(
+        f"{level}: {', '.join(by_level[level])}"
+        for level in reversed(appraisal.ORDERED_CERTAINTY)
+        if level in by_level
+    )
+    without_start = " oder ".join(by_level.get(None, []))
+    fit = "\n".join(
+        f"{level}: {FIT_PATH_WORDS[directness]}"
+        for directness, level in appraisal.FIT_BASELINE_BY_DIRECTNESS.items()
+    )
+    causal = " oder ".join(appraisal.CAUSAL_CLAIM_TYPES)
+    return {
+        "Schritt 1": (
+            "Zuerst claim_type, study_design und claim_supported_by_source "
+            "ausfüllen. evidence_certainty ergibt sich aus diesen drei Antworten "
+            "und aus den Schwächen, die der Text selbst nennt. So entsteht auch "
+            "die gespeicherte Bewertung."
+        ),
+        "Schritt 2": (
+            "Leer lassen, wenn die Grundlage fehlt: bei claim_supported_by_source "
+            f"= cannot_determine, oder wenn die Aussage eine Wirkung behauptet "
+            f"(claim_type = {causal}) und study_design = {without_start} ist. "
+            "Leer heisst «nicht bestimmbar», nicht «schwach»."
+        ),
+        "Schritt 3": (
+            "Startstufe.\n"
+            f"Behauptet die Aussage eine Wirkung (claim_type = {causal}), "
+            "bestimmt das Studiendesign den Start:\n"
+            f"{ladder}\n"
+            "Bei jedem anderen claim_type zählt nicht das Design, sondern ob die "
+            "Quelle bezeugt, was die Aussage beschreibt:\n"
+            f"{fit}"
+        ),
+        "Schritt 4": (
+            "Abwertung: je eine Stufe tiefer für jede Schwäche, die der Text "
+            "selbst nennt.\n"
+            "(a) methodische Mängel oder hohes Verzerrungsrisiko\n"
+            "(b) widersprüchliche Ergebnisse oder hohe Heterogenität, zusammen "
+            "nur einmal\n"
+            "(c) eine Stichprobe, die der Text selbst klein nennt, oder ein "
+            "ausdrücklich unsicheres Ergebnis – eine Fallzahl allein genügt nicht\n"
+            "(d) claim_supported_by_source = partially_supported\n"
+            "Nur bei Wirkungsaussagen ausserdem:\n"
+            "(e) verglichen wird mit einem früheren Jahrgang statt mit einer "
+            "Vergleichsgruppe\n"
+            "(f) gemessen wurde nicht genau das, was die Aussage behauptet, oder "
+            "an einer anderen Gruppe – eine Stufe, wenn es nur teilweise passt, "
+            "zwei, wenn es kaum passt\n"
+            "Tiefer als very_low geht es nicht. Nennt der Text keine Schwäche, "
+            "bleibt die Startstufe."
+        ),
+        "Schritt 5": (
+            "Aufwertung und Grenzen.\n"
+            "Eine Stufe höher nur, wenn in Schritt 4 nichts abgezogen wurde und "
+            "der Text übereinstimmende Ergebnisse aus mehreren Studien oder "
+            "Kontexten nennt; bei Wirkungsaussagen muss er zusätzlich ein "
+            "geringes Verzerrungsrisiko belegen. Eine einzelne Studie erreicht "
+            "deshalb nie strong.\n"
+            "Bei claim_supported_by_source = not_supported gilt am Ende "
+            "very_low.\n"
+            "unverifiable nur, wenn die Quelle nicht auffindbar ist."
+        ),
+    }
+
+
 def anchor_rubric() -> dict[str, str]:
     """The evidence_certainty anchors, read out of the methodology document.
 
@@ -1052,7 +1164,11 @@ def build_worksheet(
 # covers two fields, and a name-matching rule that has to carry both
 # exceptions is harder to check than the mapping it replaces.
 RUBRIC_FOR_FIELD: dict[str, tuple[str, ...]] = {
-    "evidence_certainty": ("rubrik_evidence_certainty", "rubrik_evidence_certainty_hinweis"),
+    "evidence_certainty": (
+        "rubrik_evidence_certainty_vorgehen",
+        "rubrik_evidence_certainty",
+        "rubrik_evidence_certainty_hinweis",
+    ),
     "claim_type": ("rubrik_claim_type",),
     "claim_supported_by_source": ("rubrik_claim_supported_by_source",),
     "study_design": ("rubrik_study_design",),
@@ -1094,28 +1210,8 @@ def _prefill_rubric() -> dict[str, Any]:
       nobody had reported.
     """
     return {
-        "rubrik_evidence_certainty": anchor_rubric(),
-        "rubrik_evidence_certainty_hinweis": (
-            "Frage: Wie sicher kann man sich auf Basis der beschriebenen Evidenz "
-            "sein, dass GENAU DIESE Aussage zutrifft? Nicht: wie gross oder wie "
-            "positiv der Effekt ist. Ein sauber durchgefuehrter Nullbefund ist ein "
-            "Befund und kann moderate oder hohe Sicherheit tragen. Der "
-            "Publikationstyp allein entscheidet nichts -- ein systematischer "
-            "Review aus schwachen, heterogenen Primaerstudien ist nicht 'strong'. "
-            "Steht im Abstract zu wenig, ist null die richtige Antwort."
-        ),
-        "rubrik_claim_supported_by_source": {
-            **support_rubric(),
-            "_hinweis": (
-                "Die Frage ist INHALTLICH: behauptet die Quelle, was die Aussage "
-                "behauptet? Nicht: ist der Auszug ausfuehrlich genug, um es zu "
-                "beweisen. KUERZE IST KEIN GRUND fuer cannot_determine -- ein "
-                "Einzeiler, der die Aussage inhaltlich deckt, ergibt supported. "
-                "Ob die Quelle auffindbar ist, misst source_verified; ob "
-                "Population und Outcome zur Aussage passen, misst directness. "
-                "Beides hier noch einmal zu bewerten, zaehlt es doppelt."
-            ),
-        },
+        # In the order of the columns, so the rubric reads the way the sheet
+        # is filled in: the three inputs, then the certainty they lead to.
         "rubrik_claim_type": (
             "Welche Art von Aussage ist das? "
             + ", ".join(appraisal.CLAIM_TYPE_VALUES)
@@ -1143,6 +1239,34 @@ def _prefill_rubric() -> dict[str, Any]:
                 "Befragung und Fallstudien, ist sein Design diese Methode."
             ),
         },
+        "rubrik_claim_supported_by_source": {
+            **support_rubric(),
+            "_hinweis": (
+                "Die Frage ist INHALTLICH: behauptet die Quelle, was die Aussage "
+                "behauptet? Nicht: ist der Auszug ausfuehrlich genug, um es zu "
+                "beweisen. KUERZE IST KEIN GRUND fuer cannot_determine -- ein "
+                "Einzeiler, der die Aussage inhaltlich deckt, ergibt supported. "
+                "Verglichen wird die Aussage mit dem, was die Quelle SAGT, nicht "
+                "mit dem, was ihr Design beweisen kann: Sagt die Quelle es selbst "
+                "so und schraenkt sie es nicht selbst ein, ist die Aussage "
+                "supported -- auch bei einem schwachen Design. Wie belastbar die "
+                "Quelle ist, misst evidence_certainty. "
+                "Ob die Quelle auffindbar ist, misst source_verified; ob "
+                "Population und Outcome zur Aussage passen, misst directness. "
+                "Das hier noch einmal zu bewerten, zaehlt es doppelt."
+            ),
+        },
+        "rubrik_evidence_certainty_vorgehen": certainty_procedure(),
+        "rubrik_evidence_certainty": anchor_rubric(),
+        "rubrik_evidence_certainty_hinweis": (
+            "Frage: Wie sicher kann man sich auf Basis der beschriebenen Evidenz "
+            "sein, dass GENAU DIESE Aussage zutrifft? Nicht: wie gross oder wie "
+            "positiv der Effekt ist. Ein sauber durchgefuehrter Nullbefund ist ein "
+            "Befund und kann moderate oder hohe Sicherheit tragen. Der "
+            "Publikationstyp allein entscheidet nichts -- ein systematischer "
+            "Review aus schwachen, heterogenen Primaerstudien ist nicht 'strong'. "
+            "Steht im Abstract zu wenig, ist null die richtige Antwort."
+        ),
         "rubrik_effect_direction": {
             **direction_rubric(),
             "_hinweis": (

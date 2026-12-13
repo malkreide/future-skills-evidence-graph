@@ -59,8 +59,8 @@ Herleitung von `evidence_certainty` **gar nicht ein** — nachgewiesen durch
 | `strong` | Der konkrete Claim wird durch hochwertige, direkte und ausreichend präzise Evidenz gestützt: mehrere konsistente hochwertige Studien oder eine hochwertige Synthese, angemessenes Design für die behauptete Kausalität, dokumentiert geringes Bias-Risiko, ausreichende Präzision, und Population/Intervention/Vergleich/Outcome passen direkt zum Claim. |
 | `moderate` | Glaubwürdige empirische Grundlage mit relevanten Einschränkungen: eine einzelne randomisierte Studie ohne Replikation, eine Synthese ohne belegte Qualitätsprüfung, begrenzter Kontext, oder verbleibende Unsicherheit über das Bias-Risiko. |
 | `low` | Deutlich eingeschränkte Grundlage: kontrolliert, aber nicht randomisiert; erhebliche Confounds möglich; schwache Vergleichsbedingung; oder eine Synthese, die durch Heterogenität oder methodische Mängel herabgestuft wurde. |
-| `very_low` | Kein Design, das den behaupteten Effekt isolieren kann: unkontrolliertes Pre-Post, Einzelfall ohne Replikation, deskriptive oder explorative Daten, Fallberichte — oder ein Dokument, das gar keine eigenen Ergebnisse misst. |
-| `unverifiable` | Die behauptete Quelle lässt sich mit den vorhandenen Angaben nicht identifizieren. Das ist **keine** Aussage darüber, ob der Claim stimmt, sondern darüber, dass seine Herkunft nicht prüfbar ist. |
+| `very_low` | Kein Design, das den behaupteten Effekt isolieren kann: unkontrolliertes Pre-Post, Einzelfall ohne Replikation, deskriptive oder explorative Daten, Fallberichte — oder, bei einer Wirkungsaussage, ein Dokument, das gar keine eigenen Ergebnisse misst. |
+| `unverifiable` | Die behauptete Quelle lässt sich mit den vorhandenen Angaben nicht identifizieren. Das ist keine Aussage darüber, ob der Claim stimmt, sondern darüber, dass seine Herkunft nicht prüfbar ist. Nicht wählen, wenn sich die Aussage bloss schwer beurteilen lässt: Dann bleibt das Feld leer. |
 
 `unverifiable` liegt bewusst **nicht** auf der Ordinalskala. Es ist nicht
 „noch schwächer als very_low", sondern eine Aussage über
@@ -76,9 +76,9 @@ behauptet? Nicht: Ist der gespeicherte Auszug ausführlich genug, um das
 zu beweisen.
 
 | `supported` | Die Quelle sagt inhaltlich, was die Aussage behauptet — in derselben Stärke und über dieselbe Population. |
-| `partially_supported` | Die Aussage geht über die Quelle hinaus: kausal stärker formuliert, als das Design hergibt; über die Stichprobe hinaus verallgemeinert; oder Selbstauskunft als objektive Kompetenz ausgegeben. |
+| `partially_supported` | Die Aussage geht über das hinaus, was die Quelle sagt: kausal stärker formuliert, als die Quelle es selbst tut; über die Stichprobe hinaus verallgemeinert; Selbstauskunft als objektive Kompetenz ausgegeben; oder eine Einschränkung weggelassen, die die Quelle selbst macht. |
 | `not_supported` | Die Quelle trägt die Aussage nicht — sie sagt etwas anderes oder das Gegenteil. |
-| `cannot_determine` | Die Quelle äussert sich zum Gegenstand der Aussage **gar nicht**, oder der Auszug widerspricht sich selbst. |
+| `cannot_determine` | Die Quelle äussert sich zum Gegenstand der Aussage gar nicht, oder der Auszug widerspricht sich selbst. |
 
 **Kürze ist kein Grund für `cannot_determine`.** Ein Einzeiler-Abstract,
 der die Aussage inhaltlich deckt, ergibt `supported`. Wer die Knappheit
@@ -372,6 +372,83 @@ Streuung des Outcomes und vom geschätzten Effekt ab, und beides trägt eine
 Fallzahl nicht. `precision` ist deshalb ein eigenes Urteilsfeld mit
 `unknown` als Normalfall.
 
+### Warum der Bogen seit 1.5.0 die Herleitung zeigt
+
+Jede gespeicherte `evidence_certainty` — 59 im Katalog, 50 im Eval-Set —
+ist genau der Wert, den `derive_certainty()` liefert. Eine zweitbewertende
+Person bekam bis 1.4.0 aber nur die fünf Ankertexte und sollte daraus
+denselben Wert treffen: ohne die Startstufe pro Design, ohne den
+Eignungspfad, ohne die Liste der Abwertungen. Gemessen wurde damit, wie gut
+jemand ein Verfahren errät, nicht, wie reproduzierbar jemand einen Text
+liest.
+
+Die ersten zwei Durchgänge der Kalibrierrunde zeigten es. Bei
+`evidence_certainty` stimmten die beiden Personen untereinander in einem
+von zehn Fällen überein, und jede für sich häufiger mit der gespeicherten
+Bewertung als mit der anderen. Das ist das Muster «die Rubrik entscheidet
+den Fall nicht». Die Bögen sind noch nicht abgelegt; sie kommen ins
+Repository, wenn alle abgegeben haben, und erst dann lässt sich die Zahl
+hier nachrechnen.
+
+Seit 1.5.0 trägt der Bogen deshalb das Vorgehen in fünf Schritten
+(`certainty_procedure()` in `scripts/eval_agreement.py`):
+
+1. zuerst `claim_type`, `study_design` und `claim_supported_by_source`;
+2. wann das Feld leer bleibt;
+3. die Startstufe — nach Design für Wirkungsaussagen, nach dem, was die
+   Quelle bezeugt, für alle anderen;
+4. die Abwertungen, getrennt nach denen, die immer gelten, und denen, die
+   nur Wirkungsaussagen betreffen;
+5. die eine Aufwertung und die Grenzen.
+
+Die Startstufen entstehen aus `BASELINE_BY_DESIGN` und
+`FIT_BASELINE_BY_DIRECTNESS`, nicht aus einer zweiten Liste. Die Tests
+binden jeden Schritt an das Verhalten von `derive_certainty()`, nicht an
+diese Konstanten: Ein Schritt, der von der Herleitung abweicht, fiele sonst
+auf zwei gleich falschen Kopien nicht auf. Die Spalten stehen in der
+Reihenfolge der Herleitung. Bis 1.4.0 begann der Bogen mit
+`evidence_certainty`, also mit der einen Antwort, die von drei späteren
+abhängt.
+
+Drei Ankertexte widersprachen der Herleitung und sind berichtigt:
+
+- **`very_low`** nannte «ein Dokument, das gar keine eigenen Ergebnisse
+  misst» ohne Einschränkung. Für einen Bericht hinter einer Empfehlung
+  ergibt der Eignungspfad `moderate`. Wer den Anker wörtlich nahm, wählte
+  `very_low`, zwei Stufen daneben, und hatte den Bogen richtig gelesen. Der
+  Zusatz gilt jetzt nur für Wirkungsaussagen.
+- **`partially_supported`** verglich die Aussage mit dem, was «das Design
+  hergibt». Damit wurde ein wörtlich übernommener Satz aus einer schwachen
+  Studie «teilweise gedeckt», und das schwache Design zählte doppelt: hier
+  und in der Startstufe. Verglichen wird mit dem, was die Quelle sagt. Im
+  Eval-Set ist jede wörtlich übernommene Aussage `supported`, auch aus
+  einem unkontrollierten Vorher-Nachher. Neu ausdrücklich genannt ist der
+  Fall, dass die Aussage eine Einschränkung weglässt, die die Quelle selbst
+  macht; so sind die zwei `partially_supported` im Katalog begründet.
+- **`unverifiable`** wurde als «kann ich nicht beurteilen» gelesen. Der
+  Anker sagt jetzt, dass dafür das Feld leer bleibt.
+
+1.5.0 ändert **nicht** die Herleitung, keinen zulässigen Wert und keine
+gespeicherte Stufe. Die 59 Katalog-Begutachtungen sind neu gestempelt, das
+Eval-Gold bleibt, wie es ist. Der Extraktor-Prompt bleibt
+`claim-appraisal-v3`; ihn anzupassen verlangt eine neue Aufzeichnung.
+
+**Was der Bogen damit misst.** `evidence_certainty` ist im Bogen kein
+freies Urteil mehr, sondern die Folge aus drei Urteilen und den Schwächen,
+die der Text nennt. Das Vorgehen allein behebt die Streuung nicht: Wer bei
+einer der drei Eingaben anders liest, landet auch bei der Sicherheit
+woanders. Es macht aber die Ursache sichtbar. Eine Abweichung bei der
+Sicherheit lässt sich auf eine Abweichung bei einer Eingabe zurückführen,
+statt als unerklärte Streuung stehen zu bleiben.
+
+**Offen bleibt `claim_type`.** Er entscheidet, welcher Pfad gilt, und die
+zwei Durchgänge gingen dort in sechs von zehn Fällen auseinander, meist
+zwischen `causal_effect` und `descriptive`. Die Rubrik beschreibt
+`descriptive` als «beschreibt, was beobachtet wurde», und das trifft auf
+jeden berichteten Befund zu. Eine Schärfung berührt aber gespeicherte
+Katalogwerte und mit ihnen Pfad und Stufe. Sie ist deshalb eine eigene
+Entscheidung nach der Aussprache, nicht Teil von 1.5.0.
+
 ## Grenzfälle
 
 Die Fälle, an denen sich die Trennung entscheidet. „Felder" nennt jeweils
@@ -645,6 +722,7 @@ unter Regeln gelesen zu werden, die ihre Autorin nie gesehen hat.
 | 1.2.0 | `claim_supported_by_source` geschärft, nachdem der erste gemessene Zweitdurchgang das Feld bei κ = 0,039 zeigte. Kein zulässiger Wert und keine gespeicherte Stufe ändert sich — geändert hat sich, welche von zwei Lesarten der Anker zulässt. |
 | 1.3.0 | `effect_direction` und `study_design` geschärft: Richtung eines gemessenen Effekts statt Tonfall; Warnung vor den drei Werten, die auch `source_type` kennt. |
 | 1.4.0 | Jedes der zwanzig `study_design` definiert, mit Vorrangregeln für Texte, auf die mehrere Werte passen. Kein zulässiger Wert ändert sich; 59 Katalog-Begutachtungen geprüft und neu gestempelt; im Eval-Gold fünf Übersichten korrigiert, drei Grenzfälle offen (siehe «Warum seit 1.4.0 jedes Design definiert ist»). |
+| 1.5.0 | Der Bogen zeigt die Herleitung von `evidence_certainty` in fünf Schritten und fragt die drei Eingaben zuerst. Drei Ankertexte, die der Herleitung widersprachen, berichtigt (`very_low`, `partially_supported`, `unverifiable`). Keine Regel, kein zulässiger Wert und keine gespeicherte Stufe ändert sich; `claim_type` bleibt offen (siehe «Warum der Bogen seit 1.5.0 die Herleitung zeigt»). |
 
 ### Versionsverlauf der Scoring-Methode (`METHOD_VERSION`)
 

@@ -168,17 +168,22 @@ Liste der verfügbaren abgelehnt.
 Pro Fall: `statement`, `abstract`, `source_type` — und die zu bewertenden
 Felder. Kein `gold`, kein `gold_appraisal`, kein `_recorded`, keine `note`.
 
-**Bewertet werden fünf Urteilsfelder** und zusätzlich die beiden alten:
+**Bewertet werden sechs Urteilsfelder** und zusätzlich die beiden alten,
+in dieser Reihenfolge:
 
 | Feld | Warum bewertet |
 | --- | --- |
-| `evidence_certainty` | die zentrale Variable; ordinal |
-| `claim_supported_by_source` | der Abgleich Aussage↔Quelle, für den kein Metadatenfeld einspringen kann |
+| `claim_type` | entscheidet, welcher Herleitungspfad gilt; wer hier abweicht, bewertet eine andere Frage |
 | `study_design` | nominal, und der Eingang, auf den die Herleitung am stärksten reagiert |
+| `claim_supported_by_source` | der Abgleich Aussage↔Quelle, für den kein Metadatenfeld einspringen kann |
+| `evidence_certainty` | die zentrale Variable; ordinal |
 | `effect_direction` | nominal; getrennt erhoben, damit eine Person, die Richtung und Sicherheit vermischt, sichtbar wird statt unsichtbar |
 | `age_range_explicit` | nur gemeldete Alter — das Feld, dessen Vorgänger Gemeldetes und Geschätztes vermischte |
-| `claim_type` | entscheidet, welcher Herleitungspfad gilt; wer hier abweicht, bewertet eine andere Frage |
 | `evidence_strength`, `age_range` | die alten Felder, mitgeführt, damit sich beide Skalen an derselben Lektüre vergleichen lassen |
+
+Die Reihenfolge ist die der Spalten und folgt der Herleitung: Die
+gespeicherte `evidence_certainty` ergibt sich aus den drei Feldern davor.
+Bis 1.4.0 stand sie an erster Stelle.
 
 **Nicht bewertet** werden bibliografische Felder (`authors`, `year`, `doi`,
 …). Das ist Abschrift, kein Urteil: Wer denselben Titel liest, schreibt
@@ -190,6 +195,13 @@ Dazu die **Rubrik im Bogen selbst**: die fünf
 [docs/evidenz-bewertung-anker.md](evidenz-bewertung-anker.md)
 ausgelesen, nicht im Code wiederholt. Ließe sich die Tabelle nicht lesen,
 bricht die Erzeugung ab, statt einen Bogen ohne Rubrik auszuliefern.
+
+Seit 1.5.0 steht vor den Ankern das **Vorgehen in fünf Schritten**, nach dem
+die gespeicherte `evidence_certainty` entsteht: Startstufe nach Design oder
+nach dem, was die Quelle bezeugt, dann die Abwertungen, die eine Aufwertung
+und die Grenzen. Die Startstufen werden aus den Tabellen der Herleitung
+erzeugt. Ohne das Vorgehen musste eine bewertende Person das Verfahren aus
+fünf Prosatexten erraten.
 
 Die Reihenfolge bleibt die des Goldsets. Sie wurde geprüft: 30
 Kategorienwechsel bei 50 Fällen (unter Zufall ~31 erwartet), längster
@@ -335,8 +347,9 @@ behaupten nur 14 von 59 Aussagen überhaupt eine Wirkung).
 
 **Schritt 1 — Bogen holen.** Er liegt fertig als
 **[`eval/claim_prefill_calibration.json`](../eval/claim_prefill_calibration.json)**
-(erzeugt unter 1.4.0; ein Bogen von 1.3.0 hat noch keine Definitionen der
-Studiendesigns und ist nicht mehr auszugeben). Diese zehn Fälle stellen je eine andere Regel auf
+(erzeugt unter 1.5.0; ältere Bögen zeigen das Vorgehen für
+`evidence_certainty` noch nicht und sind nicht mehr auszugeben). Diese zehn
+Fälle stellen je eine andere Regel auf
 die Probe; zusammen decken sie alle vier Certainty-Stufen, neun
 Studiendesigns und drei `claim_type`-Werte ab:
 
@@ -415,6 +428,26 @@ python scripts/eval_agreement.py --second-rater eval/catalog_second_rater.json
 
 Die zehn Kalibrierfälle stammen aus dem Eval-Set und tauchen dort nicht
 auf; alle 59 Katalogfälle bleiben messbar.
+
+### Nach der ersten Runde: neue Fälle, unbelastete Personen
+
+Die zehn Fälle oben sind für alle verbraucht, die sie bewertet und
+besprochen haben. Eine zweite Kalibrierrunde, die prüft, ob eine geschärfte
+Rubrik trägt, braucht deshalb zweierlei:
+
+- **Neue Fälle.** Dieselben zehn noch einmal vorzulegen, misst Erinnerung.
+  Offen ist, wie die neue Fallliste neben der alten geführt wird: Die
+  Auswertung zählt als verbraucht, was in diesem Dokument genannt ist, und
+  die ersten zehn dürfen nicht wieder als unverbraucht gelten, nur weil
+  die Tabelle oben ersetzt wurde.
+- **Mindestens eine Person, die die erste Runde nicht kennt.** Wer die
+  Aussprache miterlebt hat, liest die Rubrik mit dem, was dort gesagt
+  wurde. Das prüft «Rubrik plus Gespräch», nicht die Rubrik.
+
+Was die ersten zwei Durchgänge an der Rubrik geändert haben und was offen
+bleibt, steht in
+[evidenz-bewertung-anker.md](evidenz-bewertung-anker.md) unter «Warum der
+Bogen seit 1.5.0 die Herleitung zeigt».
 
 ### Mehrere Bewertende: untereinander vergleichen
 
@@ -563,6 +596,11 @@ unterschieden.
 **Keine Fachexpertise in KI oder Bildungsforschung nötig.** Die Person
 muss ein Abstract lesen und eine geschriebene Rubrik anwenden können —
 die Rubrik liegt im Bogen. Genau dafür wurden die Anker aufgeschrieben.
+
+Das ist ein Anspruch, kein Befund. Die ersten zwei Durchgänge der
+Kalibrierrunde haben ihn für `evidence_certainty` widerlegt, solange der
+Bogen nur die Anker zeigte. Seit 1.5.0 zeigt er das Vorgehen. Ob der
+Anspruch damit hält, belegt erst eine weitere Runde.
 
 Wenn niemand verfügbar ist: derselbe Mensch zeitversetzt. Das misst
 Selbstkonsistenz (Test-Retest) und ist eine **Obergrenze** für die
@@ -818,9 +856,10 @@ Was gebraucht wird:
    Eval-Set (siehe unten), nicht auf dem Katalog — sonst kostet sie zehn
    Messfälle. Nach der Kalibrierrunde bleiben die 57 vollständig erhalten.
 3. **Der blanke Bogen** liegt als `eval/catalog_second_rater.json`, erzeugt
-   unter 1.4.0. Er trägt die geschärften Rubriken für
+   unter 1.5.0. Er trägt die geschärften Rubriken für
    `claim_supported_by_source`, `effect_direction` und `study_design` —
-   genau die drei Felder, deren Reproduzierbarkeit gemessen werden soll.
+   genau die drei Felder, deren Reproduzierbarkeit gemessen werden soll —
+   und das Vorgehen für `evidence_certainty`.
 4. **Unter neuem Namen ablegen**, etwa
    `eval/catalog_second_rater_2_completed.json`. Der bestehende Durchgang
    darf nicht überschrieben werden: er ist die 1.1.0-Messung, gegen die
