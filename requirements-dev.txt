@@ -45,3 +45,9 @@ ddgs==9.16.1
 # imported lazily inside that script; the scorer (eval_agreement.py) and the
 # pipeline keep reading and writing plain JSON and stay standard-library only.
 openpyxl==3.1.5
+# Markdown is only needed to render the rater's step-by-step guide
+# (docs/anleitung-bewertungsbogen.md) as the PDF that goes out with that
+# workbook (scripts/build_rater_guide.py). It is imported lazily inside that
+# script and has no dependencies of its own; nothing else in the pipeline
+# touches it.
+Markdown==3.11.4

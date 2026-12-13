@@ -5,6 +5,7 @@ Ordner liegen Dokumente, die Fälle mit ihrer Bewertung nennen. Sie erklärt nur
 die Bedienung, nichts zum Inhalt. Inhaltliche Hilfe, die nur eine Person
 bekommt, macht die Bewertenden untereinander unvergleichbar.
 Die Kommentare «bild:» markieren, wo die PDF-Fassung eine Abbildung einsetzt.
+Das PDF baut `python scripts/build_rater_guide.py`; diese Notiz reist nicht mit.
 -->
 
 # Bewertungsbogen ausfüllen – Schritt für Schritt

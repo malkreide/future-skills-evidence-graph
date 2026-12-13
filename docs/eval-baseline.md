@@ -551,6 +551,31 @@ Fälle mit ihrer Bewertung nennen, dieses eingeschlossen. Alle Bewertenden
 einer Runde bekommen dieselbe Fassung. Fragen zum Inhalt beantwortet sie
 bewusst nicht; die Person notiert sie für die Aussprache (Schritt 4).
 
+Das PDF entsteht aus derselben Markdown-Datei:
+
+```powershell
+python scripts/build_rater_guide.py --worksheet eval/claim_prefill_calibration.json
+```
+
+Das Ergebnis liegt in `build/rater-handout/` (von git ignoriert):
+`Anleitung_Bewertungsbogen.pdf` für die Bewertenden, daneben die Seite,
+aus der es gedruckt wird, und eine Fassung für den Bildschirm. Der Bogen,
+der mitgegeben wird, gehört als `--worksheet` dazu: Die Abbildung des
+Blatts «Bewertung» wird aus ihm gezeichnet, mit seinen Spalten in seiner
+Reihenfolge. Als die Spalten für die Regeln 1.5.0 umgestellt wurden, hätte
+ein von Hand gezeichnetes Bild weiter die alte Reihenfolge gezeigt. Bogen
+und Anleitung deshalb immer zusammen neu erzeugen (`make rater-handout`
+macht beides).
+
+Gedruckt wird mit einem Chromium oder Chrome ohne Fenster: `--browser PFAD`,
+sonst die Umgebungsvariable `CHROME`, sonst der Suchpfad. Fehlt ein Browser,
+schreibt das Skript die beiden Seiten, löscht ein älteres PDF im Zielordner
+und endet mit einem Fehler, damit kein PDF von gestern neben den Seiten von
+heute liegen bleibt. `--html-only` verlangt genau das ohne Fehler; die Seite
+lässt sich dann in jedem Browser als PDF drucken. Die Notiz für die
+Projektleitung am Anfang der Markdown-Datei wird dabei abgeschnitten. Jeder
+andere Kommentar, der keine bekannte Abbildung markiert, hält den Bau an.
+
 Die Anleitung erlaubt, die Spalten mit «ALT:» leer zu lassen, weil die
 Rubrik es erlaubt. Die Auswertung zählt eine leere Zelle in einem
 bearbeiteten Fall aber als Antwort `null` und weist dann für

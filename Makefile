@@ -1,5 +1,5 @@
 # Operations shortcuts. See OPERATIONS.md for the full runbook.
-.PHONY: install validate test eval eval-model eval-educator eval-prefill eval-prefill-record eval-skill-links eval-skill-links-record agreement agreement-worksheet compare-providers build recall-probe recall-ingest triage refilter audit-domains train
+.PHONY: install validate test eval eval-model eval-educator eval-prefill eval-prefill-record eval-skill-links eval-skill-links-record agreement agreement-worksheet rater-handout compare-providers build recall-probe recall-ingest triage refilter audit-domains train
 
 install:
 	pip install -r requirements-dev.txt
@@ -74,6 +74,14 @@ agreement-worksheet:
 	python scripts/eval_agreement.py --worksheet claim_prefill --out eval/claim_prefill_second_rater.json
 	python scripts/eval_agreement.py --worksheet catalog --out eval/catalog_second_rater.json
 	python scripts/eval_agreement.py --worksheet claim_prefill --only calibration --out eval/claim_prefill_calibration.json
+
+# What a rater of the calibration round is sent: the blank sheet as Excel and
+# the step-by-step guide as PDF, both from the same worksheet, so the guide's
+# picture of the sheet is the sheet. Lands in build/rater-handout (ignored by
+# git). The PDF needs a Chromium or Chrome; see scripts/build_rater_guide.py.
+rater-handout:
+	python scripts/worksheet_xlsx.py export eval/claim_prefill_calibration.json --out build/rater-handout/Kalibrierbogen.xlsx
+	python scripts/build_rater_guide.py --worksheet eval/claim_prefill_calibration.json --out build/rater-handout
 
 # Surface the relevance filter's rejected region for labeling (fights the
 # harvest's selection bias). Fills eval/recall_probe.json with a worksheet.
