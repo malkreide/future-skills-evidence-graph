@@ -10446,5 +10446,118 @@
     "reviewed_at": null,
     "relevance_score": 1.0,
     "audience": "learner"
+  },
+  {
+    "id": "src-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth",
+    "title": "WIP: AI Literacy Bootcamp for the Next Generation: Measuring Knowledge, Ethics, and Career Interest Gains Among High School Students",
+    "authors": [
+      "M. Dahshan",
+      "Mohammed F. Farghally",
+      "Maha Elouni"
+    ],
+    "year": 2026,
+    "doi": "10.1109/FIE68827.2026.11807169",
+    "url": "https://www.semanticscholar.org/paper/1c97ff2ff468f8d9b04cd273b75fdd7fffc8f910",
+    "openalex_id": null,
+    "semantic_scholar_id": "1c97ff2ff468f8d9b04cd273b75fdd7fffc8f910",
+    "eric_id": null,
+    "publisher": "Frontiers in Education Conference",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "This innovative practice WIP paper examines how an AI literacy bootcamp can shape high school students\u2019 understanding of core AI concepts, ethical awareness, and interest in AI-related pathways. As AI becomes integrated into daily life, foundational AI literacy is becoming an important priority in K\u201312 education. However, structured learning opportunities remain limited. To address this gap, we designed a five-day bootcamp in Summer 2025 for 42 high school students across two cohorts at the School of Data Science at a large public R1 university. The curriculum covered foundational and emerging AI topics, including machine learning (ML), deep learning (DL), natural language processing (NLP), computer vision, generative AI, and AI ethics, and was delivered through presentations, interactive activities, and games. Guided by the AI4K12 framework and constructivist learning principles, the bootcamp emphasized understanding AI, recognizing it in everyday life, and evaluating its societal impact. Preliminary results from pre- and post-surveys analysis showed gains in conceptual AI knowledge and ethical awareness, particularly in foundational AI topics and NLP, along with stronger understanding of bias, fairness, and privacy. Additional reinforcement may be needed for computer vision and generative AI, while changes in career interest were limited and not statistically significant. Overall, the findings suggest that short focused AI literacy bootcamps can strengthen students\u2019 foundational AI knowledge and ethical understanding.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "learner"
+  },
+  {
+    "id": "src-educational-comics-based-on-creative-problem-solving-with-the-aid-of-kvi",
+    "title": "Educational Comics Based on Creative Problem Solving With the Aid of Kvisoft Flipbook Maker Pro for Elementary School",
+    "authors": [
+      "Dina Dahliana",
+      "Gustina Radila",
+      "Elvira Khairunnisa"
+    ],
+    "year": 2024,
+    "doi": "10.51178/jsr.v5i1.1737",
+    "url": "https://www.semanticscholar.org/paper/10dd5058dc7342e1f16ec8cf81be21b679ce53bf",
+    "openalex_id": null,
+    "semantic_scholar_id": "10dd5058dc7342e1f16ec8cf81be21b679ce53bf",
+    "eric_id": null,
+    "publisher": "Education Achievement: Journal of Science and Research",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This research aims to develop and evaluate the effectiveness of using educational comics based on Creative Problem Solving (CPS) with the help of Kvisoft Flipbook Maker Pro as an interactive learning tool for elementary school students. This research adopts the ADDIE (Analysis, Design, Development, Implementation, Evaluation) model development approach. Initial analysis was carried out to identify student needs and elementary school characteristics. Then, educational comics were developed by combining the CPS concept and Kvisoft Flipbook Maker Pro technology. Field trials were conducted to evaluate its effectiveness. The innovation of this research lies in the use of a combination of the CPS approach and interactive flipbook technology. This educational comic not only aims to convey information, but also stimulates students' creativity and problem-solving abilities through interactivity. The research results include the development of educational comics that are integrated with Kvisoft Flipbook Maker Pro. Evaluation is carried out through measuring increased student understanding, active involvement in the learning process, and positive responses from teachers and students. This research is expected to contribute to curriculum development literature by integrating creative and technological approaches in learning. In addition, it can provide new insights into the use of flipbook technology in the context of elementary education.",
+    "topics": [
+      "creativity"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-productive-failure-based-programming-course-to-develop-computational-thi",
+    "title": "Productive Failure-based Programming Course to Develop Computational Thinking and Creative Problem-Solving Skills in a Korean Elementary School",
+    "authors": [
+      "Dagyeom Lee",
+      "Youngjun Lee"
+    ],
+    "year": 2024,
+    "doi": "10.15388/infedu.2024.14",
+    "url": "https://www.semanticscholar.org/paper/fb9f981ac858525d00afb37efdfb76fa76f9b72f",
+    "openalex_id": null,
+    "semantic_scholar_id": "fb9f981ac858525d00afb37efdfb76fa76f9b72f",
+    "eric_id": null,
+    "publisher": "Informatics Educ.",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "As our society has advanced in the era of digital transformation, education has been transformed from knowledge-centered to competency-centered to solve future problems in the light of unpredictable changes and events in our lives. Programming education provides the basic knowledge needed, and fosters higher-order thinking skills in the process of generating and converging ideas to solve problems. However, in Korean elementary schools, it is mostly based on a lecture-based instructional design and focuses on knowledge delivery, which has limited the educational effects of programming. However, productive failure (PF) focuses on learning concepts in authentic problems, and lets the students generate different solutions and discuss them in an acceptable environment, with the result that they fail to solve the problem. Therefore, this study developed a PF-based educational program and tested it on sixth-grade students in a Korean elementary school. The results showed that the computational thinking (CT) and creative problem-solving (CPS) skills of the experimental group were significantly greater than those of the control group, with a medium effect size for CT and a high effect size for CPS skills. To generalize the results and increase the applicability, follow-up studies should expand the subject of the study, develop specific teaching guidelines for teachers, and invent various learning problems appropriate to the students\u2019 level and different domains of learning.",
+    "topics": [
+      "creativity",
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "educator"
+  },
+  {
+    "id": "src-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi",
+    "title": "Teacher\u2019s Professional Agency in Pedagogical Decision-Making on the Digital Transformation of Education",
+    "authors": [
+      "Rahma Luthfiyyah Ad",
+      "Chindy Anjeli",
+      "Daeng Ayub Natuna",
+      "M. Adanan"
+    ],
+    "year": 2026,
+    "doi": "10.70188/34p3az81",
+    "url": "https://www.semanticscholar.org/paper/741674b2fc8a8a2df79462b4715d7ff5b9ad46f2",
+    "openalex_id": null,
+    "semantic_scholar_id": "741674b2fc8a8a2df79462b4715d7ff5b9ad46f2",
+    "eric_id": null,
+    "publisher": "Journal of Social Science and Economics (JOSSE)",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "This article aims to analyze how teachers' professional agency is expressed in pedagogical decision-making during educational digital transformation and to identify the factors that support or constrain such agency. The study employs a narrative literature review with thematic synthesis of 20 journal articles published between 2021 and 2026. Ten articles were selected as primary sources because they directly address teacher agency, professional judgment, or technology adaptation, while ten additional articles provide supporting perspectives on digital competence, technology integration, and generative artificial intelligence. The synthesis indicates that teachers' agency extends beyond the ability to operate digital tools. It involves professional judgment in selecting, adapting, combining, or rejecting technologies based on learning objectives, students' needs, school contexts, and ethical considerations. This agency is shaped not only by teachers' individual capacities but also by institutional conditions, including infrastructure, available time, leadership support, and opportunities for professional collaboration. The article proposes a conceptual synthesis that connects professional judgment, adaptive action, contextual conditions, and reflective evaluation. This perspective highlights the importance of understanding digital transformation as a pedagogical process rather than merely the adoption of technological tools. The findings suggest that teacher professional development should integrate digital skills with pedagogical reasoning, digital ethics, and professional autonomy. The review also emphasizes the need for transparent documentation of literature searches and source-selection procedures to strengthen methodological traceability and support future replication. Overall, the synthesis provides a conceptual basis for understanding how teachers exercise professional agency in making responsible and context-sensitive pedagogical decisions in digitally mediated educational environments. The review also situates teacher agency within the social context of schools, particularly professional relationships, institutional support, and differences in digital access that may shape teachers' and students' opportunities to participate in learning.",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "collaboration",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "educator"
   }
 ]

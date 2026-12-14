@@ -15782,5 +15782,250 @@
     "reviewed_at": null,
     "relevance_score": 0.6,
     "audience": "educator"
+  },
+  {
+    "id": "src-primary-school-teachers-perceptions-of-using-generative-ai-to-accommodat",
+    "title": "Primary School Teachers Perceptions of Using Generative AI to Accommodate Students Cognitive Styles Within the Deep Learning Approach",
+    "authors": [
+      "Dina Rahma Wardana Dina",
+      "Reza Rachmadtullah",
+      "Prayogo Prayogo"
+    ],
+    "year": 2026,
+    "doi": "10.47453/edubase.v7i2.4901",
+    "url": "https://openalex.org/W7250197645",
+    "openalex_id": "https://openalex.org/W7250197645",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "EduBase Journal of Basic Education",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-sa",
+    "abstract": "Objective : Generative artificial intelligence (GenAI) promises personalised learning, yet little is known about how primary school teachers interpret this promise in relation to students\u2019 cognitive diversity within Indonesia\u2019s Deep Learning framework. This study explored primary school teachers\u2019 perceptions of GenAI use and their views on how GenAI relates to students\u2019 cognitive styles and Deep Learning. Methods : A descriptive-exploratory qualitative design was employed with six Grade 1\u20134 teachers at one primary school in Sidoarjo, Indonesia. Data were collected through a semi-structured interview guide, classroom observation, and a review of six lesson plans, and were analysed through reflexive thematic analysis with triangulation. Results: Four findings emerged. First, GenAI was used mainly behind the scenes to prepare exercises, materials, and activity ideas, while none of the lesson plans mentioned GenAI. Second, all teachers positioned themselves as curators who checked and edited GenAI outputs. Third, teachers recognised independent-analytical and social-contextual learning tendencies and believed that GenAI could serve both, yet the personalisation they enacted was based on ability level. Fourth, GenAI was viewed as scaffolding for the understanding, applying, and reflecting phases, provided that it did not replace students\u2019 thinking. Conclusion: The study concludes that there is a gap between teachers\u2019 beliefs and their differentiation practices. Theoretically, it extends research on Technological Pedagogical Content Knowledge (TPACK) in the GenAI era by showing the role of teacher curation at the primary level. Practically, the findings support age-appropriate school policies on AI use and teacher training that distinguishes among cognitive styles, learning styles, and ability levels.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-the-code-centric-nature-of-computational-thinking-education-a-review-of",
+    "title": "The Code-Centric Nature of Computational Thinking Education: A Review of Trends and Issues in Computational Thinking Education Research",
+    "authors": [
+      "Vance Kite",
+      "Soonhye Park",
+      "Eric Wiebe"
+    ],
+    "year": 2021,
+    "doi": "10.1177/21582440211016418",
+    "url": "https://openalex.org/W3104974376",
+    "openalex_id": "https://openalex.org/W3104974376",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "SAGE Open",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Computational thinking (CT) is being recognized as a critical component of student success in the digital era. Many contend that integrating CT into core curricula is the surest method for providing all students with access to CT. However, the CT community lacks an agreed-upon conceptualization of CT that would facilitate this integration, and little effort has been made to critically analyze and synthesize research on CT/content integration (CTCI). Conflicting CT conceptualizations and little understanding of evidence-based strategies for CTCI could result in significant barriers to increasing students\u2019 access to CT. To address these concerns, we analyzed 80 studies on CT education, focusing on both the CT conceptualizations guiding current CT education research and evidence-based strategies for CTCI. Our review highlights the code-centric nature of CT education and reveals significant gaps in our understanding of CTCI and CT professional development for teachers. Based on these findings, we propose an approach to operationalizing CT that promotes students\u2019 participation in CT, present promising methods for infusing content with CT, and discuss future directions for CT education research.",
+    "topics": [
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward",
+    "title": "A Revaluation of Computational Thinking in K\u201312 Education: Moving Toward Computational Literacies",
+    "authors": [
+      "Yasmin B. Kafai",
+      "C. Patrick Proctor"
+    ],
+    "year": 2021,
+    "doi": "10.3102/0013189x211057904",
+    "url": "https://openalex.org/W3214398511",
+    "openalex_id": "https://openalex.org/W3214398511",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Educational Researcher",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc",
+    "abstract": "Over the past decade, initiatives around the world have introduced computing into K\u201312 education under the umbrella of computational thinking. While initial implementations focused on skills and knowledge for college and career readiness, more recent framings include situated computational thinking (identity, participation, creative expression) and critical computational thinking (political and ethical impacts of computing, justice). This expansion reflects a revaluation of what it means for learners to be computationally-literate in the 21st century. We review the current landscape of K\u201312 computing education, discuss interactions between different framings of computational thinking, and consider how an encompassing framework of computational literacies clarifies the importance of computing for broader K\u201312 educational priorities as well as key unresolved issues.",
+    "topics": [
+      "ethics",
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-digital-media-use-digital-media-literacy-and-digital-parenting-in-autist",
+    "title": "Digital media use, digital media literacy, and digital parenting in autistic adolescents' social connectedness: Adolescent and parent perspectives",
+    "authors": [
+      "Ines Boeckxstaens",
+      "Kathleen Beullens",
+      "Jolien Trekels",
+      "Lara Schreurs"
+    ],
+    "year": 2026,
+    "doi": "10.13140/rg.2.2.30063.88486",
+    "url": "https://openalex.org/W7249919050",
+    "openalex_id": "https://openalex.org/W7249919050",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "OpenAlex",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": null,
+    "topics": [
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct",
+    "title": "Capturing the spark: PISA, twenty-first century skills and the reconstruction of creativity",
+    "authors": [
+      "Sue Grey",
+      "Paul Morris"
+    ],
+    "year": 2022,
+    "doi": "10.1080/14767724.2022.2100981",
+    "url": "https://openalex.org/W4288433568",
+    "openalex_id": "https://openalex.org/W4288433568",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Globalisation Societies and Education",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-nd",
+    "abstract": "Creativity has fascinated scholars for generations, and its identification as one of the key \u2018twenty-first century skills' necessary for economic growth has led to renewed interest. This creates two challenges for the OECD: its flagship Programme of International Student Assessment (PISA) does not directly measure creativity. Secondly, the increased importance attached to creativity has highlighted claims that high performers on PISA are largely nations stereotyped as lacking creativity. This challenges PISA's self-proclaimed status as the premier global benchmark for evaluating and comparing the quality of school systems and weakens its capacity to deliver its core mission; to identify \u2018best practices' which ensure economic prosperity. We explore these challenges and examine both how the OECD has responded to them and is moving to include creativity in PISA 2022. We argue that, while a precise definition of creativity has defied scholars for centuries, the indications are that the OECD's metric will focus on a narrow, convergent and easily-measured conception associated with cognitive competencies and linked to enhancing human capital. In this way, the \u2018messiness\u2019 around the polysemic concept will be simultaneously both exploited and threatened, as new, measurable versions displace alternatives.",
+    "topics": [
+      "creativity",
+      "future skills"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-differences-in-students-generative-ai-literacy-by-high-school-type-focus",
+    "title": "Differences in Students\u2019Generative AI Literacy by High School Type: Focusing on the Moderating Role of Generative AI Education Experiences",
+    "authors": [
+      "Suyeon Lim",
+      "Dongsun Kim"
+    ],
+    "year": 2026,
+    "doi": "10.18230/tjye.2026.34.6.687",
+    "url": "https://openalex.org/W7248773423",
+    "openalex_id": "https://openalex.org/W7248773423",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "The Korea Association of Yeolin Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This study examined differences in generative AI literacy across high school types and whether school-based generative AI education experience moderated these differences. Using 2024 survey data from the National Youth Policy Institute, weighted multiple regression analyses with robust standard errors were conducted on 2,181 high school students with prior generative AI use, controlling for student background and AI-use characteristics. Schools were classified as general, autonomous, special-purpose, or vocational, and literacy was measured in four domains: critical evaluation, communication, creative use, and ethical use. Compared with vocational high school students, special-purpose high school students showed significantly higher literacy in all four domains, whereas general and autonomous high school students scored higher in communication and ethical use. Education experience was positively associated with all four domains. A significant interaction between school type and education experience was found only for communication literacy, specifically between special-purpose and vocational high schools. As education experience increased, predicted communication literacy rose more steeply among vocational high school students, narrowing the predicted gap between these two school types. The findings suggest that high school differences in generative AI literacy should be understood alongside school-based education experience rather than attributed to school type alone.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-to-use-or-not-to-use-generative-ai-adoption-in-chinese-business-schools",
+    "title": "To use or not to use? Generative AI adoption in Chinese business schools",
+    "authors": [
+      "Teng Yu",
+      "Jian Dai",
+      "Xiaojiao Chen",
+      "Chengliang Wang"
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.ijme.2025.101323",
+    "url": "https://openalex.org/W4416421394",
+    "openalex_id": "https://openalex.org/W4416421394",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "The International Journal of Management Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": null,
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-interpreting-the-system-that-guides-the-development-of-students-creative",
+    "title": "INTERPRETING THE SYSTEM THAT GUIDES THE DEVELOPMENT OF STUDENTS\u2019 CREATIVE THINKING IN GENERAL EDUCATION SCHOOLS",
+    "authors": [
+      "F. \u0130brahimov",
+      "Gulara Abdurahman Abdullayeva"
+    ],
+    "year": 2026,
+    "doi": "10.36074/grail-of-science.11.12.2026.025",
+    "url": "https://openalex.org/W7250206828",
+    "openalex_id": "https://openalex.org/W7250206828",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "\u0413\u0420\u0410\u0410\u041b\u042c \u041d\u0410\u0423\u041a\u0418",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-sa",
+    "abstract": "This article examines the development of creative individuals as a challenge of our time, particularly in light of the Fourth Industrial Revolution. It considers the need to modernise education and to establish the theoretical and technological foundations for new approaches to teaching and learning. We argue that, in general education schools, the development of students\u2019 creative thinking is guided by a system with two subsystems, the teaching and learning process and scientific research. Drawing on philosophical, methodological, logical, psychological, cybernetic and didactic principles, we examine the distinctive features of each subsystem. We consider the common nature of the educational process and scientific cognition (the process of scientific research), focusing on how both seek to discover what is unknown and how they can be brought together as parts of a single whole. We focus on the relationship between empirical and theoretical knowledge in both subsystems, the logic of the historical development of education and science, and the place of constructivism.",
+    "topics": [
+      "creativity"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-level-of-systems-thinking-competencies-among-senior-high-school-students",
+    "title": "Level of systems thinking competencies among senior high school students",
+    "authors": [
+      "Lia Zaradiva",
+      "Widi Purwianingsih",
+      "Amprasto Amprasto",
+      "Fuad Mardhatillah"
+    ],
+    "year": 2025,
+    "doi": "10.20527/bino.v7i3.22479",
+    "url": "https://openalex.org/W4416378880",
+    "openalex_id": "https://openalex.org/W4416378880",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "BIO-INOVED Jurnal Biologi-Inovasi Pendidikan",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-nd",
+    "abstract": "Environmental issues are characterized by dynamism and complexity, which challenge traditional problem-solving approaches and demand adherence to sustainability principles. In this context, students need to be equipped with systems thinking competencies to better understand and address environmental problems. Systems thinking encompasses the ability to identify components within a system, understand their interrelationships, and manage uncertainty, diversity, and risks. However, there was a lack of empirical evidence on how secondary students conceptualize and apply systems thinking in real-world environmental contexts. This study aimed to assess the level of systems thinking competencies among senior high school students. The participants were 133 tenth-grade students enrolled in the 2024\u20132025 academic year in East Aceh. Data were collected using an essay-based test consisting of eight items developed from the systems thinking framework UNESCO. Criterion validity was analyze using Pearson correlation, while the reliability of the instrument was determined through Cronbach\u2019s Alpha (0.79, moderate). Descriptive statistics were used to analyze students\u2019 competencies levels. The results showed that most students were categorized at Level 1 (insufficient) and Level 2 (satisfactory), with a smaller portion at Level 3 (good). No students reached Level 4 (very good). These findings offer preliminary insights into students\u2019 systems thinking abilities and highlight the pressing need for effective educational interventions to strengthen their engagement with sustainable development. Therefore, the results provide a standard for designing targeted interventions aimed at advancing sustainable education. Abstrak. Isu-isu lingkungan yang terus berkembang menuntut penanganan yang kompleks dan berpihak pada prinsip keberlanjutan. Oleh karena itu, sangat penting untuk membekali siswa dengan kompetensi berpikir sistem sebagai bekal dalam menghadapi permasalahan lingkungan. Kompetensi berpikir sistem mencakup kemampuan mengenali dan memahami komponen serta hubungan timbal balik antarkomponen dalam suatu sistem yang kompleks, serta kemampuan menghadapi ketidakpastian dari tindakan yang diambil. Namun masih sedikit penelitian yang membahas tentang bagaimana siswa sekolah menengah mengonseptualisasikan dan menerapkan pemikiran sistem dalam konteks lingkungan dunia nyata. Penelitian ini bertujuan untuk mengetahui tingkatan kompetensi berpikir sistem siswa SMA. Sampel penelitian terdiri dari 133 siswa kelas X pada tahun ajaran 2024\u20132025 di Aceh Timur. Teknik pengumpulan data menggunakan instrumen tes berupa 8 soal esai yang disusun berdasarkan kerangka kompetensi berpikir sistem dari UNESCO. Analisi Data dengan uji Pearson dan Nilai Cronbach Alpha 0,79 (Sedang) dan Statistik Deskriptif untuk tingkatan berpikir sistem. Hasil penelitian menunjukkan bahwa sebagian besar siswa berada pada tingkat kompetensi kurang (Level 1) dan cukup (Level 2). Belum ditemukan siswa yang mencapai tingkat kompetensi baik (Level 3 dan 4). Penelitian ini memberikan gambaran awal mengenai kompetensi berpikir sistem siswa SMA serta menegaskan urgensi perlunya pengembangan intervensi pembelajaran yang tepat guna meningkatkan kemampuan berpikir sistem dalam rangka mendukung partisipasi aktif siswa terhadap pembangunan berkelanjutan. Oleh karena itu, hasil ini memberikan standar untuk merancang intervensi yang terarah dan bertujuan memajukan pendidikan berkelanjutan.",
+    "topics": [
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
   }
 ]

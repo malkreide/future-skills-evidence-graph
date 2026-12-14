@@ -56422,5 +56422,860 @@
     "status": "candidate",
     "created_at": "2026-12-07",
     "reviewed_at": null
+  },
+  {
+    "id": "claim-facedip-identity-level-differential-privacy-for-massive-scale-open-set-f",
+    "statement": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data.",
+    "source_ids": [
+      "src-facedip-identity-level-differential-privacy-for-massive-scale-open-set-f"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-facedip-identity-level-differential-privacy-for-massive-scale-open-set-f-2",
+    "statement": "Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, \u03b4)$.",
+    "source_ids": [
+      "src-facedip-identity-level-differential-privacy-for-massive-scale-open-set-f"
+    ],
+    "text_anchor": "abstract, sentence 2: \"Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, \u03b4)$.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-average-chatgpt-research-quality-scores-vary-depending-on-how-authors-in",
+    "statement": "To systematically investigate this, we compared mean ChatGPT scores for articles with and without each of 128 common phrases introducing findings, using abstracts from 98,807 journal articles submitted to the UK Research Excellence Framework (REF) 2021.",
+    "source_ids": [
+      "src-average-chatgpt-research-quality-scores-vary-depending-on-how-authors-in"
+    ],
+    "text_anchor": "abstract, sentence 2: \"To systematically investigate this, we compared mean ChatGPT scores for articles with and without each of 128 common phrases introducing findings, using abstracts from 98,807 journal articles submitted to the UK Research Excellence Framework (REF) 2021.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-average-chatgpt-research-quality-scores-vary-depending-on-how-authors-in-2",
+    "statement": "Overall, however, the results give clear and worrying evidence that reporting styles influence ChatGPT scores for published journal articles, irrespective of the quality of the underlying research.",
+    "source_ids": [
+      "src-average-chatgpt-research-quality-scores-vary-depending-on-how-authors-in"
+    ],
+    "text_anchor": "abstract, sentence 9: \"Overall, however, the results give clear and worrying evidence that reporting styles influence ChatGPT scores for published journal articles, irrespective of the quality of the underlying research.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-artificial-intelligence-for-decision-support-in-command-and-control-syst",
+    "statement": "Artificial intelligence (AI) is the intelligent behavior displayed by machines.",
+    "source_ids": [
+      "src-artificial-intelligence-for-decision-support-in-command-and-control-syst"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Artificial intelligence (AI) is the intelligent behavior displayed by machines.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intention",
+    "statement": "AI systems for meetings primarily automate logistics and documentation rather than augmenting the human reasoning and intentionality required for effective collaboration.",
+    "source_ids": [
+      "src-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intention"
+    ],
+    "text_anchor": "abstract, sentence 3: \"AI systems for meetings primarily automate logistics and documentation rather than augmenting the human reasoning and intentionality required for effective collaboration.\"",
+    "context": "Auto-extracted candidate; matched topics: collaboration. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intention-2",
+    "statement": "These findings position AI-assisted prospective reflection as a promising direction for preparing individuals for more intentional collaboration.",
+    "source_ids": [
+      "src-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intention"
+    ],
+    "text_anchor": "abstract, sentence 8: \"These findings position AI-assisted prospective reflection as a promising direction for preparing individuals for more intentional collaboration.\"",
+    "context": "Auto-extracted candidate; matched topics: collaboration. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et",
+    "statement": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparative evaluations.",
+    "source_ids": [
+      "src-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparative evaluations.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et-2",
+    "statement": "Our results show that safety preferences significantly mitigate negative reactions to refusals, whereas preferences for instrumental qualities, helpfulness, fluency, or creativity, do not.",
+    "source_ids": [
+      "src-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et"
+    ],
+    "text_anchor": "abstract, sentence 7: \"Our results show that safety preferences significantly mitigate negative reactions to refusals, whereas preferences for instrumental qualities, helpfulness, fluency, or creativity, do not.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et-3",
+    "statement": "Drawing on human-computer interaction research, we argue that responses to ethical refusals depend on users' evaluative priorities when interacting with LLMs.",
+    "source_ids": [
+      "src-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et"
+    ],
+    "text_anchor": "abstract, sentence 3: \"Drawing on human-computer interaction research, we argue that responses to ethical refusals depend on users' evaluative priorities when interacting with LLMs.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-artificial-intelligence-in-teacher-training-and-professional-development",
+    "statement": "The thematic evolution of the field demonstrates a shift from foundational discussions of AI adoption toward more sophisticated concerns related to AI literacy, ethical integration, teacher preparedness, and generative AI applications.",
+    "source_ids": [
+      "src-artificial-intelligence-in-teacher-training-and-professional-development"
+    ],
+    "text_anchor": "abstract, sentence 6: \"The thematic evolution of the field demonstrates a shift from foundational discussions of AI adoption toward more sophisticated concerns related to AI literacy, ethical integration, teacher preparedness, and generative AI applications.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-artificial-intelligence-in-teacher-training-and-professional-development-2",
+    "statement": "This study employed a bibliometric analysis of 1,963 Scopus-indexed publications published between 2020 and 2025 to map the evolution of scholarship on Artificial intelligence (AI) in teacher training and professional learning.",
+    "source_ids": [
+      "src-artificial-intelligence-in-teacher-training-and-professional-development"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This study employed a bibliometric analysis of 1,963 Scopus-indexed publications published between 2020 and 2025 to map the evolution of scholarship on Artificial intelligence (AI) in teacher training and professional learning.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-artificial-intelligence-in-teacher-training-and-professional-development-3",
+    "statement": "Citation analysis identified influential works focusing on AI integration frameworks, teacher readiness, trust, assessment, and generative AI, whereas co-citation analysis revealed six intellectual foundations centered on methodological approaches, teacher competence, AI literacy, readiness and trust, policy frameworks, and emerging interdisciplinary practices.",
+    "source_ids": [
+      "src-artificial-intelligence-in-teacher-training-and-professional-development"
+    ],
+    "text_anchor": "abstract, sentence 4: \"Citation analysis identified influential works focusing on AI integration frameworks, teacher readiness, trust, assessment, and generative AI, whereas co-citation analysis revealed six intellectual foundations centered on methodological approaches, teacher competence, AI literacy, readiness and trust, policy frameworks, and emerging interdisciplinary practices.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-enhancing-creative-confidence-in-design-students-through-topology-preser",
+    "statement": "These findings suggest that topology-preserving generative AI may function as a selective scaffold for spatial reasoning and cognitive offloading in foundational design education, bridging conceptual intent and executable form while preserving learner creative control.",
+    "source_ids": [
+      "src-enhancing-creative-confidence-in-design-students-through-topology-preser"
+    ],
+    "text_anchor": "abstract, sentence 8: \"These findings suggest that topology-preserving generative AI may function as a selective scaffold for spatial reasoning and cognitive offloading in foundational design education, bridging conceptual intent and executable form while preserving learner creative control.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-enhancing-creative-confidence-in-design-students-through-topology-preser-2",
+    "statement": "Rather than automating creativity, constrained generative systems may serve as potential instructional partners for structure-centred student-AI co-creation.",
+    "source_ids": [
+      "src-enhancing-creative-confidence-in-design-students-through-topology-preser"
+    ],
+    "text_anchor": "abstract, sentence 9: \"Rather than automating creativity, constrained generative systems may serve as potential instructional partners for structure-centred student-AI co-creation.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-role-of-ai-in-assessment-revolutionizing-education-abstract-s1",
+    "statement": "\"The Role of AI in Assessment: Revolutionizing Education\" examines how artificial intelligence (AI) is transforming the evaluation of learning and addresses the urgent need for innovative assessment methodologies.",
+    "source_ids": [
+      "src-the-role-of-ai-in-assessment-revolutionizing-education"
+    ],
+    "text_anchor": "abstract, sentence 1: \"\"The Role of AI in Assessment: Revolutionizing Education\" examines how artificial intelligence (AI) is transforming the evaluation of learning and addresses the urgent need for innovative assessment methodologies.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "conceptual_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-role-of-ai-in-assessment-revolutionizing-education-abstract-s8",
+    "statement": "It is also well suited for graduate courses in educational technology, assessment, data science in education, and AI ethics.",
+    "source_ids": [
+      "src-the-role-of-ai-in-assessment-revolutionizing-education"
+    ],
+    "text_anchor": "abstract, sentence 8: \"It is also well suited for graduate courses in educational technology, assessment, data science in education, and AI ethics.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "conceptual_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-role-of-ai-in-assessment-revolutionizing-education-abstract-s4",
+    "statement": "Chapters on ethics, equity, and personalized learning provide a systematic treatment of AI's implications for educational measurement and accountability.",
+    "source_ids": [
+      "src-the-role-of-ai-in-assessment-revolutionizing-education"
+    ],
+    "text_anchor": "abstract, sentence 4: \"Chapters on ethics, equity, and personalized learning provide a systematic treatment of AI's implications for educational measurement and accountability.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "conceptual_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-latent-profiles-of-generative-ai-use-in-undergraduate-thesis-writing-amo",
+    "statement": "The typology grounds differentiated AI literacy interventions and academic-integrity support in pre-service teacher education.",
+    "source_ids": [
+      "src-latent-profiles-of-generative-ai-use-in-undergraduate-thesis-writing-amo"
+    ],
+    "text_anchor": "abstract, sentence 7: \"The typology grounds differentiated AI literacy interventions and academic-integrity support in pre-service teacher education.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-latent-profiles-of-generative-ai-use-in-undergraduate-thesis-writing-amo-2",
+    "statement": "Generative artificial intelligence (GenAI) has rapidly permeated undergraduate thesis writing, confronting pre-service teachers with an acute tension between efficiency and academic-professional integrity.",
+    "source_ids": [
+      "src-latent-profiles-of-generative-ai-use-in-undergraduate-thesis-writing-amo"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Generative artificial intelligence (GenAI) has rapidly permeated undergraduate thesis writing, confronting pre-service teachers with an acute tension between efficiency and academic-professional integrity.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-digital-and-ai-competence-in-subject-specific-education-international-co",
+    "statement": "This timely volume positions digital and artificial intelligence (AI) competence as a central educational goal.",
+    "source_ids": [
+      "src-digital-and-ai-competence-in-subject-specific-education-international-co"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This timely volume positions digital and artificial intelligence (AI) competence as a central educational goal.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "conceptual_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-primary-school-teachers-perceptions-of-using-generative-ai-to-accommodat",
+    "statement": "Objective : Generative artificial intelligence (GenAI) promises personalised learning, yet little is known about how primary school teachers interpret this promise in relation to students\u2019 cognitive diversity within Indonesia\u2019s Deep Learning framework.",
+    "source_ids": [
+      "src-primary-school-teachers-perceptions-of-using-generative-ai-to-accommodat"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Objective : Generative artificial intelligence (GenAI) promises personalised learning, yet little is known about how primary school teachers interpret this promise in relation to students\u2019 cognitive diversity within Indonesia\u2019s Deep Learning framework.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-the-code-centric-nature-of-computational-thinking-education-a-review-of",
+    "statement": "Computational thinking (CT) is being recognized as a critical component of student success in the digital era.",
+    "source_ids": [
+      "src-the-code-centric-nature-of-computational-thinking-education-a-review-of"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Computational thinking (CT) is being recognized as a critical component of student success in the digital era.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward",
+    "statement": "Over the past decade, initiatives around the world have introduced computing into K\u201312 education under the umbrella of computational thinking.",
+    "source_ids": [
+      "src-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Over the past decade, initiatives around the world have introduced computing into K\u201312 education under the umbrella of computational thinking.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward-2",
+    "statement": "While initial implementations focused on skills and knowledge for college and career readiness, more recent framings include situated computational thinking (identity, participation, creative expression) and critical computational thinking (political and ethical impacts of computing, justice).",
+    "source_ids": [
+      "src-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward"
+    ],
+    "text_anchor": "abstract, sentence 2: \"While initial implementations focused on skills and knowledge for college and career readiness, more recent framings include situated computational thinking (identity, participation, creative expression) and critical computational thinking (political and ethical impacts of computing, justice).\"",
+    "context": "Auto-extracted candidate; matched topics: ethics, systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward-3",
+    "statement": "We review the current landscape of K\u201312 computing education, discuss interactions between different framings of computational thinking, and consider how an encompassing framework of computational literacies clarifies the importance of computing for broader K\u201312 educational priorities as well as key unresolved issues.",
+    "source_ids": [
+      "src-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward"
+    ],
+    "text_anchor": "abstract, sentence 4: \"We review the current landscape of K\u201312 computing education, discuss interactions between different framings of computational thinking, and consider how an encompassing framework of computational literacies clarifies the importance of computing for broader K\u201312 educational priorities as well as key unresolved issues.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct",
+    "statement": "Creativity has fascinated scholars for generations, and its identification as one of the key \u2018twenty-first century skills' necessary for economic growth has led to renewed interest.",
+    "source_ids": [
+      "src-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct"
+    ],
+    "text_anchor": "abstract, sentence 1: \"Creativity has fascinated scholars for generations, and its identification as one of the key \u2018twenty-first century skills' necessary for economic growth has led to renewed interest.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity, future skills. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct-2",
+    "statement": "We argue that, while a precise definition of creativity has defied scholars for centuries, the indications are that the OECD's metric will focus on a narrow, convergent and easily-measured conception associated with cognitive competencies and linked to enhancing human capital.",
+    "source_ids": [
+      "src-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct"
+    ],
+    "text_anchor": "abstract, sentence 6: \"We argue that, while a precise definition of creativity has defied scholars for centuries, the indications are that the OECD's metric will focus on a narrow, convergent and easily-measured conception associated with cognitive competencies and linked to enhancing human capital.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct-3",
+    "statement": "This creates two challenges for the OECD: its flagship Programme of International Student Assessment (PISA) does not directly measure creativity.",
+    "source_ids": [
+      "src-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct"
+    ],
+    "text_anchor": "abstract, sentence 2: \"This creates two challenges for the OECD: its flagship Programme of International Student Assessment (PISA) does not directly measure creativity.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-differences-in-students-generative-ai-literacy-by-high-school-type-focus",
+    "statement": "The findings suggest that high school differences in generative AI literacy should be understood alongside school-based education experience rather than attributed to school type alone.",
+    "source_ids": [
+      "src-differences-in-students-generative-ai-literacy-by-high-school-type-focus"
+    ],
+    "text_anchor": "abstract, sentence 8: \"The findings suggest that high school differences in generative AI literacy should be understood alongside school-based education experience rather than attributed to school type alone.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-differences-in-students-generative-ai-literacy-by-high-school-type-focus-2",
+    "statement": "This study examined differences in generative AI literacy across high school types and whether school-based generative AI education experience moderated these differences.",
+    "source_ids": [
+      "src-differences-in-students-generative-ai-literacy-by-high-school-type-focus"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This study examined differences in generative AI literacy across high school types and whether school-based generative AI education experience moderated these differences.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-differences-in-students-generative-ai-literacy-by-high-school-type-focus-3",
+    "statement": "Using 2024 survey data from the National Youth Policy Institute, weighted multiple regression analyses with robust standard errors were conducted on 2,181 high school students with prior generative AI use, controlling for student background and AI-use characteristics.",
+    "source_ids": [
+      "src-differences-in-students-generative-ai-literacy-by-high-school-type-focus"
+    ],
+    "text_anchor": "abstract, sentence 2: \"Using 2024 survey data from the National Youth Policy Institute, weighted multiple regression analyses with robust standard errors were conducted on 2,181 high school students with prior generative AI use, controlling for student background and AI-use characteristics.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-interpreting-the-system-that-guides-the-development-of-students-creative",
+    "statement": "We argue that, in general education schools, the development of students\u2019 creative thinking is guided by a system with two subsystems, the teaching and learning process and scientific research.",
+    "source_ids": [
+      "src-interpreting-the-system-that-guides-the-development-of-students-creative"
+    ],
+    "text_anchor": "abstract, sentence 3: \"We argue that, in general education schools, the development of students\u2019 creative thinking is guided by a system with two subsystems, the teaching and learning process and scientific research.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-level-of-systems-thinking-competencies-among-senior-high-school-students",
+    "statement": "These findings offer preliminary insights into students\u2019 systems thinking abilities and highlight the pressing need for effective educational interventions to strengthen their engagement with sustainable development.",
+    "source_ids": [
+      "src-level-of-systems-thinking-competencies-among-senior-high-school-students"
+    ],
+    "text_anchor": "abstract, sentence 12: \"These findings offer preliminary insights into students\u2019 systems thinking abilities and highlight the pressing need for effective educational interventions to strengthen their engagement with sustainable development.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-level-of-systems-thinking-competencies-among-senior-high-school-students-2",
+    "statement": "This study aimed to assess the level of systems thinking competencies among senior high school students.",
+    "source_ids": [
+      "src-level-of-systems-thinking-competencies-among-senior-high-school-students"
+    ],
+    "text_anchor": "abstract, sentence 5: \"This study aimed to assess the level of systems thinking competencies among senior high school students.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-level-of-systems-thinking-competencies-among-senior-high-school-students-3",
+    "statement": "In this context, students need to be equipped with systems thinking competencies to better understand and address environmental problems.",
+    "source_ids": [
+      "src-level-of-systems-thinking-competencies-among-senior-high-school-students"
+    ],
+    "text_anchor": "abstract, sentence 2: \"In this context, students need to be equipped with systems thinking competencies to better understand and address environmental problems.\"",
+    "context": "Auto-extracted candidate; matched topics: systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth",
+    "statement": "Overall, the findings suggest that short focused AI literacy bootcamps can strengthen students\u2019 foundational AI knowledge and ethical understanding.",
+    "source_ids": [
+      "src-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth"
+    ],
+    "text_anchor": "abstract, sentence 9: \"Overall, the findings suggest that short focused AI literacy bootcamps can strengthen students\u2019 foundational AI knowledge and ethical understanding.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "systematic_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth-2",
+    "statement": "Additional reinforcement may be needed for computer vision and generative AI, while changes in career interest were limited and not statistically significant.",
+    "source_ids": [
+      "src-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth"
+    ],
+    "text_anchor": "abstract, sentence 8: \"Additional reinforcement may be needed for computer vision and generative AI, while changes in career interest were limited and not statistically significant.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "systematic_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth-3",
+    "statement": "This innovative practice WIP paper examines how an AI literacy bootcamp can shape high school students\u2019 understanding of core AI concepts, ethical awareness, and interest in AI-related pathways.",
+    "source_ids": [
+      "src-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This innovative practice WIP paper examines how an AI literacy bootcamp can shape high school students\u2019 understanding of core AI concepts, ethical awareness, and interest in AI-related pathways.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "systematic_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-educational-comics-based-on-creative-problem-solving-with-the-aid-of-kvi",
+    "statement": "This research aims to develop and evaluate the effectiveness of using educational comics based on Creative Problem Solving (CPS) with the help of Kvisoft Flipbook Maker Pro as an interactive learning tool for elementary school students.",
+    "source_ids": [
+      "src-educational-comics-based-on-creative-problem-solving-with-the-aid-of-kvi"
+    ],
+    "text_anchor": "abstract, sentence 1: \"This research aims to develop and evaluate the effectiveness of using educational comics based on Creative Problem Solving (CPS) with the help of Kvisoft Flipbook Maker Pro as an interactive learning tool for elementary school students.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-educational-comics-based-on-creative-problem-solving-with-the-aid-of-kvi-2",
+    "statement": "This educational comic not only aims to convey information, but also stimulates students' creativity and problem-solving abilities through interactivity.",
+    "source_ids": [
+      "src-educational-comics-based-on-creative-problem-solving-with-the-aid-of-kvi"
+    ],
+    "text_anchor": "abstract, sentence 7: \"This educational comic not only aims to convey information, but also stimulates students' creativity and problem-solving abilities through interactivity.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-productive-failure-based-programming-course-to-develop-computational-thi",
+    "statement": "The results showed that the computational thinking (CT) and creative problem-solving (CPS) skills of the experimental group were significantly greater than those of the control group, with a medium effect size for CT and a high effect size for CPS skills.",
+    "source_ids": [
+      "src-productive-failure-based-programming-course-to-develop-computational-thi"
+    ],
+    "text_anchor": "abstract, sentence 6: \"The results showed that the computational thinking (CT) and creative problem-solving (CPS) skills of the experimental group were significantly greater than those of the control group, with a medium effect size for CT and a high effect size for CPS skills.\"",
+    "context": "Auto-extracted candidate; matched topics: creativity, systems thinking. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "empirical_study",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi",
+    "statement": "The findings suggest that teacher professional development should integrate digital skills with pedagogical reasoning, digital ethics, and professional autonomy.",
+    "source_ids": [
+      "src-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi"
+    ],
+    "text_anchor": "abstract, sentence 9: \"The findings suggest that teacher professional development should integrate digital skills with pedagogical reasoning, digital ethics, and professional autonomy.\"",
+    "context": "Auto-extracted candidate; matched topics: digital competence, ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "systematic_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi-2",
+    "statement": "Ten articles were selected as primary sources because they directly address teacher agency, professional judgment, or technology adaptation, while ten additional articles provide supporting perspectives on digital competence, technology integration, and generative artificial intelligence.",
+    "source_ids": [
+      "src-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi"
+    ],
+    "text_anchor": "abstract, sentence 3: \"Ten articles were selected as primary sources because they directly address teacher agency, professional judgment, or technology adaptation, while ten additional articles provide supporting perspectives on digital competence, technology integration, and generative artificial intelligence.\"",
+    "context": "Auto-extracted candidate; matched topics: ai literacy, digital competence. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "systematic_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
+  },
+  {
+    "id": "claim-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi-3",
+    "statement": "It involves professional judgment in selecting, adapting, combining, or rejecting technologies based on learning objectives, students' needs, school contexts, and ethical considerations.",
+    "source_ids": [
+      "src-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi"
+    ],
+    "text_anchor": "abstract, sentence 5: \"It involves professional judgment in selecting, adapting, combining, or rejecting technologies based on learning objectives, students' needs, school contexts, and ethical considerations.\"",
+    "context": "Auto-extracted candidate; matched topics: ethics. Verify during review.",
+    "age_range": "unspecified",
+    "outcome": "Not extracted automatically; describe during review.",
+    "evidence_type": "systematic_review",
+    "evidence_strength": "low",
+    "supports_skill_ids": [],
+    "contradicts_skill_ids": [],
+    "extraction_method": "finding_sentence_extraction_no_llm",
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null
   }
 ]
