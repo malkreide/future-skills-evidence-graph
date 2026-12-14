@@ -9315,5 +9315,141 @@
     "reviewed_at": null,
     "relevance_score": 0.75,
     "audience": "educator"
+  },
+  {
+    "id": "src-artificial-intelligence-in-teacher-training-and-professional-development",
+    "title": "Artificial Intelligence in Teacher Training and Professional Development: Global Research Trends",
+    "authors": [
+      "Ronilo P. Antonio",
+      "Joseline M. Santos",
+      "Daisylene G. Ocsan",
+      "Rowell D. R. Castro",
+      "Jovita E. Villanueva"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://eric.ed.gov/?id=EJ1526009",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "EJ1526009",
+    "publisher": "International Journal of Education in Mathematics, Science and Technology",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This study employed a bibliometric analysis of 1,963 Scopus-indexed publications published between 2020 and 2025 to map the evolution of scholarship on Artificial intelligence (AI) in teacher training and professional learning. Results revealed an exponential growth trajectory, with annual publications increasing from 46 documents in 2020 to 918 in 2025, reflecting the field's rapid expansion following the emergence of generative AI technologies. Geographically, the United States and China dominated scientific production, while increasing contributions from India, Spain, Turkey, Saudi Arabia, and other countries indicate growing international engagement. Citation analysis identified influential works focusing on AI integration frameworks, teacher readiness, trust, assessment, and generative AI, whereas co-citation analysis revealed six intellectual foundations centered on methodological approaches, teacher competence, AI literacy, readiness and trust, policy frameworks, and emerging interdisciplinary practices. Co-word analysis further identified four major conceptual themes: student learning and STEM contexts, teacher education and professional development, AI applications and emerging technologies, and advanced AI-driven pedagogical innovation. The thematic evolution of the field demonstrates a shift from foundational discussions of AI adoption toward more sophisticated concerns related to AI literacy, ethical integration, teacher preparedness, and generative AI applications. In all, the findings indicate that AI in teacher education has evolved into a mature and globally visible research domain characterized by conceptual consolidation, interdisciplinary expansion, and rapid technological innovation. The study provides a comprehensive knowledge map of the field and offers insights for future research, policy, and practice aimed at fostering ethical, inclusive, and pedagogically meaningful AI integration in teacher professional learning.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
+  },
+  {
+    "id": "src-enhancing-creative-confidence-in-design-students-through-topology-preser",
+    "title": "Enhancing Creative Confidence in Design Students through Topology-Preserving AI Scaffolding",
+    "authors": [
+      "Chuan Yang"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "http://dx.doi.org/10.1111/jade.70040",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "EJ1525805",
+    "publisher": "International Journal of Art & Design Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Early-stage design students frequently experience representational friction during conceptual ideation, where limited sketch fluency constrains the externalisation of spatial concepts and weakens creative confidence. This study examines whether a topology-preserving generative AI framework can function as a pedagogical cognitive scaffold to reduce these barriers without displacing student authorship. We implemented a zero-shot, structure-guided AI system (based on ControlNet) that converts hand-drawn sketches into structurally mediated visual scaffolds while preserving original geometric topology. In a controlled experiment (n = 80), this AI-assisted workflow was compared with static moodboard-based ideation. To isolate design logic from surface rendering advantages, blind experts evaluated only final pure line-art outcomes. Results indicated that the AI-assisted group was associated with higher overall design quality (d = 0.88), with improvements concentrated in structural coherence, functionality, and completeness rather than aesthetic quality. Behavioural traces and retrospective protocols further indicated reduced conceptual abandonment and increased structurally focused iteration. These findings suggest that topology-preserving generative AI may function as a selective scaffold for spatial reasoning and cognitive offloading in foundational design education, bridging conceptual intent and executable form while preserving learner creative control. Rather than automating creativity, constrained generative systems may serve as potential instructional partners for structure-centred student-AI co-creation.",
+    "topics": [
+      "ai literacy",
+      "creativity"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-the-role-of-ai-in-assessment-revolutionizing-education",
+    "title": "The Role of AI in Assessment: Revolutionizing Education",
+    "authors": [
+      "Xinhui Xiong, Editor",
+      "Mark D. Shermis, Editor",
+      "Jiawei Xiong, Editor"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://www.routledge.com/The-Role-of-AI-in-Assessment-Revolutionizing-Education/Xiong-Shermis-Xiong/p/book/9781041029335",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "ED684176",
+    "publisher": "Routledge, Taylor & Francis Group",
+    "source_type": "book",
+    "license": null,
+    "abstract": "\"The Role of AI in Assessment: Revolutionizing Education\" examines how artificial intelligence (AI) is transforming the evaluation of learning and addresses the urgent need for innovative assessment methodologies. It analyzes both the opportunities and the constraints of AI-driven assessment, responding to the growing demand for approaches that harness AI capabilities rigorously and responsibly. Adopting an interdisciplinary perspective, this book introduces foundational AI concepts, including reinforcement learning, neural networks, deep learning, and large language models, and makes these complex topics accessible to educators, researchers, and policymakers. Chapters on ethics, equity, and personalized learning provide a systematic treatment of AI's implications for educational measurement and accountability. With a practical and forward-looking orientation, this volume explores applications such as automatic item generation, automated essay scoring, game-based assessment, and test security. Case studies illustrate implementation strategies and provide guidance for integrating AI into contemporary assessment systems. This resource is designed for educators, researchers, psychometricians, administrators, and policymakers seeking to design, evaluate, and govern AI-enabled assessment frameworks. It is also well suited for graduate courses in educational technology, assessment, data science in education, and AI ethics.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-latent-profiles-of-generative-ai-use-in-undergraduate-thesis-writing-amo",
+    "title": "Latent Profiles of Generative AI Use in Undergraduate Thesis Writing among Pre-Service Early Childhood Education Teachers: The Roles of Professional Identity and AI Critical Competency",
+    "authors": [
+      "Mingfeng Li"
+    ],
+    "year": 2027,
+    "doi": null,
+    "url": "http://dx.doi.org/10.1007/s40299-026-01164-4",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "EJ1525882",
+    "publisher": "Asia-Pacific Education Researcher",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Generative artificial intelligence (GenAI) has rapidly permeated undergraduate thesis writing, confronting pre-service teachers with an acute tension between efficiency and academic-professional integrity. Prior research, largely variable-centred, leaves unexamined how students combine professional identity, critical competency, rationalisation of AI use, and dependency anxiety. This study surveyed 343 final-year pre-service early childhood education (ECE) teachers at a provincial university in China immediately after thesis submission and applied latent profile analysis to identify distinct engagement patterns. Four profiles emerged: the Undifferentiated, the Pragmatic, the Conflicted, and the Reflective. The Reflective profile, the largest group, coupled high professional identity and AI critical competency with low dependency anxiety and the most conscientious citation verification, whereas the Conflicted profile exhibited high critical competency alongside high dependency anxiety and the heaviest AI use, a configuration consistent with cognitive dissonance. Professional identity appeared to be associated with more reflective, bounded AI use, with domain-specific ECE beliefs serving as a possible anchoring mechanism. The typology grounds differentiated AI literacy interventions and academic-integrity support in pre-service teacher education.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-digital-and-ai-competence-in-subject-specific-education-international-co",
+    "title": "Digital and AI Competence in Subject-Specific Education: International Contexts. Routledge Research in Digital Education and Educational Technology",
+    "authors": [
+      "Theresa Summer, Editor",
+      "Karl-Heinz Gerholz, Editor",
+      "Regina Kaplan-Rakowski, Editor"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://www.routledge.com/Digital-and-AI-Competence-in-Subject-Specific-Education-International-Contexts/Summer-Gerholz-Kaplan-Rakowski/p/book/9781041101222",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": "ED684211",
+    "publisher": "Routledge, Taylor & Francis Group",
+    "source_type": "book",
+    "license": null,
+    "abstract": "This timely volume positions digital and artificial intelligence (AI) competence as a central educational goal. Bringing together novel theoretical, conceptual, and empirical insights from a wealth of interdisciplinary and national contexts, it explores how subject-specific education can respond to emerging technologies, including AI and high-immersion virtual reality. At the heart of the volume lies its interdisciplinary scope. Contributions span different school subjects, including foreign and general language education, business education, geography, and religious studies, highlighting both shared concerns and subject-specific approaches. Within the interdisciplinary discussion, chapters explore how digital and AI competence can be fostered in teaching and learning, while also addressing teacher education. In doing so, they situate classroom practice within broader institutional contexts and consider the challenges and possibilities presented by digitalization. Ultimately offering key concepts, research tools, and empirical findings, the volume provides a platform for exploring the development of digital and AI competence among learners and educators in diverse educational settings from an international perspective. This book will be of interest to a range of scholars, researchers, and postgraduate students in the fields of digital education, subject-specific education, and teacher education more broadly. It will also be valuable to educators seeking to integrate emerging technologies into their practice.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "educator"
   }
 ]

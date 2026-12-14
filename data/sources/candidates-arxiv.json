@@ -3681,5 +3681,175 @@
     "reviewed_at": null,
     "relevance_score": 0.3,
     "audience": "learner"
+  },
+  {
+    "id": "src-facedip-identity-level-differential-privacy-for-massive-scale-open-set-f",
+    "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+    "authors": [
+      "\u00dcnsal \u00d6zt\u00fcrk",
+      "Hatef Otroshi Shahreza",
+      "S\u00e9bastien Marcel"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.19012v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, \u03b4)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone under DP on real identities by forming groups of identities with a public hash and clipping the gradients per group, with a person and all of their images as the unit of privacy accounting. Unlike regular FR training, FaceDiP computes margin losses over ad-hoc prototypes estimated from the images of each training step, instead of storing class centers. We pretrain FaceDiP on eight synthetic datasets and fine-tune on WebFace42M, to our knowledge the largest FR training under an identity-level DP guarantee. FaceDiP raises the true match rate of its pretrained backbone to 90.31% at a false match rate of $10^{-4}$ on IJB-C at $\\varepsilon=8$, with an accuracy of 99.37% on LFW. At equal budget and compute, FaceDiP exceeds the best of six prior methods by 3.32% at this false match rate on IJB-C. We will release source code.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-average-chatgpt-research-quality-scores-vary-depending-on-how-authors-in",
+    "title": "Average ChatGPT research quality scores vary depending on how authors introduce their findings",
+    "authors": [
+      "Kayvan Kousha",
+      "Mike Thelwall"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18441v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Research quality scores from large language models seem to be useful for research assessment purposes but it is not known if they are sensitive to how authors summarise their findings, rather than just research quality. To systematically investigate this, we compared mean ChatGPT scores for articles with and without each of 128 common phrases introducing findings, using abstracts from 98,807 journal articles submitted to the UK Research Excellence Framework (REF) 2021. All the 20 phrases with the largest positive score differences began with 'we' (17) or 'our' (3), even though not all 'we' phrases were associated with higher scores. For instance, the mean score was 0.551 points higher on the 1-4 scale for articles with 'we show' than for those with 'the results show'. In all four REF panels mean scores were highest for abstracts with two or more distinct 'we' reporting phrases. Articles with a 'we' reporting phrase had higher mean scores in all 31 subject areas with at least 30 abstracts in each group. Articles with a 'we' reporting phrase also tended to rank more highly relative to rankings based on departmental REF averages than articles without a 'we' reporting phrase in 27 out of 31 subjects tested. Nevertheless, score differences were smaller within the journals studied as well as in an exploratory test in which only the reporting phrase in each abstract was changed. Overall, however, the results give clear and worrying evidence that reporting styles influence ChatGPT scores for published journal articles, irrespective of the quality of the underlying research.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-co-creating-responsible-ai-for-public-safety-a-mixed-method-approach-tow",
+    "title": "Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions",
+    "authors": [
+      "Babak Rahimi Ardabili",
+      "Armin Danesh Pazho",
+      "Jeri Guido",
+      "Philip Otienoburu",
+      "Jason Windett",
+      "Shannon Reid",
+      "Hamed Tabkhi"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18624v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Responsible deployment of AI-assisted video surveillance (A$^2$VS) for public safety requires input from community members and frontline users like security personnel, law enforcement, and small business owners. This study explores their perceptions of A$^2$VS through three in-person focus groups (n = 21) held in June 2025 and a public survey (n = 410) conducted in Charlotte, NC from August to September 2023. Findings show broad support: over 63% of focus group participants expressed positive views, and 85% of survey respondents saw the technology as at least somewhat beneficial. Key concerns included real-time anomaly detection, scalability, and system learning. Random forest analysis of the survey showed education and ethnicity as the top predictors, with white, more educated individuals showing greater support. To synthesize insights, we introduced the Alignment-Tension-Gap (ATG) quadrant map by quantifying cross-group attention and within-group agreement. Alignment topics like notification features were discussed in ~100% of groups with ~100% agreement. Tension topics like real-time detection appeared in 55% of groups but had only 10% agreement. Emerging gaps like business insights were raised in 25% of groups and showed ~70% agreement, pointing to opportunities for innovation.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-artificial-intelligence-for-decision-support-in-command-and-control-syst",
+    "title": "Artificial Intelligence for Decision Support in Command and Control Systems",
+    "authors": [
+      "Johan Schubert",
+      "Joel Brynielsson",
+      "Mattias Nilsson",
+      "Peter Svenmarck"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18688v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Artificial intelligence (AI) is the intelligent behavior displayed by machines. In everyday terms, the term AI is used when machines mimic the cognitive functions that people associate with learning and problem solving. The key issues within AI include reasoning, planning, and learning. In military applications, AI becomes increasingly important in systems used at different military levels, from the combat level to tactical and operational levels. This development has led to decision support systems being used at the battalion and brigade levels. Based on empirical data gathered through structured user-centered activities involving military personnel, this study investigates how AI may be used in command and control systems. We study its use in the intelligence and operations processes. We discuss how AI methods can be used for decision support for processes that provide a common operational picture, use threat analysis to predict enemy actions, and analyze own forces' alternative actions before execution. We conclude that the benefit of AI for the armed forces is that it can deliver critical system support when time is limited or when the number of choices is too large for people to be able to analyze all alternatives. We believe that the side that successfully implements AI in its command and control system can become the best and fastest at analyzing information and as a result can make quicker decisions and gain an operational advantage over its opponent.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intention",
+    "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+    "authors": [
+      "Lev Tankelevitch",
+      "Emily Doherty",
+      "Martin Grayson",
+      "Britta Burlin",
+      "Payod Panda",
+      "Senja Filipi",
+      "Sean Rintel"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18618v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined success criteria often undermine their effectiveness. AI systems for meetings primarily automate logistics and documentation rather than augmenting the human reasoning and intentionality required for effective collaboration. We investigate whether AI-assisted prospective reflection can support people in clarifying and articulating meeting purpose, success criteria, and anticipated challenges. In a randomized field experiment with 156 participants across 624 workplace meetings, interacting with an AI system that facilitates prospective reflection improved goal clarity, understanding of success criteria, and preparedness relative to a control group that completed an AI-assisted checklist of meeting logistics. Downstream, evidence for increased preparatory action was mixed, and other outcomes were null. Content analysis of conversations and thematic analysis of feedback reveal dimensions for designing AI systems that can augment human coordination and judgment. These findings position AI-assisted prospective reflection as a promising direction for preparing individuals for more intentional collaboration.",
+    "topics": [
+      "collaboration"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et",
+    "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+    "authors": [
+      "Stefan Pasch",
+      "Min Chul Cha"
+    ],
+    "year": 2026,
+    "doi": "10.1080/10447318.2026.2760048",
+    "url": "https://arxiv.org/abs/2612.18514v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparative evaluations. While this \"refusal penalty\" is well documented, little is known about why some users accept boundary-setting behavior more readily than others. Drawing on human-computer interaction research, we argue that responses to ethical refusals depend on users' evaluative priorities when interacting with LLMs. In particular, users differ in the extent to which they prioritize safety considerations versus instrumental response qualities such as helpfulness or fluency. We further examine whether usage intensity shapes these evaluations, as frequent users may develop stronger expectations of system utility and less need for model safety. Using the PRISM alignment dataset, we examine how these factors jointly shape refusal evaluations. Our results show that safety preferences significantly mitigate negative reactions to refusals, whereas preferences for instrumental qualities, helpfulness, fluency, or creativity, do not. Heavy users penalize refusals more strongly, an effect substantially mediated by lower safety preferences. These findings suggest that acceptance of safety-aligned behavior depends primarily on users' safety orientation rather than response quality preferences, highlighting the importance of user heterogeneity in evaluating aligned AI systems.",
+    "topics": [
+      "creativity",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
   }
 ]
