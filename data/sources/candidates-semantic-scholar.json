@@ -10446,5 +10446,524 @@
     "reviewed_at": null,
     "relevance_score": 1.0,
     "audience": "learner"
+  },
+  {
+    "id": "src-wip-ai-literacy-bootcamp-for-the-next-generation-measuring-knowledge-eth",
+    "title": "WIP: AI Literacy Bootcamp for the Next Generation: Measuring Knowledge, Ethics, and Career Interest Gains Among High School Students",
+    "authors": [
+      "M. Dahshan",
+      "Mohammed F. Farghally",
+      "Maha Elouni"
+    ],
+    "year": 2026,
+    "doi": "10.1109/FIE68827.2026.11807169",
+    "url": "https://www.semanticscholar.org/paper/1c97ff2ff468f8d9b04cd273b75fdd7fffc8f910",
+    "openalex_id": null,
+    "semantic_scholar_id": "1c97ff2ff468f8d9b04cd273b75fdd7fffc8f910",
+    "eric_id": null,
+    "publisher": "Frontiers in Education Conference",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "This innovative practice WIP paper examines how an AI literacy bootcamp can shape high school students\u2019 understanding of core AI concepts, ethical awareness, and interest in AI-related pathways. As AI becomes integrated into daily life, foundational AI literacy is becoming an important priority in K\u201312 education. However, structured learning opportunities remain limited. To address this gap, we designed a five-day bootcamp in Summer 2025 for 42 high school students across two cohorts at the School of Data Science at a large public R1 university. The curriculum covered foundational and emerging AI topics, including machine learning (ML), deep learning (DL), natural language processing (NLP), computer vision, generative AI, and AI ethics, and was delivered through presentations, interactive activities, and games. Guided by the AI4K12 framework and constructivist learning principles, the bootcamp emphasized understanding AI, recognizing it in everyday life, and evaluating its societal impact. Preliminary results from pre- and post-surveys analysis showed gains in conceptual AI knowledge and ethical awareness, particularly in foundational AI topics and NLP, along with stronger understanding of bias, fairness, and privacy. Additional reinforcement may be needed for computer vision and generative AI, while changes in career interest were limited and not statistically significant. Overall, the findings suggest that short focused AI literacy bootcamps can strengthen students\u2019 foundational AI knowledge and ethical understanding.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "learner"
+  },
+  {
+    "id": "src-educational-comics-based-on-creative-problem-solving-with-the-aid-of-kvi",
+    "title": "Educational Comics Based on Creative Problem Solving With the Aid of Kvisoft Flipbook Maker Pro for Elementary School",
+    "authors": [
+      "Dina Dahliana",
+      "Gustina Radila",
+      "Elvira Khairunnisa"
+    ],
+    "year": 2024,
+    "doi": "10.51178/jsr.v5i1.1737",
+    "url": "https://www.semanticscholar.org/paper/10dd5058dc7342e1f16ec8cf81be21b679ce53bf",
+    "openalex_id": null,
+    "semantic_scholar_id": "10dd5058dc7342e1f16ec8cf81be21b679ce53bf",
+    "eric_id": null,
+    "publisher": "Education Achievement: Journal of Science and Research",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This research aims to develop and evaluate the effectiveness of using educational comics based on Creative Problem Solving (CPS) with the help of Kvisoft Flipbook Maker Pro as an interactive learning tool for elementary school students. This research adopts the ADDIE (Analysis, Design, Development, Implementation, Evaluation) model development approach. Initial analysis was carried out to identify student needs and elementary school characteristics. Then, educational comics were developed by combining the CPS concept and Kvisoft Flipbook Maker Pro technology. Field trials were conducted to evaluate its effectiveness. The innovation of this research lies in the use of a combination of the CPS approach and interactive flipbook technology. This educational comic not only aims to convey information, but also stimulates students' creativity and problem-solving abilities through interactivity. The research results include the development of educational comics that are integrated with Kvisoft Flipbook Maker Pro. Evaluation is carried out through measuring increased student understanding, active involvement in the learning process, and positive responses from teachers and students. This research is expected to contribute to curriculum development literature by integrating creative and technological approaches in learning. In addition, it can provide new insights into the use of flipbook technology in the context of elementary education.",
+    "topics": [
+      "creativity"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-productive-failure-based-programming-course-to-develop-computational-thi",
+    "title": "Productive Failure-based Programming Course to Develop Computational Thinking and Creative Problem-Solving Skills in a Korean Elementary School",
+    "authors": [
+      "Dagyeom Lee",
+      "Youngjun Lee"
+    ],
+    "year": 2024,
+    "doi": "10.15388/infedu.2024.14",
+    "url": "https://www.semanticscholar.org/paper/fb9f981ac858525d00afb37efdfb76fa76f9b72f",
+    "openalex_id": null,
+    "semantic_scholar_id": "fb9f981ac858525d00afb37efdfb76fa76f9b72f",
+    "eric_id": null,
+    "publisher": "Informatics Educ.",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "As our society has advanced in the era of digital transformation, education has been transformed from knowledge-centered to competency-centered to solve future problems in the light of unpredictable changes and events in our lives. Programming education provides the basic knowledge needed, and fosters higher-order thinking skills in the process of generating and converging ideas to solve problems. However, in Korean elementary schools, it is mostly based on a lecture-based instructional design and focuses on knowledge delivery, which has limited the educational effects of programming. However, productive failure (PF) focuses on learning concepts in authentic problems, and lets the students generate different solutions and discuss them in an acceptable environment, with the result that they fail to solve the problem. Therefore, this study developed a PF-based educational program and tested it on sixth-grade students in a Korean elementary school. The results showed that the computational thinking (CT) and creative problem-solving (CPS) skills of the experimental group were significantly greater than those of the control group, with a medium effect size for CT and a high effect size for CPS skills. To generalize the results and increase the applicability, follow-up studies should expand the subject of the study, develop specific teaching guidelines for teachers, and invent various learning problems appropriate to the students\u2019 level and different domains of learning.",
+    "topics": [
+      "creativity",
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "educator"
+  },
+  {
+    "id": "src-teacher-s-professional-agency-in-pedagogical-decision-making-on-the-digi",
+    "title": "Teacher\u2019s Professional Agency in Pedagogical Decision-Making on the Digital Transformation of Education",
+    "authors": [
+      "Rahma Luthfiyyah Ad",
+      "Chindy Anjeli",
+      "Daeng Ayub Natuna",
+      "M. Adanan"
+    ],
+    "year": 2026,
+    "doi": "10.70188/34p3az81",
+    "url": "https://www.semanticscholar.org/paper/741674b2fc8a8a2df79462b4715d7ff5b9ad46f2",
+    "openalex_id": null,
+    "semantic_scholar_id": "741674b2fc8a8a2df79462b4715d7ff5b9ad46f2",
+    "eric_id": null,
+    "publisher": "Journal of Social Science and Economics (JOSSE)",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "This article aims to analyze how teachers' professional agency is expressed in pedagogical decision-making during educational digital transformation and to identify the factors that support or constrain such agency. The study employs a narrative literature review with thematic synthesis of 20 journal articles published between 2021 and 2026. Ten articles were selected as primary sources because they directly address teacher agency, professional judgment, or technology adaptation, while ten additional articles provide supporting perspectives on digital competence, technology integration, and generative artificial intelligence. The synthesis indicates that teachers' agency extends beyond the ability to operate digital tools. It involves professional judgment in selecting, adapting, combining, or rejecting technologies based on learning objectives, students' needs, school contexts, and ethical considerations. This agency is shaped not only by teachers' individual capacities but also by institutional conditions, including infrastructure, available time, leadership support, and opportunities for professional collaboration. The article proposes a conceptual synthesis that connects professional judgment, adaptive action, contextual conditions, and reflective evaluation. This perspective highlights the importance of understanding digital transformation as a pedagogical process rather than merely the adoption of technological tools. The findings suggest that teacher professional development should integrate digital skills with pedagogical reasoning, digital ethics, and professional autonomy. The review also emphasizes the need for transparent documentation of literature searches and source-selection procedures to strengthen methodological traceability and support future replication. Overall, the synthesis provides a conceptual basis for understanding how teachers exercise professional agency in making responsible and context-sensitive pedagogical decisions in digitally mediated educational environments. The review also situates teacher agency within the social context of schools, particularly professional relationships, institutional support, and differences in digital access that may shape teachers' and students' opportunities to participate in learning.",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "collaboration",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "educator"
+  },
+  {
+    "id": "src-artificial-intelligence-integration-in-early-childhood-education-implica",
+    "title": "Artificial intelligence integration in early childhood education: Implications for foundational skills development, ethical inclusion, and future workforce readiness in Oyo State, Nigeria",
+    "authors": [
+      "J. D. Akanbi"
+    ],
+    "year": 2026,
+    "doi": "10.64726/3svhdv48",
+    "url": "https://www.semanticscholar.org/paper/6101e49fce03ce7f110d24e297bbb65f9f09eb2f",
+    "openalex_id": null,
+    "semantic_scholar_id": "6101e49fce03ce7f110d24e297bbb65f9f09eb2f",
+    "eric_id": null,
+    "publisher": "Aminu Kano Academic Scholars Association Multidisciplinary Journal",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "The increasing advancement of Artificial Intelligence (AI) has created new opportunities for transforming educational practices, particularly in Early Childhood Education (ECE). This paper theoretically examines the integration of Artificial Intelligence into Early Childhood Education, focusing on foundational skills development, ethical inclusion, and future workforce readiness in Oyo State, Nigeria. The paper explores how AI-powered educational technologies can enhance children's cognitive development, digital literacy, creativity, problem-solving abilities, and socio-emotional learning through personalized, interactive, and adaptive learning experiences. The discussion is anchored on three theoretical perspectives: Constructivist Learning Theory, Socio-cultural Theory, and Human Capital Theory, which provide insights into children's knowledge construction, the influence of social and cultural environments on learning, and the contribution of education to future workforce development. The paper further examines the ethical, infrastructural, and institutional challenges associated with AI integration, including unequal access to digital resources, data privacy concerns, algorithmic bias, inadequate teacher preparedness, and the potential reduction of human interaction in learning environments. It emphasizes the importance of inclusive educational policies, continuous teacher professional development, infrastructural investment, culturally responsive AI applications, and ethical guidelines for sustainable implementation. The paper concludes that Artificial Intelligence has considerable potential to strengthen Early Childhood Education and prepare children for the demands of an evolving digital economy, provided that its integration is guided by ethical responsibility, inclusivity, sustainability, and human-centred pedagogical practices.",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "creativity",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 1.0,
+    "audience": "educator"
+  },
+  {
+    "id": "src-teaching-practices-for-the-development-of-critical-thinking-in-a-society",
+    "title": "TEACHING PRACTICES FOR THE DEVELOPMENT OF CRITICAL THINKING IN A SOCIETY MARKED BY DIGITAL MISINFORMATION",
+    "authors": [
+      "Lucas Almeida",
+      "B\u00e1rbara Neves Salviano de Paula",
+      "H. Martins",
+      "Domingos Lucas dos Santos Silva",
+      "Carina da Paix\u00e3o Costa Sanches",
+      "Sheila Sousa da Costa",
+      "Camila Konopatzki do Amaral",
+      "Heloiza Henrique dos Santos",
+      "C\u00e9lio Pereira Barbosa",
+      "Luan Henrique de Miranda",
+      "Ant\u00f4nio Jos\u00e9 Frutuoso Rodrigues",
+      "Idelvan Nascimento da Silva",
+      "Isla de Souza Rodrigues"
+    ],
+    "year": 2026,
+    "doi": "10.63330/aurumpub.072-002",
+    "url": "https://www.semanticscholar.org/paper/8e454f9d72dd5d6b98563891d89080844cd2faee",
+    "openalex_id": null,
+    "semantic_scholar_id": "8e454f9d72dd5d6b98563891d89080844cd2faee",
+    "eric_id": null,
+    "publisher": "Aurum Editora eBooks",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "The widespread circulation of digital misinformation has become a significant challenge for education, particularly because students are increasingly exposed to information whose credibility, accuracy, and intentions may be difficult to determine. In this context, the development of critical thinking becomes essential for enabling learners to question information, evaluate evidence, verify sources, and make informed decisions. This study aimed to analyze teaching practices described in the scientific literature that contribute to the development of critical thinking in a society marked by digital misinformation. A qualitative, exploratory, and descriptive literature review was conducted based on 16 scientific articles published in academic journals between 2016 and 2026, all written in English and identified through Google Scholar. The selected publications were examined through thematic analysis, considering their objectives, theoretical perspectives, pedagogical approaches, and contributions to the critical evaluation of digital information. The results indicate that the development of critical thinking is closely associated with media literacy, information literacy, source verification, argumentation, inquiry-based learning, problem-based learning, collaborative learning, fact-checking, lateral reading, civic online reasoning, and preventive strategies such as inoculation and prebunking. The literature also indicates that digital competence cannot be limited to the operational use of technological resources, as students require cognitive, analytical, reflective, and ethical abilities to evaluate the information they encounter. The findings further suggest that teaching practices are more effective when implemented systematically, contextualized through authentic digital content, and supported by intentional teacher mediation. It is concluded that education plays a fundamental role in strengthening students\u2019 capacity to critically engage with digital information and respond more responsibly to misinformation. The study contributes to the field by organizing relevant pedagogical strategies and emphasizing the importance of integrating critical thinking with digital, media, and information literacy in educational contexts.",
+    "topics": [
+      "critical thinking",
+      "digital competence",
+      "collaboration",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.85,
+    "audience": "educator"
+  },
+  {
+    "id": "src-beyond-the-prompt-generative-artificial-intelligence-applications-in-ont",
+    "title": "BEYOND THE PROMPT: GENERATIVE ARTIFICIAL INTELLIGENCE APPLICATIONS IN ONTARIO K\u201312 CLASSROOMS\u2014 A QUALITATIVE STUDY",
+    "authors": [
+      "Malek Kouzi"
+    ],
+    "year": 2021,
+    "doi": "10.47722/imrj.2001.97",
+    "url": "https://www.semanticscholar.org/paper/65cc59b31c9e2fde9beb5eaaa16f61b8769a9afd",
+    "openalex_id": null,
+    "semantic_scholar_id": "65cc59b31c9e2fde9beb5eaaa16f61b8769a9afd",
+    "eric_id": null,
+    "publisher": "International Multidisciplinary Research Journal",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "This study explores how secondary school teachers in Ontario engage with generative artificial intelligence (GenAI) in their classrooms. Using a survey of 142 teachers and multiple focus groups, we examined GenAI adoption patterns and pedagogical applications. Findings indicate that 71% of teachers have used GenAI to enhance their lessons and 48% teach AI literacy to students, rates higher than those reported in comparable North American studies. Innovative applications documented include AI-powered escape rooms, personalized curriculum chatbots, text adaptation tools, AI-generated rubrics, and critical AI literacy activities. Focus group data further revealed that early-adopting teachers are combining multiple platforms strategically to maximize pedagogical impact. Though many teachers are engaging intentionally with GenAI, barriers related to professional development and curriculum alignment remain. These findings offer an early, grounded picture of GenAI in Ontario secondary classrooms and carry implications for school boards, curriculum writers, and teacher educators across the province.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-exploring-students-creative-thinking-through-collaborative-problem-posin",
+    "title": "Exploring Students' Creative Thinking through Collaborative Problem-Posing Activities",
+    "authors": [
+      "Febriarsita Eka Sasmita",
+      "T. Siswono",
+      "N. Mariana"
+    ],
+    "year": 2025,
+    "doi": "10.32744/pse.2025.5.18",
+    "url": "https://www.semanticscholar.org/paper/275829d3098e0d3e8d7c707cc7d702cb8674659a",
+    "openalex_id": null,
+    "semantic_scholar_id": "275829d3098e0d3e8d7c707cc7d702cb8674659a",
+    "eric_id": null,
+    "publisher": "Perspectives of science and education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Introduction. One of the most essential skills for students to cultivate in the 21st century is creative thinking. In the context \nof education, particularly in mathematics, the development of creative thinking is indispensable for fostering innovation \nand problem-solving. However, traditional teaching approaches often fall short in promoting creativity. Collaborative \nproblem-posing has emerged as a promising strategy to address this gap. Yet, existing research provides limited insight \ninto its practical implementation, particularly at the elementary school level. Moreover, previous studies have indicated \nsignificant variations in the levels of creative thinking among participants within collaborative groups.\n Research methods. This study adopts an exploratory qualitative case study approach to examine the creative thinking \ncapacities of elementary school students while collaborating in mathematical problem-posing. The study involved twenty \nfifth-grade students, categorized based on their level of mathematical competence (high, medium, and low). Data were \ncollected through post-task problem-solving activities, focus group discussions (FGD), and individual interviews. The \ntasks required students to develop new problems based on open-ended mathematical scenarios. The data were analyzed \nusing thematic coding, including data reduction, comparison, data building, and conclusion drawing, to provide a more \nholistic picture of the students' creative thinking processes and collaborative efforts.\n KEYWORDS\n Results. The analysis revealed that students with varying abilities were able to solve several tasks, which included \nproblem-solving and posing related questions at more complex levels. Most groups tended to answer and pose \nquestions based on sources they researched, aligning content and themes with previously addressed problems. \nStudents worked collaboratively, demonstrating responsibility for tasks assigned by their peers. Although the level \nof collaboration varied among the heterogeneous groups, those exhibiting the highest levels of collaboration also \ndemonstrated stronger creative thinking abilities.\n Conclusion. The students were found to be highly creative in developing new problems and building miniature cities. \nTheir success was largely attributed to their excellent communication and social skills, as well as positive group dynamics, \nwhich facilitated problem-posing activities. However, more emphasis could be placed on enhancing originality and novelty \nto further increase creativity in higher-level students.",
+    "topics": [
+      "creativity",
+      "collaboration"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-improving-elementary-school-students-mathematics-problem-solving-skills",
+    "title": "Improving Elementary School Students' Mathematics Problem Solving Skills through Problem-Based Learning (PBL) Based on Higher Order Thinking Skills (HOTS)",
+    "authors": [
+      "Qomsiatun Munawaroh",
+      "Murfiah Dewi Wulandari",
+      "Heni Tina Maya Astuti"
+    ],
+    "year": 2024,
+    "doi": "10.22515/jenius.v5i1.8912",
+    "url": "https://www.semanticscholar.org/paper/8cc5a0005f272061b4a723b1a395750692bc351c",
+    "openalex_id": null,
+    "semantic_scholar_id": "8cc5a0005f272061b4a723b1a395750692bc351c",
+    "eric_id": null,
+    "publisher": "JENIUS (Journal of Education Policy and Elementary Education Issues)",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Mathematics is a subject that requires critical and creative thinking skills to solve problems. Meanwhile, this research aims to determine the effectiveness of using problem-based learning (PBL) based on higher-order thinking skills (HOTS) to improve students' mathematical problem-solving skills. This research is classroom action research with two cycles, each consisting of planning, implementation, observation (act & observe), and reflection. This research targeted 11 fifth-grade students at SDN Wirogunan 03. Data was obtained from the results of formative tests by answering ten questions and observation sheets of learning activities. The research results showed that students' mathematical problem-solving skills had increased. Cycle I experienced an average increase of 17.95%, and cycle II experienced an average increase of 31.85%. The research results show that HOTS-based PBL can improve students' mathematical problem-solving skills and effectively improve the mathematics learning outcomes of fifth-grade students at SDN Wirogunan 03 Kartasura",
+    "topics": [
+      "creativity"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-implementation-of-interactive-multimedia-to-improve-science-literacy-of",
+    "title": "Implementation of Interactive Multimedia to Improve Science Literacy of Elementary School Students",
+    "authors": [
+      "Hodaifah Hodaifah",
+      "W. Widodo",
+      "B. Prahan\u0131"
+    ],
+    "year": 2025,
+    "doi": "10.56916/jirpe.v4i3.1416",
+    "url": "https://www.semanticscholar.org/paper/e78dafaecaa6ca8b79a40c186dae535921c0d6aa",
+    "openalex_id": null,
+    "semantic_scholar_id": "e78dafaecaa6ca8b79a40c186dae535921c0d6aa",
+    "eric_id": null,
+    "publisher": "Journal of Innovation and Research in Primary Education",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "The low level of scientific literacy among elementary school students is a serious challenge in the world of education, especially in facing the demands of the 21st century which emphasizes critical thinking skills, problem solving, and understanding scientific concepts. One of the causes is the lack of interesting learning media that can accommodate students' learning needs as a whole. Therefore, innovation is needed in the form of interactive learning multimedia that can present material in an attractive visual way and actively involve students. This study aims to implement and examine the effectiveness of using interactive learning multimedia in improving elementary school students' scientific literacy. This study uses the Systematic Literature Review (SLR) method to analyze and synthesize various relevant studies on the implementation of interactive learning multimedia in the context of improving scientific literacy. Data were collected from various reputable national and international journals in the period 2017 to 2023, using databases such as Google Scholar, DOAJ, and GARUDA. The selection process was carried out with strict inclusion and exclusion criteria to obtain relevant and quality articles. A total of 10 articles were selected for analysis. The results of the study showed that most studies concluded that interactive multimedia has a positive influence on improving students' scientific literacy skills. This media has been proven to improve conceptual understanding, critical thinking skills, and increase students' interest and motivation to learn. In addition, the use of visual elements, animation, and simulation in multimedia can bridge students' difficulties in understanding abstract concepts in science. Thus, it can be concluded that interactive learning multimedia tends to be effective and relevant in improving elementary school students' scientific literacy. However, limitations such as small sample sizes or context-specific findings in some studies should be considered. These findings provide implications for teachers, media developers, and policy makers to integrate multimedia technology more optimally in science learning.",
+    "topics": [
+      "critical thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-mapping-ai-literacy-and-ai-related-digital-competencies-in-u-s-k-12-teac",
+    "title": "Mapping AI Literacy and AI-Related Digital Competencies in U.S. K\u201312 Teacher Professional Development: A Systematic Review and Bibliometric Analysis",
+    "authors": [
+      "Mariel Evelyng Castellanos Adarme",
+      "L. E. Mu\u00f1oz-Guerrero",
+      "Efr\u00e9n Ariolfo B\u00e1ez Conde"
+    ],
+    "year": 2024,
+    "doi": null,
+    "url": "https://www.semanticscholar.org/paper/d99c92b730ad94aa281319c33497f61ac7e45871",
+    "openalex_id": null,
+    "semantic_scholar_id": "d99c92b730ad94aa281319c33497f61ac7e45871",
+    "eric_id": null,
+    "publisher": "Cultura",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "Artificial intelligence (AI) literacy and AI-related digital competencies are becoming increasingly important in U.S. K\u201312 education as AI tools expand across instructional, administrative, and professional contexts. In response, teacher professional development (PD) has emerged as a critical area for preparing educators to engage with AI in pedagogically meaningful and ethically responsible ways. This study adopted a hybrid design combining a PRISMA 2020-guided systematic literature review with bibliometric mapping in VOSviewer to examine research on AI literacy and AI-related digital competencies in U.S. K\u201312 teacher professional development published between 2019 and 2026. Records were retrieved from Google Scholar through Publish or Perish. The search yielded 451 records, of which 73 duplicates were removed in the review workflow. After title and abstract screening of 378 records, 261 were excluded. Full-text assessment of the remaining 117 records resulted in 107 exclusions and a final corpus of 10 included studies. Complementary bibliometric mapping of the filtered topic-relevant dataset revealed a relatively coherent field organized around three interrelated dimensions: AI literacy and teacher-oriented implementation; AI competence and digital competence as the conceptual core; and curriculum design and competency frameworks as the formalization layer. The most visible thematic patterns emphasized classroom practice, teacher preparation, programmatic initiatives, and framework development. Methodologically, the literature was dominated by exploratory, descriptive, and self-report-based approaches, including surveys, case studies, mixed-methods designs, and validation-oriented studies. A major finding was the absence of strong evidence for objective biometric or physiological assessment. Terms related to eye-tracking, electroencephalography (EEG), heart rate variability, and wearable sensing were not prominent in the bibliometric structure, suggesting that this dimension remains underdeveloped. Overall, the field is expanding but remains conceptually evolving and methodologically constrained, highlighting the need for clearer definitions and more rigorous multidimensional approaches to assessing teacher learning and AI-related competency development.",
+    "topics": [
+      "ai literacy",
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-genait-an-objective-generative-ai-literacy-test-for-high-school-students",
+    "title": "GenAIT: an objective generative AI literacy test for high school students and its associations with LLM use and perceptions",
+    "authors": [
+      "Brett Puppart",
+      "Kristjan-Julius Laak",
+      "Jaan Aru"
+    ],
+    "year": 2026,
+    "doi": "10.3389/feduc.2026.2014414",
+    "url": "https://www.semanticscholar.org/paper/0d9c3cce0456ef7c70407ebac385e66b5a70f4f3",
+    "openalex_id": null,
+    "semantic_scholar_id": "0d9c3cce0456ef7c70407ebac385e66b5a70f4f3",
+    "eric_id": null,
+    "publisher": "Frontiers in Education",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "\n \n There is growing international interest in generative AI (GenAI) literacy and its assessment among high school students, but objective assessment in this population remains limited. Also, little is known about how demonstrated knowledge about generative technologies relates to students' perceptions and use of LLMs.\n \n \n \n This article reports on the development and validation of the GenAI Literacy Test (GenAIT), an 18-item multiple-choice test measuring high school students' conceptual knowledge about GenAI, with content spanning technical, practical, and human-impact domains. We also examined its associations with perceived usefulness, perceived ease of use, and general and school-related LLM use. Expert review of relevance, clarity, and comprehensiveness provided evidence of content validity. In a large-scale survey of 7,432 Estonian high school students, we evaluated the psychometric functioning of GenAIT using confirmatory factor analysis, classical test theory, and item response theory.\n \n \n \n \n Results supported approximate unidimensionality and good fit of a three-parameter logistic model (RMSEA = .013, TLI = .987, CFI = .990, SRMSR = .021). Score reliability was broadly adequate (marginal reliability = .72, KR-20 = .69), although precision varied substantially across the latent trait. We found no significant association between GenAIT scores and perceived ease of use, a very small negative association with perceived usefulness (Spearman's\n \u03c1\n = \u2212.05), and a small to medium negative association with both general (Spearman's\n \u03c1\n = \u2212.16) and school-related LLM use frequency (Spearman's\n \u03c1\n = \u2212.19).\n \n \n \n \n GenAIT is a promising instrument for measuring high school students' conceptual knowledge about GenAI. However, due to lower precision for low-scoring students, it is more suitable for group-level research than high-stakes individual classification. Additionally, the findings suggest that AI adoption and favorable perceptions may not necessarily correspond to demonstrated conceptual understanding of generative technologies.\n",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-personality-trait-development-and-career-adaptability-among-junior-high",
+    "title": "Personality Trait Development and Career Adaptability Among Junior High School Students: Basis for a Project LIKHA",
+    "authors": [
+      "Sandra B. Dugenia"
+    ],
+    "year": 2026,
+    "doi": "10.5281/zenodo.22011933",
+    "url": "https://www.semanticscholar.org/paper/82c23d6587dac54239463b66ba0b8d425a75ea79",
+    "openalex_id": null,
+    "semantic_scholar_id": "82c23d6587dac54239463b66ba0b8d425a75ea79",
+    "eric_id": null,
+    "publisher": "International Journal of Education, Research, and Innovation Perspectives",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This study assessed the relationship between personality trait development and career adaptability among junior high school students in District I, Quezon City, as a basis for Project L.I.K.H.A. A descriptive-correlational research design was employed. The study involved 1,047 respondents consisting of 55 school administrators, 220 teachers, 386 parents, and 386 junior high school students selected from seven public secondary schools. Data were collected using a researcher-made, expert-validated questionnaire based on six RIASEC personality traits\u2014Realistic, Investigative, Artistic, Social, Enterprising, and Conventional\u2014and six career-adaptability dimensions\u2014Concern, Curiosity, Control, Confidence, Commitment, and Resilience. Percentage, weighted mean, one-way analysis of variance, and Pearson's r were used in the analysis. Personality trait development was Moderately Evident overall (grand mean = 3.25), with Artistic (M = 3.42) and Enterprising (M = 3.41) rated Evident. No significant differences were found among the four respondent groups in their assessments of the six personality traits. Career adaptability was Moderately Adaptable overall (grand mean = 3.24), with Career Confidence receiving the highest composite mean (M = 3.42; Adaptable). Personality trait development was significantly related to all six career-adaptability dimensions, with correlations ranging from r = .70 to .71. The identified challenges were Moderately Encountered overall (M = 2.75), led by peer pressure to conform (M = 3.50). Based on these findings, Project L.I.K.H.A. was developed to strengthen underdeveloped personality traits, career adaptability, career confidence, resilience, and supportive home-school relationships. The proposed intervention was rated Acceptable overall (M = 4.00). The findings underscore the value of personality-focused and career-adaptability interventions in preparing junior high school students for career-related decisions, transitions, and future challenges.",
+    "topics": [
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-self-regulated-learning-in-basic-school-students-the-impact-of-time-mana",
+    "title": "Self-regulated learning in basic school students: The impact of time management planning and procrastination",
+    "authors": [
+      "S. Valente",
+      "Ab\u00edlio Afonso Louren\u00e7o",
+      "Maria Ol\u00edmpia Paiva",
+      "S. Dom\u00ednguez-Lara",
+      "Hugo Oliveira",
+      "Lu\u00edsa Carvalho",
+      "Fernando Rebola"
+    ],
+    "year": 2025,
+    "doi": "10.30827/relieve.v31i2.33497",
+    "url": "https://www.semanticscholar.org/paper/16c6871e553725a957b775b75c71ce7530e3727e",
+    "openalex_id": null,
+    "semantic_scholar_id": "16c6871e553725a957b775b75c71ce7530e3727e",
+    "eric_id": null,
+    "publisher": "RELIEVE: Revista Electr\u00f3nica de Investigaci\u00f3n y Evaluaci\u00f3n Educativa",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Self-regulated learning is crucial to academic success, as it involves students\u2019 capacity to plan, manage their time, and control procrastination. This study aimed to analyse the influence of academic time management and procrastination on students\u2019 self-regulated learning in the Portuguese context.\u00a0 A total of 690 students (Mage= 12.9) in basic education (third cycle) from public schools participated in the study. Questionnaires were administered to assess perceptions of self-regulated learning, academic time management planning, and procrastination. Structural equation modelling was used, and the main results showed that better planning of academic time management is correlated with improved self-regulated learning. In turn, procrastination is associated with a decreased capacity for self-regulated learning. The study\u2019s results highlight the importance of gaining a better understanding of the factors affecting students\u2019 self-regulated learning to enhance instruction and help them become more capable and independent learners. Ultimately, prospective directions are outlined to facilitate self-regulated learning in the educational setting.",
+    "topics": [
+      "self-regulation"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-artificial-intelligence-for-language-teaching-in-the-global-south-teache",
+    "title": "Artificial Intelligence for Language Teaching in the Global South: Teacher Strategies, Institutional Support and AI Literacy Challenges in Ghana and Nigeria",
+    "authors": [
+      "Evelyn I. Aiyede",
+      "Gbenga Julius Joseph Nhlanhla Landa Matthew Taiwo Oni",
+      "G. Joseph"
+    ],
+    "year": 2026,
+    "doi": "10.5281/zenodo.25227265",
+    "url": "https://www.semanticscholar.org/paper/f74045d23eb9c89579379d7b776419f6755ef59c",
+    "openalex_id": null,
+    "semantic_scholar_id": "f74045d23eb9c89579379d7b776419f6755ef59c",
+    "eric_id": null,
+    "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "The integration of artificial intelligence (AI) into education has driven a major transformation in the field, delivering unprecedented opportunities for personalised learning and immediate feedback in language education. Although there have been increased international investigations into AI, its incorporation into classroom practice remains uneven, particularly in language teaching and learning in the Global South. This study investigated the AI-driven instructional strategies that language teachers in private secondary schools employ to support language teaching. It examined the institutional support and professional development that are required for effective AI integration and the challenges faced by language teachers in integrating AI into language education, using teachers in private secondary schools in Ghana and Nigeria as case studies in West Africa. The study adopted a qualitative case study design to examine the lived experiences of language teachers. Purposive sampling was used to select 16 English language teachers, 8 from Ghana and 8 from Nigeria, from schools with relatively adequate technological facilities. Data collection was done using semi-structured interviews and an instrument tagged 'Teacher AI Integration and Support Interview Guide (TAIISIG)', developed by the researchers and validated by educational technology and curriculum studies experts and informed by the Technological Pedagogical Content Knowledge (TPACK) framework. Interview recordings were transcribed verbatim and thematically analysed. The results showed that teachers utilised various AI-driven instructional strategies such as adaptive learning, gamification, and synthesis, among others, but faced the challenge of inconsistencies in the value of AI resources and tools, which made teachers less confident in relying on AI for teaching. The study advocated for complete, multi-dimensional training programmes to address the full spectrum of teachers' knowledge requirements across Technological Knowledge (TK), Technological Pedagogical Knowledge (TPK) and Technological Content Knowledge (TCK).",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-digital-empowerment-as-a-right-a-comparative-model-for-mandatory-ai-and",
+    "title": "Digital empowerment as a right: a comparative model for mandatory AI and cyber law integration in K-12 education across the USA, UK and India",
+    "authors": [
+      "Bharti Thakur",
+      "Neeru Mittal"
+    ],
+    "year": 2026,
+    "doi": "10.1108/jices-11-2025-0351",
+    "url": "https://www.semanticscholar.org/paper/d2dd06fee66e9f9627c5f1cbdf44265329db2ef8",
+    "openalex_id": null,
+    "semantic_scholar_id": "d2dd06fee66e9f9627c5f1cbdf44265329db2ef8",
+    "eric_id": null,
+    "publisher": "Journal of Information, Communication and Ethics in Society",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "\n \n The purpose of this paper is to examine how digital empowerment can be recognised as a basic right and operationalised through mandatory artificial intelligence (AI) and cyber-law education in K\u201312 schooling. Through doctrinal legal analysis, comparative review of the USA, the UK and India, and empirical data from students, parents and teachers, the study evaluates current gaps in digital literacy, legal awareness and curriculum readiness. It aims to propose a rights-based, internationally aligned curriculum model that integrates AI fundamentals, digital ethics and cyber-legal knowledge into India\u2019s school system to ensure safe, informed and constitutionally empowered digital citizenship for all children.\n \n \n \n This study adopts a mixed qualitative approach combining doctrinal legal analysis, comparative education policy review and empirical data collection. Constitutional provisions, landmark judgments, NEP 2020 and national cyber policies were examined to assess digital empowerment as a right. A comparative analysis of AI and cyber-law integration in K\u201312 systems of the USA, the UK and India was conducted using frameworks such as AI4K12, the UK Computing Curriculum, UNESCO AI guidelines and Organisation for Economic Co-operation and Development (OECD) standards. Empirical data were gathered through structured questionnaires from students, parents and teachers. Insights were synthesised to develop a rights-based model curriculum for AI and cyber-law education.\n \n \n \n The study finds a strong constitutional and policy basis for recognising digital empowerment \u2013 including AI literacy and cyber-law awareness \u2013 as part of the fundamental rights under Articles 21 and 21A in India. Comparative analysis shows that while the USA and UK have structured digital education through computing, digital citizenship and AI initiatives, neither fully incorporates formal cyber-law instruction. In India, AI education remains optional and cyber-law education is largely absent, resulting in inconsistent implementation and student vulnerability. Empirical surveys reveal that students, parents and teachers strongly support mandatory AI and cyber-law education, highlighting an urgent need for a structured national curriculum.\n \n \n \n This study is limited by its sample size, which includes respondents from select urban and semi-urban schools in Punjab, and may not fully represent diverse socio-economic or rural contexts across India. The comparative analysis relies on secondary policy documents, which may not capture evolving classroom practices in the USA and the UK. Despite these limitations, the research highlights significant implications: India urgently needs a rights-based, nationwide framework for AI and cyber-law education. The proposed model can guide policymakers, curriculum designers and teacher-training institutions in developing consistent, future-ready digital education aligned with constitutional and global standards.\n \n \n \n To the best of the authors\u2019 knowledge, this study is the first to conceptualise digital empowerment \u2013 AI literacy, cyber-law awareness and digital rights education \u2013 as an extension of fundamental rights under Articles 21 and 21A of the Indian Constitution. By integrating doctrinal legal analysis, comparative international frameworks and empirical evidence from Indian schools, it offers a unique, interdisciplinary perspective. The proposed mandatory K\u201312 curriculum model aligns with UNESCO and OECD standards while addressing India\u2019s specific legal and educational gaps. The research provides original policy guidance, demonstrating how AI and cyber-law education can be institutionalised to protect children, enhance digital citizenship and advance equitable digital literacy nationwide.\n",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
+  },
+  {
+    "id": "src-subjective-ai-decision-making-significance-said-in-high-school-students",
+    "title": "Subjective AI decision-making significance (SAID) in high-school students",
+    "authors": [
+      "E. Sch\u00f6nthaler",
+      "M. Lenger",
+      "P. Kranabitl",
+      "M. Trofaier",
+      "H. Hick",
+      "A. H\u00e4ussl",
+      "H. Lackner",
+      "L. Kratzer",
+      "A. Schleinitz",
+      "I. Zwigl",
+      "E. Reininghaus",
+      "N. Dalkner"
+    ],
+    "year": 2026,
+    "doi": "10.3389/feduc.2026.1922560",
+    "url": "https://www.semanticscholar.org/paper/61bbcc30584f88c788b99070c6dbe515f94824e8",
+    "openalex_id": null,
+    "semantic_scholar_id": "61bbcc30584f88c788b99070c6dbe515f94824e8",
+    "eric_id": null,
+    "publisher": "Frontiers in Education",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "\n \n Artificial intelligence (AI) is now a widespread everyday tool and its impact has been researched in various domains of life. However, little is known about how AI affects decision-making in daily life, especially in young individuals, who experience the use of AI at an early age. This study explored how high school students perceive and use AI in everyday decision-making, thereby conducting an initial validation of a novel phenomenon termed subjective AI decision-making significance (SAID).\n \n \n \n An online survey of 197 Austrian students assessed SAID with decision-making scenarios that were previously developed together with stakeholders. Moreover, attitudes toward AI, self-efficacy, and subjective physical and mental health were measured using questionnaires. Factor analyses were conducted to observe underlying constructs of SAID and regression analyses were administered to predict these factors from attitudes, self-efficacy, subjective health and demographic variables.\n \n \n \n Using factor analysis, two SAID factors emerged: ethical/social and practical decision-making. Both correlated with perceived AI helpfulness. Moreover, lower self-efficacy was linked to greater subjective significance of AI for decision-making in ethical/moral and social contexts.\n \n \n \n These preliminary findings suggest that students perceive AI as a helpful tool for both ethical/moral and social decision-making as well as practical decision-making. However, they also underscore the need to enhance AI literacy, especially among students with lower self-efficacy, to support informed use, critical reflection and independent thinking. Future research should investigate additional variables, including AI experience and personality traits.\n",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-empowering-teachers-with-artificial-intelligence-literacy-a-systematic-r",
+    "title": "Empowering teachers with artificial intelligence literacy: A systematic review on teacher professional development",
+    "authors": [
+      "Natthawin Cho",
+      "Wei Liao",
+      "Usanee Lalitphasan"
+    ],
+    "year": 2025,
+    "doi": "10.21203/rs.3.rs-8267583/v1",
+    "url": "https://www.semanticscholar.org/paper/e74ed4fd8e5c7bd22273e66c72f7a08e4ff00cf5",
+    "openalex_id": null,
+    "semantic_scholar_id": "e74ed4fd8e5c7bd22273e66c72f7a08e4ff00cf5",
+    "eric_id": null,
+    "publisher": "Research Square",
+    "source_type": "systematic_review",
+    "license": null,
+    "abstract": "Arti\ufffdcial intelligence (AI) is rapidly transforming education, making AI literacy essential for teachers. Teacher professional development (TPD) plays a critical role in equipping educators with the necessary knowledge, skills, and attitudes to integrate AI effectively into teaching and learning. This systematic review analyses 19 studies (2015\u20132024) using the PRISMA framework and a teacher instructional competence lens to examine the conceptualisation, implementation, and outcomes of AI-focused TPD programmes. The \ufffdndings reveal that while AI-related TPD generally has positive effects, signi\ufffdcant challenges remain. These include the absence of a uni\ufffded AI literacy framework, inconsistencies in TPD design and implementation, and a reliance on indirect assessment methods. Furthermore, there is limited emphasis on teacher attitudes towards AI, despite its in\ufffduence on adoption and practice. To address these gaps, this study proposes a teacher AI instructional competence framework, integrating AI literacy dimensions with essential pedagogical competencies. The framework provides structured guidelines for designing effective TPD, ensuring a balanced focus on AI knowledge, pedagogical applications, ethical considerations, and assessment practices. By offering a comprehensive, evidence-based approach, this study contributes to the systematic advancement of AI literacy in teacher education. The \ufffdndings hold signi\ufffdcant implications for policymakers, researchers, and educators seeking to enhance AI-focused TPD and foster AI-literate teaching communities.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
   }
 ]

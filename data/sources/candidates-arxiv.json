@@ -3681,5 +3681,504 @@
     "reviewed_at": null,
     "relevance_score": 0.3,
     "audience": "learner"
+  },
+  {
+    "id": "src-facedip-identity-level-differential-privacy-for-massive-scale-open-set-f",
+    "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+    "authors": [
+      "\u00dcnsal \u00d6zt\u00fcrk",
+      "Hatef Otroshi Shahreza",
+      "S\u00e9bastien Marcel"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.19012v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, \u03b4)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone under DP on real identities by forming groups of identities with a public hash and clipping the gradients per group, with a person and all of their images as the unit of privacy accounting. Unlike regular FR training, FaceDiP computes margin losses over ad-hoc prototypes estimated from the images of each training step, instead of storing class centers. We pretrain FaceDiP on eight synthetic datasets and fine-tune on WebFace42M, to our knowledge the largest FR training under an identity-level DP guarantee. FaceDiP raises the true match rate of its pretrained backbone to 90.31% at a false match rate of $10^{-4}$ on IJB-C at $\\varepsilon=8$, with an accuracy of 99.37% on LFW. At equal budget and compute, FaceDiP exceeds the best of six prior methods by 3.32% at this false match rate on IJB-C. We will release source code.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-average-chatgpt-research-quality-scores-vary-depending-on-how-authors-in",
+    "title": "Average ChatGPT research quality scores vary depending on how authors introduce their findings",
+    "authors": [
+      "Kayvan Kousha",
+      "Mike Thelwall"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18441v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Research quality scores from large language models seem to be useful for research assessment purposes but it is not known if they are sensitive to how authors summarise their findings, rather than just research quality. To systematically investigate this, we compared mean ChatGPT scores for articles with and without each of 128 common phrases introducing findings, using abstracts from 98,807 journal articles submitted to the UK Research Excellence Framework (REF) 2021. All the 20 phrases with the largest positive score differences began with 'we' (17) or 'our' (3), even though not all 'we' phrases were associated with higher scores. For instance, the mean score was 0.551 points higher on the 1-4 scale for articles with 'we show' than for those with 'the results show'. In all four REF panels mean scores were highest for abstracts with two or more distinct 'we' reporting phrases. Articles with a 'we' reporting phrase had higher mean scores in all 31 subject areas with at least 30 abstracts in each group. Articles with a 'we' reporting phrase also tended to rank more highly relative to rankings based on departmental REF averages than articles without a 'we' reporting phrase in 27 out of 31 subjects tested. Nevertheless, score differences were smaller within the journals studied as well as in an exploratory test in which only the reporting phrase in each abstract was changed. Overall, however, the results give clear and worrying evidence that reporting styles influence ChatGPT scores for published journal articles, irrespective of the quality of the underlying research.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-co-creating-responsible-ai-for-public-safety-a-mixed-method-approach-tow",
+    "title": "Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions",
+    "authors": [
+      "Babak Rahimi Ardabili",
+      "Armin Danesh Pazho",
+      "Jeri Guido",
+      "Philip Otienoburu",
+      "Jason Windett",
+      "Shannon Reid",
+      "Hamed Tabkhi"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18624v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Responsible deployment of AI-assisted video surveillance (A$^2$VS) for public safety requires input from community members and frontline users like security personnel, law enforcement, and small business owners. This study explores their perceptions of A$^2$VS through three in-person focus groups (n = 21) held in June 2025 and a public survey (n = 410) conducted in Charlotte, NC from August to September 2023. Findings show broad support: over 63% of focus group participants expressed positive views, and 85% of survey respondents saw the technology as at least somewhat beneficial. Key concerns included real-time anomaly detection, scalability, and system learning. Random forest analysis of the survey showed education and ethnicity as the top predictors, with white, more educated individuals showing greater support. To synthesize insights, we introduced the Alignment-Tension-Gap (ATG) quadrant map by quantifying cross-group attention and within-group agreement. Alignment topics like notification features were discussed in ~100% of groups with ~100% agreement. Tension topics like real-time detection appeared in 55% of groups but had only 10% agreement. Emerging gaps like business insights were raised in 25% of groups and showed ~70% agreement, pointing to opportunities for innovation.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-artificial-intelligence-for-decision-support-in-command-and-control-syst",
+    "title": "Artificial Intelligence for Decision Support in Command and Control Systems",
+    "authors": [
+      "Johan Schubert",
+      "Joel Brynielsson",
+      "Mattias Nilsson",
+      "Peter Svenmarck"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18688v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Artificial intelligence (AI) is the intelligent behavior displayed by machines. In everyday terms, the term AI is used when machines mimic the cognitive functions that people associate with learning and problem solving. The key issues within AI include reasoning, planning, and learning. In military applications, AI becomes increasingly important in systems used at different military levels, from the combat level to tactical and operational levels. This development has led to decision support systems being used at the battalion and brigade levels. Based on empirical data gathered through structured user-centered activities involving military personnel, this study investigates how AI may be used in command and control systems. We study its use in the intelligence and operations processes. We discuss how AI methods can be used for decision support for processes that provide a common operational picture, use threat analysis to predict enemy actions, and analyze own forces' alternative actions before execution. We conclude that the benefit of AI for the armed forces is that it can deliver critical system support when time is limited or when the number of choices is too large for people to be able to analyze all alternatives. We believe that the side that successfully implements AI in its command and control system can become the best and fastest at analyzing information and as a result can make quicker decisions and gain an operational advantage over its opponent.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intention",
+    "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+    "authors": [
+      "Lev Tankelevitch",
+      "Emily Doherty",
+      "Martin Grayson",
+      "Britta Burlin",
+      "Payod Panda",
+      "Senja Filipi",
+      "Sean Rintel"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.18618v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined success criteria often undermine their effectiveness. AI systems for meetings primarily automate logistics and documentation rather than augmenting the human reasoning and intentionality required for effective collaboration. We investigate whether AI-assisted prospective reflection can support people in clarifying and articulating meeting purpose, success criteria, and anticipated challenges. In a randomized field experiment with 156 participants across 624 workplace meetings, interacting with an AI system that facilitates prospective reflection improved goal clarity, understanding of success criteria, and preparedness relative to a control group that completed an AI-assisted checklist of meeting logistics. Downstream, evidence for increased preparatory action was mixed, and other outcomes were null. Content analysis of conversations and thematic analysis of feedback reveal dimensions for designing AI systems that can augment human coordination and judgment. These findings position AI-assisted prospective reflection as a promising direction for preparing individuals for more intentional collaboration.",
+    "topics": [
+      "collaboration"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-who-punishes-llm-alignment-user-characteristics-and-the-evaluation-of-et",
+    "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+    "authors": [
+      "Stefan Pasch",
+      "Min Chul Cha"
+    ],
+    "year": 2026,
+    "doi": "10.1080/10447318.2026.2760048",
+    "url": "https://arxiv.org/abs/2612.18514v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparative evaluations. While this \"refusal penalty\" is well documented, little is known about why some users accept boundary-setting behavior more readily than others. Drawing on human-computer interaction research, we argue that responses to ethical refusals depend on users' evaluative priorities when interacting with LLMs. In particular, users differ in the extent to which they prioritize safety considerations versus instrumental response qualities such as helpfulness or fluency. We further examine whether usage intensity shapes these evaluations, as frequent users may develop stronger expectations of system utility and less need for model safety. Using the PRISM alignment dataset, we examine how these factors jointly shape refusal evaluations. Our results show that safety preferences significantly mitigate negative reactions to refusals, whereas preferences for instrumental qualities, helpfulness, fluency, or creativity, do not. Heavy users penalize refusals more strongly, an effect substantially mediated by lower safety preferences. These findings suggest that acceptance of safety-aligned behavior depends primarily on users' safety orientation rather than response quality preferences, highlighting the importance of user heterogeneity in evaluating aligned AI systems.",
+    "topics": [
+      "creativity",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-reveal-only-what-is-needed-a-consent-gateway-for-sharing-financial-data",
+    "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
+    "authors": [
+      "Sabiyur Rahman Abdul Sathar"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.31188v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data relevant to the question, at the level of detail (privacy level) set by the user's consent. A higher level removes more detail: L1 - Full detail (a few original records), L3 - Categorized rows (month, category and amount; no merchant names or dates), L5 - Totals only (aggregated figures, no rows). The gateway enforces this level whatever the agent does, and computes common results inside a trusted boundary. I compared it with Raw API, where the agent receives the bank's API responses unchanged, using two LLM agents (DeepSeek V4.1 Flash, 3,360 runs; Kimi K3, 840 runs), 20 synthetic customers and 12 tasks. Even at L1, the gateway did better than Raw API: the agent completed more tasks (97.6% vs. 94.2%), received no identity or contact details and about half as many merchant names. The gateway's tools reduced exposure, but only the level stopped merchant names and exact dates: at L3, none reached the agent, which still completed 64.2% of tasks; L5 released no transaction rows. Task success depended more on the policy than the model. The agents also found two indirect routes to withheld values.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-polyclone-probe-anchored-multi-domain-model-extraction",
+    "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+    "authors": [
+      "Jeonghyun Lee",
+      "Seungjin Ryu"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.31139v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an adversary wants an LLM's combined ability across many domains, not its performance on a single task. We present PolyClone, to our knowledge the first LLM extraction method that covers several domains under a single query budget. PolyClone works under a realistic threat model: the adversary holds only a few in-domain inputs per domain, the probes, and draws all other queries from a public out-of-domain pool. It is a framework that comprises a query selection rule and a training method, designed for multi-domain extraction. Its selection rule lets all domains choose one common set of pool queries that resemble their probes, so that a query that several domains need is bought once and no domain is neglected. Its training replays the few probes and keeps the student from overfitting to their labels. With 14 domains and three students, PolyClone raises agreement with the teacher, GPT-4o-mini, from 0.544 to 0.654. This gain is 1.8$\\times$ that of plain fine-tuning under the same budget and more than 4$\\times$ that of the best prior extraction method.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-when-privacy-notices-matter-investigating-the-impact-of-timing-and-frequ",
+    "title": "When Privacy Notices Matter: Investigating the Impact of Timing and Frequency on the Salience of iOS App Privacy Notices",
+    "authors": [
+      "Jialiang Yan",
+      "Guher Gorgun",
+      "Kyle Tilbury",
+      "Bailey Kacsmar"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.31129v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "In recent years, the mobile app privacy landscape has evolved, with companies, specifically Apple and Google, including privacy nutrition labels in their app stores. However, one critical factor that influences the efficacy of privacy notices, the timing of their display, remains underexplored in this new context. Because privacy labels are now always shown in the app store, any additional notice also increases how often users see it. Timing can therefore no longer be studied separately from frequency. Hence, we advance the understanding of timing and frequency in regards to privacy labels by conducting a between-subjects online simulation study (N = 283) with iPhone users in the United States. We used a high-fidelity animated and interactive web app that renders the full iOS app installation-to-usage journey. Participants first experienced one of nine timing conditions in our web app and then were asked to recall the information provided in the privacy notices they were shown. Based on our results, app stores and developers should provide privacy nutrition labels in the app before users engage with the app's primary functionality, as this timing was the most promising among the timings we tested. Further, our qualitative analysis indicates that privacy notices should be shown more than once but no more than twice, since a single display instance is easily missed or ignored, while more than two instances can annoy and frustrate users. By contributing to the current body of work on improving privacy nutrition labels, our findings help app stores and developers design more salient privacy notices.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-when-does-contrastive-distillation-help-contrastive-learning-strategy-an",
+    "title": "When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization",
+    "authors": [
+      "Fadhlan Nazhif Azizy",
+      "Ahmad Rizki",
+      "Ayu Purwarianti",
+      "Muhammad Fadhil Amri",
+      "Ganjar Widiatmansyah",
+      "Evan Purnama"
+    ],
+    "year": 2026,
+    "doi": "10.1109/ICAICTA72237.2026.11811729",
+    "url": "https://arxiv.org/abs/2612.30771v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks. However, prior work has primarily evaluated this approach on encoder-decoder student models with fixed training resources, leaving its dependencies on training strategy and student architecture largely unexamined. We conduct an empirical investigation of LLM as teacher contrastive distillation along these two axes. First, we evaluate margin based contrastive learning across four resource configurations on BART-Base, applying pairwise Wilcoxon signed rank tests to assess statistical robustness. Second, we extend the comparison to a decoder only student (Qwen2.5-0.5B) under the canonical configuration. Our analysis reveals that the benefit of contrastive learning over standard finetuning is resource dependent: it emerges robustly only under sufficient data and training duration, where contrastive learning trades lexical overlap for semantic quality gains. The architectural extension reveals that the decoder only student exhibits differential sensitivity to contrastive objectives, margin variants achieve competitive performance on coherence, BERTScore, and consistency but do not yield the same broad improvements observed in the encoder-decoder model.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-thinking-slow-about-ethics-theory-of-mind-and-the-limits-of-neural-moral",
+    "title": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
+    "authors": [
+      "Jessica Ciupa",
+      "Nijesh Upreti",
+      "Vaishak Belle",
+      "Chris Sypherd",
+      "Ambrose Brown"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.31018v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Kahneman's distinction between automatic System~1 and deliberative System 2 reasoning offers a unifying, functional frame for three open problems in ethical AI: measuring what large language models do, verifying when their reasoning is auditable, and specifying the cognitive structure moral agency requires. We argue as a hypothesis extending Kahneman's framework, as previously applied to reasoning in AI, arguing that moral coordination between agents cannot be reduced to an individual-agent capacity: System 2-like deliberation in this relational sense is engaged when we model another agent's beliefs, desires, and intentions. Theory of Mind is therefore a constitutive mechanism of moral reasoning, a substantial domain though not the whole of moral reasoning. Systems lacking verifiable Theory of Mind across the full belief-desire-intention triad cannot perform the recognition that this form of moral coordination requires. They are not immoral but incomplete with respect to it, and that incompleteness is, for belief and conditionally for desire, measurable within the framework we propose.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-language-differences-in-large-language-model-responses-to-personality-as",
+    "title": "Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgement Test (SJT) to measure personality",
+    "authors": [
+      "Maximilian Paul",
+      "Patrick Mussel"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.30924v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Research on the output of large language models (LLMs) when prompted with personality measures developed for the assessment of human personality has pinpointed the problem of demanding introspection from a model designed to make predictions from context. In order to systematically study typical LLM behavior along a psychologically meaningful concept in a contextualized setting, we assess the output of a legacy model (GPT-3.5 Turbo) when repeatedly prompted over 100 calls with a Situational Judgement Test (SJT) developed for the measurement of Big-Five personality facets in humans in two language conditions (German vs. English). While no uniform mimicry of human derived SJT scores is observed, repeated calls appear temporally reliable. A Bayesian item-level model shows little evidence for a language effect on SJT-responses for three out of the Big-Five personality facets included. Additionally, descriptive facet ordering (O > C > A > E > N) repeats across language condition and posterior contrasts reveal that language gaps across identical facets appear smaller than average within language gaps across all facets. These results point toward some behavioral regularity of GPT-3.5 Turbo responses across language conditions in the context of human personality facets and tackle the methodological challenges of applying human-derived behavioral descriptors to the non-human substrate.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-ai-generated-academic-texts-authorship-autonomy-and-emerging-epistemic-c",
+    "title": "AI-Generated Academic Texts: Authorship, Autonomy, and Emerging Epistemic Challenges",
+    "authors": [
+      "Marcelo de Araujo"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.30748v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "The increasing automation of academic writing raises ethical and epistemic questions that extend beyond conventional concerns about plagiarism and authorship. Revisiting the concept of meta-authorship introduced in 2016, this chapter examines its relationship to the more recent Senior Author Analogy and argues that the emergence of prompt engineering invites us to reconsider the nature of epistemic participation in the production of academic texts. Even if researchers can legitimately claim authorship of AI-generated papers, questions remain concerning the intellectual capacities traditionally cultivated through writing. Drawing on philosophical reflections on the relationship between writing and thinking, the chapter explores the possible implications of AI-mediated textual production for the acquisition and intergenerational transmission of epistemic competences. It also examines two emerging challenges - data leakage and large language model (LLM) collapse - that may affect the attribution of intellectual contributions and the preservation of epistemic diversity. The chapter argues for a broader understanding of the ethics of AI-generated academic texts, extending beyond authorship to the conditions under which knowledge and understanding are produced.",
+    "topics": [
+      "ai literacy",
+      "critical thinking",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-machine-learning-for-analog-ic-design-a-label-free-neural-operator-train",
+    "title": "Machine learning for analog IC design: a label-free neural operator trained on electrostatic energy",
+    "authors": [
+      "Chengcheng Qian",
+      "Gang Wang",
+      "Lutianze Xu",
+      "Xue Feng"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.41230v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "In analog integrated-circuit design, post-layout simulation decides whether a tape-out succeeds, and its credibility depends on how accurately the parasitics of the layout are captured. Especially at critical nodes storing and transferring charge, parasitic capacitance severely degrades electrical performance. Accurate extraction of parasitic capacitance relies on precise but slow field solvers, while learning-based extractors need laborious labels, give no error guarantee and lack physical constraints. When the simulation falls short, designers still revise the layout by experience, caught in a trial-and-error loop. The loop is slow not only because each step is expensive but above all because of the cross-language translation within it: the same 3D structure is described in turn by geometry, rules, electrical quantities and the engineer's experience, and every crossing costs time and information. Our idea is to remove this translation rather than speed up a single stage. We express geometry, materials and the equations of electrostatics in one language, the electrostatic energy, whose minimum gives the capacitance, and let a neural operator learn this minimization without labels, so that one energy functional serves as the training loss, the capacitance readout and the layout gradient. On the CapBench benchmark (SkyWater 130 nm, NanGate 45 nm), the operator's total-capacitance error is about 0.9%, lower than the 1.75% to 3.86% of supervised models trained on all labels and comparable to the disagreement between field solvers. Applied unchanged to unlabeled real layouts, its readout on held-out designs is only 1.3% above the same-mesh finite-element solution. Following the operator's energy gradient, the method adjusts the routing of the capacitor array in an open-source analog-to-digital converter and reduces the ratio deviation of the most significant capacitor from 0.34% to 0.08%.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-proposed-roi-a-novel-tool-for-identifying-personal-data-recipients-in-or",
+    "title": "Proposed ROI: A Novel Tool for Identifying Personal Data Recipients in Organisations Leveraging LLMs",
+    "authors": [
+      "Oula Mardawi",
+      "Hany F. Atlam",
+      "Linda Abbas"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.41037v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "The rapid proliferation of digital platforms and the increased complexity of data-sharing ecosystems have created significant chal- lenges for maintaining data privacy and security. Websites and mobile applications often integrate third-party tracking mechanisms through libraries, software development kits (SDKs), or embedded JavaScript without users explicit knowledge. These mecha- nisms collect personal data and transmit it to remote servers, contributing to the creation of comprehensive user profiles. Such practices raise considerable privacy concerns, as users lose control over their data, which can be exploited for monetisation or sold for secondary purposes without consent. This paper addresses these privacy risks by proposing the Receiver Organisations Identifier (ROI) tool to accurately identify third-party domain owners and data recipients. This paper presents a comprehensive the- oretical comparison of cutting-edge literature and tools in the field of domain owner identification. It also proposes two novel tools, Proposed ROI-C (ChatGPT) and Proposed ROI-G (Gemini API), which leverage Large Language Models (LLMs) to analyse and extract owner-related texts from third-party domains. Through extensive validation using a dataset of 300 domains, the accuracy improved from 67% with the original ROI to 90.72% (Proposed ROI-C) and 84.00% (Proposed ROI-G). Furthermore, Proposed ROI-C and ROI-G are the first domain owner identification tools to support non-English websites, achieving accuracy rates of 98% (Proposed ROI-C) and 97% (Proposed ROI-G). These findings demonstrate the value of integrating advanced LLMs into privacy analysis workflows, offering significant improvements in user privacy protection, trust-building globally and ensuring compliance with regulations like the General Data Protection Regulation (GDPR).",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-you-can-t-be-unbiased-on-a-moving-train-the-framing-of-consensus-in-trut",
+    "title": "You Can't Be \"Unbiased\" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms",
+    "authors": [
+      "Aishik Saha"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.40940v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Fact-checking is increasingly framed by global conservative/reactionary movement(s) as fundamentally opposed to 'freedom of expression', and therefore a form of censorship. Big Tech platforms, like Meta, that already interpret Trust & Safety operations as an 'Expense Centre' have directly sought, not only to dismantle fact-checking mechanisms, but directly charge fact checkers with obstructing free speech. On the other hand, while Community Notes are often celebrated as more participatory and aligned with principles of free expression, closer scrutiny of their design and operation reveals significant limitations. Drawing upon 17 interviews with fact-checkers based in India and Kenya and their own bias mitigation strategies, this paper interrogates the assumption that consensus equates to neutrality and examines how such algorithmically enforced agreement reconfigures notions of credibility and objectivity on global social media platforms. By situating the Community Notes model within broader debates on bias, neutrality, and epistemic authority, particularly as articulated by Big Tech companies and collaborative initiatives like the International Fact-Checking Network (IFCN), we argue that the pursuit of \"unbiased\" moderation paradoxically entrenches dominant linguistic and ideological hierarchies. The study calls for a more contextual and pluralist understanding of truth-validation processes, especially in the Global South, where structural asymmetries in participation continue to shape the contours of online discourse.",
+    "topics": [
+      "critical thinking",
+      "collaboration"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-a-privacy-preserving-framework-using-non-interactive-proofs-of-knowledge",
+    "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+    "authors": [
+      "Dong Bui-Huu",
+      "Thang Trinh-Cao",
+      "Vinh Pham-An",
+      "Tan Le-Nhat",
+      "Khuong Nguyen-An"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.41413v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edwards25519, and the bank stores only the public key, so, under the discrete-logarithm assumption in the random oracle model, a credential-database leak yields no impersonation capability. By design, the witness stays in a sealed software wallet (authenticated encryption with an off-heap key; client device assumed uncompromised), and the Fiat-Shamir challenge binds every proof to a one-time nonce, the server's Transport Layer Security endpoint, and both identities. A Security Envelope integrates the proof into the OAuth 2.0 flow with pushed authorization requests, proof keys for code exchange, signed responses, and certificate-bound tokens. Formal assurance spans three tiers: the $\u03a3$-protocol core is machine-checked in EasyCrypt, the composed authentication step is bounded in CryptoVerif, and all seven end-to-end ProVerif queries hold; the models omit the prover identifier. On one workstation, verification takes 67.2 $\u03bc$s, within 5% of an Ed25519 check, in a 96-byte payload ${\\approx}35\\times$ smaller than a post-quantum baseline. Over six replicate blocks, NIPoK-SE serves 83-87 journeys/s at the testbed limit, like the application-layer signature baselines, and 1.2-4.6 times password login, depending on its Argon2id parameters, with median 99th-percentile latency below 120 ms across the 30-60% operating band, without emulated wide-area delay.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-do-llm-reviewers-favor-llm-rewritten-papers-evidence-from-neutral-and-ac",
+    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "authors": [
+      "Jie Ying"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://arxiv.org/abs/2612.41229v1",
+    "openalex_id": null,
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "arXiv",
+    "source_type": "working_paper",
+    "license": null,
+    "abstract": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
   }
 ]
