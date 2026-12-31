@@ -15782,5 +15782,1246 @@
     "reviewed_at": null,
     "relevance_score": 0.6,
     "audience": "educator"
+  },
+  {
+    "id": "src-primary-school-teachers-perceptions-of-using-generative-ai-to-accommodat",
+    "title": "Primary School Teachers Perceptions of Using Generative AI to Accommodate Students Cognitive Styles Within the Deep Learning Approach",
+    "authors": [
+      "Dina Rahma Wardana Dina",
+      "Reza Rachmadtullah",
+      "Prayogo Prayogo"
+    ],
+    "year": 2026,
+    "doi": "10.47453/edubase.v7i2.4901",
+    "url": "https://openalex.org/W7250197645",
+    "openalex_id": "https://openalex.org/W7250197645",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "EduBase Journal of Basic Education",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-sa",
+    "abstract": "Objective : Generative artificial intelligence (GenAI) promises personalised learning, yet little is known about how primary school teachers interpret this promise in relation to students\u2019 cognitive diversity within Indonesia\u2019s Deep Learning framework. This study explored primary school teachers\u2019 perceptions of GenAI use and their views on how GenAI relates to students\u2019 cognitive styles and Deep Learning. Methods : A descriptive-exploratory qualitative design was employed with six Grade 1\u20134 teachers at one primary school in Sidoarjo, Indonesia. Data were collected through a semi-structured interview guide, classroom observation, and a review of six lesson plans, and were analysed through reflexive thematic analysis with triangulation. Results: Four findings emerged. First, GenAI was used mainly behind the scenes to prepare exercises, materials, and activity ideas, while none of the lesson plans mentioned GenAI. Second, all teachers positioned themselves as curators who checked and edited GenAI outputs. Third, teachers recognised independent-analytical and social-contextual learning tendencies and believed that GenAI could serve both, yet the personalisation they enacted was based on ability level. Fourth, GenAI was viewed as scaffolding for the understanding, applying, and reflecting phases, provided that it did not replace students\u2019 thinking. Conclusion: The study concludes that there is a gap between teachers\u2019 beliefs and their differentiation practices. Theoretically, it extends research on Technological Pedagogical Content Knowledge (TPACK) in the GenAI era by showing the role of teacher curation at the primary level. Practically, the findings support age-appropriate school policies on AI use and teacher training that distinguishes among cognitive styles, learning styles, and ability levels.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-the-code-centric-nature-of-computational-thinking-education-a-review-of",
+    "title": "The Code-Centric Nature of Computational Thinking Education: A Review of Trends and Issues in Computational Thinking Education Research",
+    "authors": [
+      "Vance Kite",
+      "Soonhye Park",
+      "Eric Wiebe"
+    ],
+    "year": 2021,
+    "doi": "10.1177/21582440211016418",
+    "url": "https://openalex.org/W3104974376",
+    "openalex_id": "https://openalex.org/W3104974376",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "SAGE Open",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Computational thinking (CT) is being recognized as a critical component of student success in the digital era. Many contend that integrating CT into core curricula is the surest method for providing all students with access to CT. However, the CT community lacks an agreed-upon conceptualization of CT that would facilitate this integration, and little effort has been made to critically analyze and synthesize research on CT/content integration (CTCI). Conflicting CT conceptualizations and little understanding of evidence-based strategies for CTCI could result in significant barriers to increasing students\u2019 access to CT. To address these concerns, we analyzed 80 studies on CT education, focusing on both the CT conceptualizations guiding current CT education research and evidence-based strategies for CTCI. Our review highlights the code-centric nature of CT education and reveals significant gaps in our understanding of CTCI and CT professional development for teachers. Based on these findings, we propose an approach to operationalizing CT that promotes students\u2019 participation in CT, present promising methods for infusing content with CT, and discuss future directions for CT education research.",
+    "topics": [
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-a-revaluation-of-computational-thinking-in-k-12-education-moving-toward",
+    "title": "A Revaluation of Computational Thinking in K\u201312 Education: Moving Toward Computational Literacies",
+    "authors": [
+      "Yasmin B. Kafai",
+      "C. Patrick Proctor"
+    ],
+    "year": 2021,
+    "doi": "10.3102/0013189x211057904",
+    "url": "https://openalex.org/W3214398511",
+    "openalex_id": "https://openalex.org/W3214398511",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Educational Researcher",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc",
+    "abstract": "Over the past decade, initiatives around the world have introduced computing into K\u201312 education under the umbrella of computational thinking. While initial implementations focused on skills and knowledge for college and career readiness, more recent framings include situated computational thinking (identity, participation, creative expression) and critical computational thinking (political and ethical impacts of computing, justice). This expansion reflects a revaluation of what it means for learners to be computationally-literate in the 21st century. We review the current landscape of K\u201312 computing education, discuss interactions between different framings of computational thinking, and consider how an encompassing framework of computational literacies clarifies the importance of computing for broader K\u201312 educational priorities as well as key unresolved issues.",
+    "topics": [
+      "ethics",
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-digital-media-use-digital-media-literacy-and-digital-parenting-in-autist",
+    "title": "Digital media use, digital media literacy, and digital parenting in autistic adolescents' social connectedness: Adolescent and parent perspectives",
+    "authors": [
+      "Ines Boeckxstaens",
+      "Kathleen Beullens",
+      "Jolien Trekels",
+      "Lara Schreurs"
+    ],
+    "year": 2026,
+    "doi": "10.13140/rg.2.2.30063.88486",
+    "url": "https://openalex.org/W7249919050",
+    "openalex_id": "https://openalex.org/W7249919050",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "OpenAlex",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": null,
+    "topics": [
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-capturing-the-spark-pisa-twenty-first-century-skills-and-the-reconstruct",
+    "title": "Capturing the spark: PISA, twenty-first century skills and the reconstruction of creativity",
+    "authors": [
+      "Sue Grey",
+      "Paul Morris"
+    ],
+    "year": 2022,
+    "doi": "10.1080/14767724.2022.2100981",
+    "url": "https://openalex.org/W4288433568",
+    "openalex_id": "https://openalex.org/W4288433568",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Globalisation Societies and Education",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-nd",
+    "abstract": "Creativity has fascinated scholars for generations, and its identification as one of the key \u2018twenty-first century skills' necessary for economic growth has led to renewed interest. This creates two challenges for the OECD: its flagship Programme of International Student Assessment (PISA) does not directly measure creativity. Secondly, the increased importance attached to creativity has highlighted claims that high performers on PISA are largely nations stereotyped as lacking creativity. This challenges PISA's self-proclaimed status as the premier global benchmark for evaluating and comparing the quality of school systems and weakens its capacity to deliver its core mission; to identify \u2018best practices' which ensure economic prosperity. We explore these challenges and examine both how the OECD has responded to them and is moving to include creativity in PISA 2022. We argue that, while a precise definition of creativity has defied scholars for centuries, the indications are that the OECD's metric will focus on a narrow, convergent and easily-measured conception associated with cognitive competencies and linked to enhancing human capital. In this way, the \u2018messiness\u2019 around the polysemic concept will be simultaneously both exploited and threatened, as new, measurable versions displace alternatives.",
+    "topics": [
+      "creativity",
+      "future skills"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-differences-in-students-generative-ai-literacy-by-high-school-type-focus",
+    "title": "Differences in Students\u2019Generative AI Literacy by High School Type: Focusing on the Moderating Role of Generative AI Education Experiences",
+    "authors": [
+      "Suyeon Lim",
+      "Dongsun Kim"
+    ],
+    "year": 2026,
+    "doi": "10.18230/tjye.2026.34.6.687",
+    "url": "https://openalex.org/W7248773423",
+    "openalex_id": "https://openalex.org/W7248773423",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "The Korea Association of Yeolin Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This study examined differences in generative AI literacy across high school types and whether school-based generative AI education experience moderated these differences. Using 2024 survey data from the National Youth Policy Institute, weighted multiple regression analyses with robust standard errors were conducted on 2,181 high school students with prior generative AI use, controlling for student background and AI-use characteristics. Schools were classified as general, autonomous, special-purpose, or vocational, and literacy was measured in four domains: critical evaluation, communication, creative use, and ethical use. Compared with vocational high school students, special-purpose high school students showed significantly higher literacy in all four domains, whereas general and autonomous high school students scored higher in communication and ethical use. Education experience was positively associated with all four domains. A significant interaction between school type and education experience was found only for communication literacy, specifically between special-purpose and vocational high schools. As education experience increased, predicted communication literacy rose more steeply among vocational high school students, narrowing the predicted gap between these two school types. The findings suggest that high school differences in generative AI literacy should be understood alongside school-based education experience rather than attributed to school type alone.",
+    "topics": [
+      "ai literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-to-use-or-not-to-use-generative-ai-adoption-in-chinese-business-schools",
+    "title": "To use or not to use? Generative AI adoption in Chinese business schools",
+    "authors": [
+      "Teng Yu",
+      "Jian Dai",
+      "Xiaojiao Chen",
+      "Chengliang Wang"
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.ijme.2025.101323",
+    "url": "https://openalex.org/W4416421394",
+    "openalex_id": "https://openalex.org/W4416421394",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "The International Journal of Management Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": null,
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "learner"
+  },
+  {
+    "id": "src-interpreting-the-system-that-guides-the-development-of-students-creative",
+    "title": "INTERPRETING THE SYSTEM THAT GUIDES THE DEVELOPMENT OF STUDENTS\u2019 CREATIVE THINKING IN GENERAL EDUCATION SCHOOLS",
+    "authors": [
+      "F. \u0130brahimov",
+      "Gulara Abdurahman Abdullayeva"
+    ],
+    "year": 2026,
+    "doi": "10.36074/grail-of-science.11.12.2026.025",
+    "url": "https://openalex.org/W7250206828",
+    "openalex_id": "https://openalex.org/W7250206828",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "\u0413\u0420\u0410\u0410\u041b\u042c \u041d\u0410\u0423\u041a\u0418",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-sa",
+    "abstract": "This article examines the development of creative individuals as a challenge of our time, particularly in light of the Fourth Industrial Revolution. It considers the need to modernise education and to establish the theoretical and technological foundations for new approaches to teaching and learning. We argue that, in general education schools, the development of students\u2019 creative thinking is guided by a system with two subsystems, the teaching and learning process and scientific research. Drawing on philosophical, methodological, logical, psychological, cybernetic and didactic principles, we examine the distinctive features of each subsystem. We consider the common nature of the educational process and scientific cognition (the process of scientific research), focusing on how both seek to discover what is unknown and how they can be brought together as parts of a single whole. We focus on the relationship between empirical and theoretical knowledge in both subsystems, the logic of the historical development of education and science, and the place of constructivism.",
+    "topics": [
+      "creativity"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-level-of-systems-thinking-competencies-among-senior-high-school-students",
+    "title": "Level of systems thinking competencies among senior high school students",
+    "authors": [
+      "Lia Zaradiva",
+      "Widi Purwianingsih",
+      "Amprasto Amprasto",
+      "Fuad Mardhatillah"
+    ],
+    "year": 2025,
+    "doi": "10.20527/bino.v7i3.22479",
+    "url": "https://openalex.org/W4416378880",
+    "openalex_id": "https://openalex.org/W4416378880",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "BIO-INOVED Jurnal Biologi-Inovasi Pendidikan",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-nd",
+    "abstract": "Environmental issues are characterized by dynamism and complexity, which challenge traditional problem-solving approaches and demand adherence to sustainability principles. In this context, students need to be equipped with systems thinking competencies to better understand and address environmental problems. Systems thinking encompasses the ability to identify components within a system, understand their interrelationships, and manage uncertainty, diversity, and risks. However, there was a lack of empirical evidence on how secondary students conceptualize and apply systems thinking in real-world environmental contexts. This study aimed to assess the level of systems thinking competencies among senior high school students. The participants were 133 tenth-grade students enrolled in the 2024\u20132025 academic year in East Aceh. Data were collected using an essay-based test consisting of eight items developed from the systems thinking framework UNESCO. Criterion validity was analyze using Pearson correlation, while the reliability of the instrument was determined through Cronbach\u2019s Alpha (0.79, moderate). Descriptive statistics were used to analyze students\u2019 competencies levels. The results showed that most students were categorized at Level 1 (insufficient) and Level 2 (satisfactory), with a smaller portion at Level 3 (good). No students reached Level 4 (very good). These findings offer preliminary insights into students\u2019 systems thinking abilities and highlight the pressing need for effective educational interventions to strengthen their engagement with sustainable development. Therefore, the results provide a standard for designing targeted interventions aimed at advancing sustainable education. Abstrak. Isu-isu lingkungan yang terus berkembang menuntut penanganan yang kompleks dan berpihak pada prinsip keberlanjutan. Oleh karena itu, sangat penting untuk membekali siswa dengan kompetensi berpikir sistem sebagai bekal dalam menghadapi permasalahan lingkungan. Kompetensi berpikir sistem mencakup kemampuan mengenali dan memahami komponen serta hubungan timbal balik antarkomponen dalam suatu sistem yang kompleks, serta kemampuan menghadapi ketidakpastian dari tindakan yang diambil. Namun masih sedikit penelitian yang membahas tentang bagaimana siswa sekolah menengah mengonseptualisasikan dan menerapkan pemikiran sistem dalam konteks lingkungan dunia nyata. Penelitian ini bertujuan untuk mengetahui tingkatan kompetensi berpikir sistem siswa SMA. Sampel penelitian terdiri dari 133 siswa kelas X pada tahun ajaran 2024\u20132025 di Aceh Timur. Teknik pengumpulan data menggunakan instrumen tes berupa 8 soal esai yang disusun berdasarkan kerangka kompetensi berpikir sistem dari UNESCO. Analisi Data dengan uji Pearson dan Nilai Cronbach Alpha 0,79 (Sedang) dan Statistik Deskriptif untuk tingkatan berpikir sistem. Hasil penelitian menunjukkan bahwa sebagian besar siswa berada pada tingkat kompetensi kurang (Level 1) dan cukup (Level 2). Belum ditemukan siswa yang mencapai tingkat kompetensi baik (Level 3 dan 4). Penelitian ini memberikan gambaran awal mengenai kompetensi berpikir sistem siswa SMA serta menegaskan urgensi perlunya pengembangan intervensi pembelajaran yang tepat guna meningkatkan kemampuan berpikir sistem dalam rangka mendukung partisipasi aktif siswa terhadap pembangunan berkelanjutan. Oleh karena itu, hasil ini memberikan standar untuk merancang intervensi yang terarah dan bertujuan memajukan pendidikan berkelanjutan.",
+    "topics": [
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-14",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-the-effects-of-media-literacy-education-on-adolescents-digital-citizensh",
+    "title": "The Effects of Media Literacy Education on Adolescents\u2019 Digital Citizenship",
+    "authors": [
+      "Myoungsun Kang",
+      "\ud669\uc131\uc6b1"
+    ],
+    "year": 2026,
+    "doi": "10.46407/kjci.2026.12.140.7",
+    "url": "https://openalex.org/W7252824074",
+    "openalex_id": "https://openalex.org/W7252824074",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "\ud55c\uad6d\uc5b8\ub860\uc815\ubcf4\ud559\ubcf4",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This study examined changes in adolescents\u2019 digital citizenship following media literacy education and analyzed how these changes differed depending on learners\u2019 regulatory focus and internet self-efficacy. To this end, a quasi-experimental pretest-posttest study was conducted with 68 middle school students who participated in one of three instructional groups, each using a different media format: newspapers, card-style news content (card news), or user-created content (UCC). The activity-based lessons included an introduction to digital citizenship, media message analysis, content creation, and reflection. Digital citizenship was measured across four dimensions: online etiquette, online activities, online information protection, and online civic participation. The results showed a statistically significant increase in digital citizenship scores after the program, with no statistically significant differences in improvement among the three media groups. However, this result should be interpreted with caution, as the groups differed not only in media format but also in the specific learning activities associated with each format. In addition, improvement differed significantly depending on learners\u2019 regulatory focus and internet self-efficacy: promotion-focused students showed greater improvement than prevention-focused students, and students with higher internet self-efficacy showed greater improvement than those with lower self-efficacy. Although the overall interaction between regulatory focus and internet self-efficacy was not statistically significant, an exploratory analysis suggested that improvement among prevention-focused students may differ depending on their level of internet self-efficacy. This study contributes to the literature by examining changes in digital citizenship following media literacy education and identifying learner characteristics associated with the observed improvements. The findings suggest that digital citizenship education should consider media formats and their associated learning activities, as well as learners\u2019 regulatory focus and internet self-efficacy.",
+    "topics": [
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-digital-pedagogy-and-teacher-professional-development-preparing-teachers",
+    "title": "Digital Pedagogy and Teacher Professional Development: Preparing Teachers for the AI-Driven Educational Era",
+    "authors": [
+      "Sandhyarani Dhupal",
+      "Chinmayee Rout"
+    ],
+    "year": 2026,
+    "doi": "10.56975/ijcrt.v14i12.404037",
+    "url": "https://openalex.org/W7252858360",
+    "openalex_id": "https://openalex.org/W7252858360",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "The rapid growth of digital technology and artificial intelligence (AI) is changing teaching, learning, evaluation, and teacher professional development. Educators now need digital and AI skills to combine technology with pedagogy, subject knowledge, ethics, and learner-centred practices. This chapter discusses AI proficiency, digital pedagogy skills, ongoing professional development, and how to prepare both new and experienced teachers for digital teaching. It also looks at TPACK, frameworks for evaluating digital competence, institutional support, and AI skills in teacher education. The chapter emphasises that training educators to use technology critically, creatively, ethically, and effectively is just as important as providing access to technology. Artificial Intelligence (AI) is transforming many industries, including education, where its impact is seen in administration, learning environments, and teaching methods. This research looks at how professional development and teacher training are changing as AI becomes more common. It stresses the importance of ongoing professional development so educators can use AI tools in their classrooms while maintaining their teaching values. The study also discusses the benefits and challenges that AI brings to teachers. By examining the current state of AI in education, it identifies key skills educators need, such as digital literacy, data analysis, and the ability to evaluate AI technologies critically. The study provides a framework for AI-based teacher training programs to help balance technical skills with human-centred teaching. It concludes by emphasising the need for continuous, flexible professional development to prepare teachers for a future where AI is a key part of education.",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-effectiveness-of-a-digital-literacy-program-in-high-school-basic-educati",
+    "title": "Effectiveness of a digital literacy program in High School Basic education students",
+    "authors": [
+      "Ana Bertha Bet\u00edn de la Hoz",
+      "Antonio Rodr\u00edguez Fuentes",
+      "Mar\u00eda Jes\u00fas Caurcel Cara",
+      "Carmen del Pilar Gallardo Montes"
+    ],
+    "year": 2023,
+    "doi": "10.25115/ecp.v16i34.9516",
+    "url": "https://openalex.org/W4390398208",
+    "openalex_id": "https://openalex.org/W4390398208",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "ESPIRAL CUADERNOS DEL PROFESORADO",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "The digital divide excludes more people every day, becoming a new form of social exclusion, impeding the development of countries and progress towards a more equitable society. This research aims to evaluate the effectiveness of an intervention program that allows the development of digital skills in students at High School Basic Education. A quasi-experimental methodology is followed with repeated evaluation measures in three control groups and three experimental groups. The selection of the groups was carried out through an intentional non-probability sampling, reaching a participation of 204 students, who were evaluated in their educational institution through training sessions, to improve their degree of digital literacy. The results showed the existence of statistically significant differences in the experimental groups before and after the application of the program, unlike the control groups. This indicates that the students of the experimental groups achieved a higher degree of digital literacy than the control group after their participation in the intervention. It is concluded that the training programs that seek the development of digital skills integrated into the school curriculum positively influence the degree of ICT literacy of the educational community, and thereby contributes to mitigate the digital divide. Resumen La brecha digital excluye cada d\u00eda a m\u00e1s personas, convirti\u00e9ndose en una nueva forma de exclusi\u00f3n social, impidiendo el desarrollo de los pa\u00edses y el avance hacia una sociedad m\u00e1s equitativa. Esta investigaci\u00f3n pretende evaluar la efectividad de un programa de intervenci\u00f3n que permita el desarrollo de competencias digitales en estudiantes de Educaci\u00f3n Media B\u00e1sica. Se sigue una metodolog\u00eda cuasi-experimental con medidas de evaluaci\u00f3n repetidas en tres grupos de control y tres grupos experimentales. La selecci\u00f3n de los grupos se realiz\u00f3 a trav\u00e9s de un muestreo no probabil\u00edstico intencional, alcanzando una participaci\u00f3n de 204 estudiantes, quienes fueron evaluados en su instituci\u00f3n educativa a trav\u00e9s de sesiones de capacitaci\u00f3n, para mejorar su grado de alfabetizaci\u00f3n digital. Los resultados mostraron la existencia de diferencias estad\u00edsticamente significativas en los grupos experimentales antes y despu\u00e9s de la aplicaci\u00f3n del programa, a diferencia de los grupos de control. Esto indica que los alumnos de los grupos experimentales alcanzaron un mayor grado de alfabetizaci\u00f3n digital que el grupo de control tras su participaci\u00f3n en la intervenci\u00f3n. Se concluye que los programas formativos que persiguen el desarrollo de competencias digitales integrados en el curr\u00edculo escolar influyen positivamente en el grado de alfabetizaci\u00f3n TIC de la comunidad educativa, contribuyendo as\u00ed a mitigar la brecha digital.",
+    "topics": [
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-primary-school-students-awareness-of-their-monitoring-and-regulation-jud",
+    "title": "Primary school students\u2019 awareness of their monitoring and regulation judgment accuracy",
+    "authors": [
+      "Sophie Oudman",
+      "Janneke van de Pol",
+      "Eva M. Janssen",
+      "Tamara van Gog"
+    ],
+    "year": 2024,
+    "doi": "10.1016/j.learninstruc.2024.101907",
+    "url": "https://openalex.org/W4393935337",
+    "openalex_id": "https://openalex.org/W4393935337",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Learning and Instruction",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Improving students' monitoring and regulation judgment accuracy is necessary for improving the effectiveness of self-regulated learning, but might not be sufficient: Students presumably also need to feel confident about the accuracy of their judgments to act upon them. However, little is known about students\u2019 awareness of their monitoring judgment accuracy, and awareness of their regulation judgment accuracy has not yet been investigated. We investigated (1) primary school students\u2019 awareness of their monitoring and regulation judgment accuracy in mathematics and (2) whether self-scoring, which is known to improve monitoring/regulation accuracy, would also improve awareness of their regulation judgment accuracy. Primary school students (9-10 year-olds) from 34 classes (N = 564). Students completed problem-solving tasks twice (parallel versions) on two different days and made monitoring/regulation judgments, rated their confidence in the accuracy of those judgments, self-scored their work, and again made (confidence) judgments, on both occasions. If an increase/decrease in judgment accuracy from day 1 to day 2 would be accompanied by an increase/decrease in their confidence in the accuracy of their judgements, students show accuracy awareness. Students' judgment accuracy did not predict their confidence in the accuracy of their judgments, indicating that students were not aware of their monitoring/regulation accuracy. Self-scoring improved students\u2019 awareness of their regulation judgment accuracy for students whose regulation judgment accuracy increased or stayed maximally accurate after self-scoring, but not for students whose regulation judgment accuracy decreased or stayed equally inaccurate after self-scoring. Primary school students were not aware of their monitoring/regulation judgment accuracy. Self-scoring improved the awareness of their regulation judgment accuracy for some students.",
+    "topics": [
+      "self-regulation"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-21",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-use-of-ai-in-preschool-education",
+    "title": "USE OF AI IN PRESCHOOL EDUCATION",
+    "authors": [
+      "Kamola Saidalievna",
+      "Nurymbetova Zumrad Ruslanovna"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://openalex.org/W7220180961",
+    "openalex_id": "https://openalex.org/W7220180961",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Modern education and development",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "In recent years, Artificial Intelligence (AI) literacy has gained increasing attention within the field of digital literacy education. However, its integration into early childhood education (ECE) remains limited, as AI curricula for young children have only recently been developed. This scoping review analyzed 16 empirical studies published between 2016 and 2022 to examine thematic and content trends related to AI literacy in ECE. The review synthesizes findings on curriculum design, AI tools, pedagogical strategies, research methodologies, assessment approaches, and study outcomes. Insights from the review provide guidance for educators and researchers aiming to create interventions that introduce young children to AI concepts. The analysis also highlights key challenges, including insufficient AI knowledge, skills, and confidence among teachers; the lack of structured curricula; and the absence of clear instructional guidelines. Despite these initial obstacles, AI learning presents opportunities to enhance young children's understanding of AI concepts, practices, and perspectives. Looking ahead, the development of age-appropriate curricula and educational tools for ECE is expected to grow. Finally, the review offers recommendations for future research and educational practice to strengthen AI literacy initiatives in early childhood settings.",
+    "topics": [
+      "ai literacy",
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-empowering-young-minds-the-future-of-computational-thinking-and-ai-educa",
+    "title": "Empowering young minds: The future of computational thinking and AI education in early childhood",
+    "authors": [
+      "Weipeng Yang",
+      "Jiahong Su",
+      "Hui Li"
+    ],
+    "year": 2024,
+    "doi": "10.1002/fer3.69",
+    "url": "https://openalex.org/W4405205560",
+    "openalex_id": "https://openalex.org/W4405205560",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Future in Educational Research",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "The future of computational thinking and AI education in early childhoodEmpowering young minds in today's rapidly evolving technological landscape is crucial for preparing the next generation to confront and embrace the challenges posed by this new era. Central to this mission is the integration of Computational Thinking (CT) within early childhood education, where a focus on understanding technologies, honing problem-solving skills, and fostering positive ways of thinking can shape future innovators.CT, which encompasses essential concepts, practices, and perspectives (Brennan & Resnick, 2012), is emerging as the new literacy in the age of Artificial Intelligence (AI) (Celik, 2023). By embedding CT into early curricula, we can cultivate critical skills in children that enable them to think algorithmically and adapt to technological advancements. Furthermore, creating learning environments that prioritize collaboration and creativity-utilizing technology as a tool for active engagement rather than passive consumption-will help children develop a mindset that not only adapts to change but also drives it. In this way, early childhood education can empower young minds to thrive in a future where technological fluency is essential, ultimately fulfilling the promise of a dynamic, tech-savvy society. Therefore, this special issue presents a couple of cutting-edge studies that examine the current status of early AI and CT education and pave the way for future studies.",
+    "topics": [
+      "ai literacy",
+      "creativity",
+      "collaboration",
+      "systems thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 1.0,
+    "audience": "learner"
+  },
+  {
+    "id": "src-from-paradigm-comparison-to-framework-construction-practical-pathways-an",
+    "title": "From Paradigm Comparison to Framework Construction: Practical Pathways and Safeguard Mechanisms for Cultivating Children's AI Literacy in Public Libraries",
+    "authors": [
+      "XU Hao",
+      "LIU Jing",
+      "Qingxuan Cheng"
+    ],
+    "year": 2026,
+    "doi": "10.13998/j.cnki.issn1002-1248.26-0173",
+    "url": "https://openalex.org/W7223125405",
+    "openalex_id": "https://openalex.org/W7223125405",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Journal of Library and Information Sciences in Agriculture",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-nd",
+    "abstract": "[Purpose/Significance] In the digital-intelligent era, artificial intelligence is becoming more and more integrated into children's learning, reading, creativity, and daily lives. Cultivating children's AI literacy has become an important issue related to educational transformation, digital inclusion, and the development of future-oriented public cultural services. Public libraries, as open and trusted social education institutions, have accumulated rich experience in reading promotion, information literacy education, digital literacy services, makerspace activities, and services for minors. However, their current AI literacy practices for children are still mostly exploratory and fragmented. Compared with school-based AI education and general digital literacy studies, insufficient attention has been paid to how public libraries can transform scattered activities into systematic, sustainable, and child-centered AI literacy services. This study therefore focuses on how public libraries can move from fragmented exploration to systematic practice in cultivating children's AI literacy within the Chinese context. [Method/Process] This study adopts a multi-case comparative analysis approach and follows the logic of \"international paradigm comparison - domestic case analysis - localized pathway construction\". First, it examines representative international practices and identifies two typical paradigms: the deep integration paradigm and the systematic popularization paradigm. The former emphasizes the integration of intelligent spaces and curriculum design, while the latter highlights age-differentiated services, community participation, and broad accessibility. Second, the study investigates seven public libraries in Beijing, Shanghai, Guangzhou, and Shenzhen. Based on publicly released activity information from March 2025 to March 2026, more than forty AI-literacy-related activities were collected and analyzed. These practices were classified into three types: cognitive enlightenment, skills practice, and ecological support. Third, drawing on the idea of the \"library as education\" and Piaget's theory of cognitive development, the study identifies problems with current practices and proposes a systematic framework consisting of practical pathways and supporting mechanisms. On this basis, the study further develops practical pathways and safeguards to ensure the sustainability and functionality of cultivating children's AI literacy in public libraries. [Results/Conclusions] The study found that, although they offer useful references, international practices still face common challenges. These challenges include the tension between service depth and universal accessibility, dependence on external resources, and the lack of systematic evaluation. Domestic public libraries have developed diverse explorations, such as AI-themed reading promotion, lectures, immersive experiences, programming courses, robotics activities, competitions, AI assistants, parent-oriented reading groups, and librarian training. Nevertheless, these practices remain \"bonsai-like\": they are vivid as individual projects but have not yet formed a sustainable educational ecosystem. In response, this study proposes three practical pathways. The spatial pathway aims to build a virtual-physical \"intelligent interactive space\" integrating reading, technology experience, creative expression, discussion, digital resources, and AI learning support. The content pathway proposes an age-differentiated and modular AI literacy resource system, progressing from AI perception and story-based enlightenment to operational understanding, ethical reflection, and creative problem-solving. The collaborative pathway constructs a library-school-family educational community, with public libraries serving as hubs connecting formal education, family learning, and public cultural services. To support implementation, the study further proposes three mechanisms: empowering librarians' AI literacy and pedagogical guidance capacity, developing age-differentiated evaluation tools, and establishing long-term driving mechanisms through diversified investment, policy support, professional standards, and social participation. Future research may include fieldwork, interviews, longitudinal tracking, and validation of the evaluation scale to test and refine this framework.",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "creativity",
+      "collaboration",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 1.0,
+    "audience": "learner"
+  },
+  {
+    "id": "src-a-perfect-match-between-conversational-ai-and-early-childhood-education",
+    "title": "A Perfect Match between Conversational AI and Early Childhood Education? \u2013 An Analysis of the Applications of Conversational AI in Ealy Childhood Education",
+    "authors": [
+      "Cong Qi"
+    ],
+    "year": 2026,
+    "doi": "10.20533/ijds.2040.2570.2026.0262",
+    "url": "https://openalex.org/W7254298860",
+    "openalex_id": "https://openalex.org/W7254298860",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "International Journal for Digital Society",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Conversational Artificial Intelligence (ConvAI) represents a transformative technology for Early Childhood Education (ECE). A perfect match is found between ConvAI and ECE, as ConvAI enables natural, multi-turn, voice-based dialogues with realtime adaptive scaffolding-a critical distinction for early learners who lack the fine motor skills required for typing. This paper examines the technological foundations of ConvAI, its evolution within the ECE context, and three evidence-based learning scenarios utilizing ConvAI. They are: ConvAI for linguistic and literacy development, cognitive and STEM skills development, and social-emotional development. Six representative exemplar ConvAI products are introduced to elaborate on the three scenarios. It further summarizes the substantial benefits and challenges of ConvAI in ECE. The benefits include: learning ability enhancement, social and emotional development, teacher and parents' support, and encourage equity and access in learning. The major challenges involve children's linguistic developmental risks, pedagogical challenges, safety and attachment security, and implementation barriers. Moreover, we propose future directions for ConvAI in ECE, which include multimodal and multilingual support, children AI literacy building, emotionally aware AI system, children and familyfriendly AI, and collaborative intelligence augmentation. Ultimately, we believe ConvAI could be a scalable and adaptive supplement to human educators in ECE when designed with developmental appropriateness, ethical safeguards, and pedagogical alignment.",
+    "topics": [
+      "ai literacy",
+      "collaboration",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
+  },
+  {
+    "id": "src-the-development-and-validation-of-a-teacher-education-digital-literacy-a",
+    "title": "The development and validation of a teacher education digital literacy and digital pedagogy evaluation",
+    "authors": [
+      "Leticia De Le\u00f3n",
+      "R. R. Corbeil",
+      "Maria Elena Corbeil"
+    ],
+    "year": 2021,
+    "doi": "10.1080/15391523.2021.1974988",
+    "url": "https://openalex.org/W3199099202",
+    "openalex_id": "https://openalex.org/W3199099202",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Journal of Research on Technology in Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "K-12 educators\u2019 digital literacy skills have been designated as a national and state priority by education and accreditation agencies in Texas, resulting in the need for curriculum alignments to the 2017 ISTE Standards for Educators and implementation of a digital literacy evaluation. The purpose of this validation study was to develop a Digital Literacy Evaluation as a diagnostic tool for digital literacy and digital pedagogy of pre-service teachers. Using a convergent mixed methods design, data were collected through a quantitative pilot study and a qualitative expert panel review. The results indicated that the instrument exhibited strong internal consistency and content validity. Next steps include the implementation of the Digital Literacy Evaluation and the development of a digital literacy curriculum for pre-service teachers.",
+    "topics": [
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-technological-literacy-in-the-ai-era",
+    "title": "Technological Literacy in the AI Era",
+    "authors": [
+      "Choon-Sig LEE"
+    ],
+    "year": 2025,
+    "doi": "10.36647/ciml/06.02.a009",
+    "url": "https://openalex.org/W4416127724",
+    "openalex_id": "https://openalex.org/W4416127724",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Computational Intelligence and Machine Learning",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "This study examines the transformation of technological literacy in the context of the AI era and proposes a school-based educational framework for its development. Through a comprehensive literature review, it analyzes the evolving definition of technological literacy\u2014 from practical tool use to a broader competency encompassing algorithmic thinking, ethical reasoning, and critical understanding of AI systems. Drawing on frameworks such as ITEEA\u2019s Standards for Technological Literacy and the DigComp model, the study identifies current barriers including infrastructure gaps, insufficient teacher training, and fragmented curricula. Key findings highlight that technological literacy must be scaffolded across educational levels: First, elementary education should focus on basic digital fluency and ethical awareness; Second, middle school should introduce structured AI concepts and data reasoning; Third, high school should engage students in interdisciplinary, project-based learning that critically examines AI\u2019s societal implications. The study concludes that integrating AI literacy into school curricula is both essential and achievable, requiring updates in policy, curriculum design, and educator training. This research contributes a developmental roadmap for cultivating technologically literate, ethically grounded citizens prepared to thrive in an AI-driven society. Keyword : AI Literacy, Algorithmic Thinking, Data Literacy, K\u201312 Education, Technological Literacy, Technology Education",
+    "topics": [
+      "ai literacy",
+      "data literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-what-should-be-the-digital-competence-of-teachers-in-the-field-of-artifi",
+    "title": "WHAT SHOULD BE THE DIGITAL COMPETENCE OF TEACHERS IN THE FIELD OF ARTIFICIAL INTELLIGENCE?",
+    "authors": [
+      "\u041d\u0430\u0442\u0430\u043b\u0456\u044f \u0412\u0456\u043a\u0442\u043e\u0440\u0456\u0432\u043d\u0430 \u041c\u043e\u0440\u0437\u0435",
+      "\u041c\u0430\u0440\u0456\u044f \u0411\u043e\u0439\u043a\u043e",
+      "Oksana Strutynska",
+      "Eugenia Smyrnova\u2010Trybulska"
+    ],
+    "year": 2024,
+    "doi": "10.28925/2414-0325.2024.166",
+    "url": "https://openalex.org/W4396556379",
+    "openalex_id": "https://openalex.org/W4396556379",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "OPEN EDUCATIONAL E-ENVIRONMENT OF MODERN UNIVERSITY",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-sa",
+    "abstract": "In today's world, where artificial intelligence (AI) is finding more and more applications in various fields of human activity, its role in education is becoming extremely relevant. The paper focuses on teachers' digital competence in the field of AI, highlighting both theoretical aspects and practical opportunities and challenges. The main focus of the study is to analyse teachers' attitudes towards AI, their understanding of its potential for the educational process, and to identify the main obstacles and challenges they face in implementing it. The authors emphasise that despite the recognition of the great potential of AI for personalising learning and optimising the educational process, many teachers still experience significant difficulties with its use due to the insufficient level of digital competence. This paper describes the digital AI tools that can be useful in professional pedagogical activities and classifies them according to the teachers' needs. A survey conducted among teachers has shown that most respondents have a limited understanding of AI, its potential uses, and potential risks. Based on the results of the study, the authors developed recommendations for the development of teachers' digital competence in the field of AI, emphasising the need to clarify the concept of digital competence and adapt existing educational programmes. The authors believe that teacher training for the use of AI in professional activities should include not only technical aspects, but also ethical, social, and psychological components to ensure responsible and effective implementation of these technologies in the educational process. One of the main conclusions of the study is that the active implementation of AI tools into the educational process requires not only updating the content of education, but also the development of new pedagogical strategies that would take into account the peculiarities of the digital learning environment. The authors emphasise the importance of developing teachers' readiness for continuous professional development in the context of rapid technological change, as well as creating effective mechanisms to support and stimulate their interest in using innovative technologies in the educational process.",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.85,
+    "audience": "educator"
+  },
+  {
+    "id": "src-enhancing-digital-and-multimodal-literacy-in-indonesia-s-language-educat",
+    "title": "Enhancing digital and multimodal literacy in Indonesia's language education: a strategic policy framework for twenty-first-century engagement",
+    "authors": [
+      "Bima Mhd Ghaluh",
+      "Ella Wulandari",
+      "Esti Swatika Sari",
+      "Maman Suryaman"
+    ],
+    "year": 2026,
+    "doi": "10.1080/14664208.2026.2633476",
+    "url": "https://openalex.org/W7131107095",
+    "openalex_id": "https://openalex.org/W7131107095",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Current Issues in Language Planning",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "In the digital era, multimodal literacy \u2013 the ability to interpret and create meaning through various communication modes such as text, images, audio, and video \u2013 is essential for developing twenty-first-century skills. This study presents a strategic framework to integrate multimodal literacy into Indonesia's language education policy to enhance digital literacy and student engagement. Building on contemporary educational theories, the framework emphasizes incorporating digital tools into language curricula to accommodate different learning styles and promote critical thinking. Employing a mixed-methods approach, the research conducts a policy analysis to identify gaps and opportunities for multimodal integration within Indonesia's language education system. The framework was piloted in selected schools through curriculum redesign, professional development for educators, and digital infrastructure investment. Pre- and post-intervention assessments indicate significant improvements in students' digital literacy skills and engagement. Qualitative insights from interviews and focus groups support these findings, highlighting enhanced instructional practices and increased proficiency in utilizing multimodal resources. The study underscores the critical role of strategic policy integration in advancing multimodal literacy within language education, offering implications for policymakers, educators, and stakeholders. By promoting an inclusive learning environment, the framework serves as a catalyst for transformative practices that prepare students for success in a digitally interconnected world.",
+    "topics": [
+      "critical thinking",
+      "digital competence",
+      "future skills"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "educator"
+  },
+  {
+    "id": "src-a-digital-model-for-developing-twenty-first-century-skills-in-academic-l",
+    "title": "A DIGITAL MODEL FOR DEVELOPING TWENTY-FIRST-CENTURY SKILLS IN ACADEMIC LYCEUMS AND ITS INTEGRATION INTO THE EDUCATIONAL PROCESS",
+    "authors": [
+      "Purxanova Tolganay Jumanazarovna"
+    ],
+    "year": 2026,
+    "doi": "10.5281/zenodo.21489970",
+    "url": "https://openalex.org/W7170100604",
+    "openalex_id": "https://openalex.org/W7170100604",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "This study examines the pedagogical, technological, and organizational foundations for developing twenty-first-century skills among students enrolled in academic lyceums, with particular emphasis on the 4C framework: critical thinking, creativity, collaboration, and communication. It proposes an integrated digital model designed to connect curriculum objectives, interactive learning content, collaborative activity, and continuous assessment within a single pedagogical architecture. The model was structured through the Analysis, Design, Development, Implementation, and Evaluation (ADDIE) cycle and was operationalized through modules for collaborative projects, critical-analysis tasks, creative solution design, digital portfolios, peer assessment, and reflective feedback. The reported quasi-experimental study involved an experimental group (n = 120) and a control group (n = 118). At baseline, the groups displayed nearly identical distributions across low, medium, and high proficiency levels. Following the intervention, the proportion of experimental-group students classified at the high level increased from 12.5% to 37.5%, whereas the corresponding increase in the control group was from 11.9% to 16.1%. An exploratory re-analysis of the rounded post-intervention frequencies indicated a statistically significant association between group membership and proficiency level, \u03c7\u00b2(2, N = 238) = 21.35, p < .001, Cram\u00e9r\u2019s V = .30. The findings support the pedagogical value of purposefully designed digital environments when technology is aligned with active learning, authentic problem solving, collaboration, formative assessment, and teacher mediation. The paper concludes with recommendations for curriculum integration, teacher professional development, ethical data governance, inclusive access, and further research.",
+    "topics": [
+      "critical thinking",
+      "creativity",
+      "collaboration",
+      "ethics",
+      "future skills"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.85,
+    "audience": "educator"
+  },
+  {
+    "id": "src-enhancing-enthusiasm-for-stem-education-with-ai-domain-specific-chatbot",
+    "title": "Enhancing enthusiasm for STEM education with AI: Domain-specific chatbot as personalized learning assistant",
+    "authors": [
+      "Cilia Ricarda R\u00fccker",
+      "S. Becker"
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.caeo.2025.100315",
+    "url": "https://openalex.org/W4416590547",
+    "openalex_id": "https://openalex.org/W4416590547",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Computers and Education Open",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Generative AI has been increasingly integrated into educational settings for its potential to facilitate personalized learning. However, evidence-based implementation concepts remain essential to realize its pedagogical value. Therefore, this study investigates the educational efficacy of ADA, a domain-specific AI chatbot customized for secondary mathematics education, in enhancing learning outcomes and student engagement. A cluster-randomized controlled study was conducted with 195 ninth-grade students from German secondary schools in authentic classroom settings. The objective of the study was to compare ADA's personalized support against conventional differentiation materials. The intervention targeted the Heron method for estimating square roots in a single-lesson intervention with a pre-post assessment. As one of the few cluster-randomized controlled studies on custom AI chatbots in secondary mathematics education, this investigation assessed both affective and cognitive aspects of learning simultaneously to provide a comprehensive research picture. The findings indicated a high degree of student acceptance across the dimensions of the Technology Acceptance Model. Additionally, situational interest significantly improved in the chatbot condition. The study found that trends in performance and emotional responses were favorable, while cognitive load increased slightly. The findings emphasize the evident potential of customized AI chatbots to supplement differentiated instruction in the domain of mathematics education. They provide a critical foundation for future research investigating the potential of AI chatbots to enhance student learning through careful integration and customization.",
+    "topics": [
+      "ai literacy"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-extending-computer-science-to-ai-literacy-the-case-for-data-science-educ",
+    "title": "Extending Computer Science to AI Literacy: The Case for Data Science Education",
+    "authors": [
+      "Joanna Schiffman",
+      "Dana Elobaid",
+      "Huifang Zuo",
+      "Kelly Smalenberger",
+      "Jeanne Century"
+    ],
+    "year": 2026,
+    "doi": "10.3390/educsci16091369",
+    "url": "https://openalex.org/W7204189643",
+    "openalex_id": "https://openalex.org/W7204189643",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Education Sciences",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "As artificial intelligence (AI) becomes increasingly embedded in schools, workplaces, and everyday digital systems, K-12 computer science education faces a growing question: how should students be taught about AI and prepared to engage with it? AI literacy frameworks emphasize competencies beyond programming and algorithmic thinking, including understanding how AI systems operate, evaluating their outputs, and recognizing their limitations and ethical implications. This article develops a conceptual argument that data science education offers an important pathway for preparing students for AI because many contemporary AI systems are grounded in data. Drawing on literature in AI literacy, computer science education, and data science education, as well as our research on high school data science curricula and implementation in Utah and Virginia, this article examines how data science is emerging across courses, curricula, and state-level initiatives. The analysis highlights variation in instructional emphasis, course placement, student access, and teacher preparation needs. It argues that data science can extend computer science education by creating interdisciplinary, data-centered opportunities for students to encounter computing concepts in applied contexts and develop the foundational understanding needed to engage critically and responsibly with AI.",
+    "topics": [
+      "ai literacy",
+      "data literacy",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 1.0,
+    "audience": "educator"
+  },
+  {
+    "id": "src-investigating-pedagogical-technological-and-school-factors-underpinning",
+    "title": "Investigating pedagogical, technological and school factors underpinning effective \u2018critical thinking curricula\u2019 in K-6 education",
+    "authors": [
+      "Garry Falloon"
+    ],
+    "year": 2023,
+    "doi": "10.1016/j.tsc.2023.101447",
+    "url": "https://openalex.org/W4389509944",
+    "openalex_id": "https://openalex.org/W4389509944",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Thinking Skills and Creativity",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "This study investigated factors underpinning a successful technology-supported classroom curriculum, specifically designed to promote K-6 students\u2019 critical thinking. Video and audio data illustrating 41 students\u2019 application of critical thinking were collected using a unique display recording app installed on iPads. These were timeline analysed using a literature-generated framework comprising Indicators of critical thinking. Interview data were thematically analysed to build knowledge of teacher pedagogical and school factors supporting the curriculum. Data indicated students mostly applied critical thinking for defining and clarifying concepts, presenting reasoned arguments and conclusions, questioning and challenging others\u2019 perspectives, seeking evidence for claims made, and identifying and critiquing assumptions. Results highlight the important contribution of teacher theoretical knowledge, school-wide commitment to a \u2018critical thinking\u2019 curriculum, and common understanding of the broader purpose schooling, as foundational to the curriculum's success. Teaching for critical thinking was facilitated by close alignment between pedagogical, technological, and school environment factors. It was underpinned by a school-wide learning virtues and values framework emphasising students\u2019 future competencies developed from extensive reading of research and learning theory, and was deliberately planned for. It reflected in theory-informed task design, technology selection, and pedagogy. Practice: Critical thinking has been identified in school curricular as an important capability. However, while imperatives and general principles promoting critical thinking in schools are detailed in official documents, few examples exist illustrating how critical thinking can be fostered in K-6 education. Explicit teaching for critical thinking should be considered a priority by teachers at all school levels. Given rapid technological advances such as AI, and implications these hold for students\u2019 critical information literacy, this study provides timely guidance on how explicit teaching for critical thinking might be approached in K-6 education.",
+    "topics": [
+      "critical thinking"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-student-teachers-perceptions-of-the-collaborative-relationships-between",
+    "title": "Student teachers' perceptions of the collaborative relationships between universities and inclusive elementary schools in Indonesia",
+    "authors": [
+      "Rasmitadila Rasmitadila",
+      "Megan Asri Humaira",
+      "Reza Rachmadtullah"
+    ],
+    "year": 2021,
+    "doi": "10.12688/f1000research.74999.4",
+    "url": "https://openalex.org/W4200536181",
+    "openalex_id": "https://openalex.org/W4200536181",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "F1000Research",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Background: The collaborative relationship between universities and inclusive elementary schools has not been maximally practiced. The form of collaboration that universities with inclusive elementary schools have carried out is still limited to the need to complete lecture materials in the semester. There is a gap between the theory and practice obtained by student teachers at universities when they have to teach in inclusive elementary schools. As a result, they have not contributed to solving problems that occur in inclusive elementary schools. The collaborative relationship between inclusive elementary schools and universities directly implies that the success of inclusive education is determined by the competence of student teachers whose universities have successfully educated them in order to teach in inclusive elementary schools. Against the background that the inclusive education system is developing in Indonesia, the researchers investigated student teachers' perceptions at universities about inclusive university-inclusive elementary school collaborative relationships. Methods: During data collection, an online survey and in-depth interviews of student teachers about individual experiences and their ideas about the form of inclusive elementary schools-university partnerships was conducted. The data analysis used is a thematic analysis technique. Result: The result summarizes student teachers' statements, revealed three main themes: provision of inclusive education needs, research, and field practice. The student teachers revealed that the collaborative relationship between universities and inclusive elementary schools is essential to develop holistic, inclusive practices in a collaborative partnership based on input-needs, which has a two-way impact or benefit for both parties. Conclusions: Furthermore, collaborative relationships must be in the form of long-term programs, such as continuous assistance, and adaptation to the development of inclusive education through lecture materials. To achieve inclusive education in Indonesia, we also recommend that the government make policies on multi-sectoral collaboration in order to support inclusive education.",
+    "topics": [
+      "collaboration"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-effect-of-groups-size-on-students-learning-achievement-motivation-cognit",
+    "title": "Effect of groups size on students' learning achievement, motivation, cognitive load, collaborative problem\u2010solving quality, and in\u2010class interaction in an introductory AI course",
+    "authors": [
+      "Zehui Zhan",
+      "Guoqing He",
+      "Tingting Li",
+      "Luyao He",
+      "Siyu Xiang"
+    ],
+    "year": 2022,
+    "doi": "10.1111/jcal.12722",
+    "url": "https://openalex.org/W4293715050",
+    "openalex_id": "https://openalex.org/W4293715050",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Journal of Computer Assisted Learning",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Background Group size is one of the important factors that affect collaborative learning, however, there is no consensus in the literature on how many students should the groups be composed of during the problem\u2010solving process. Objectives This study investigated the effect of group size in a K\u201012 introductory Artificial Intelligence course by comparing the students' cognitive load, learning motivation, collaborative problem\u2010solving quality, and in\u2010classroom interaction between two\u2010 and three\u2010student groups. Methods Forty\u2010eight high school students were randomly assigned to two kinds of groups (i.e., the two\u2010student group, and the three\u2010student group, each consisting of 24 students). During the experiment, Xiaofei robots were used to teach the theoretical and practical content of five AI topics over 6 weeks for 1.5 h each week. Results The ANOVA results indicated that group size mattered in the AI course, the two\u2010student group was more effective in terms of enhancing students' learning motivation and collaborative problem\u2010solving quality, as well as imposing more cognitive load than the three\u2010student group. The advantage was more obvious in the practical problem context. The Lag Sequential Analysis results indicated that more collaborative learning behavioural sequences existed in the two\u2010student group than in the three\u2010student groups. Contribution This research provides empirical evidence and potential guidance for group design in Artificial Intelligence Education. Although group size did not affect students' learning achievement, it affected learning motivation, cognitive load, and problem\u2010solving quality and processes. Two\u2010student groups work better than three\u2010student groups in the AI course.",
+    "topics": [
+      "ai literacy",
+      "collaboration"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-the-practice-and-exploration-of-family-school-collaborative-education-me",
+    "title": "The Practice and Exploration of Family-School Collaborative Education Mechanism",
+    "authors": [
+      "Haiping Chen"
+    ],
+    "year": 2023,
+    "doi": "10.25236/ijnde.2023.052001",
+    "url": "https://openalex.org/W4387426139",
+    "openalex_id": "https://openalex.org/W4387426139",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "International Journal of New Developments in Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "Family and school are interdependent and work together to promote the healthy growth of students. This paper delves into the current problems of family-school collaborative education, and proposes corresponding countermeasures to solve them. Strengthening the mutual connection and cooperation between the two is of great significance for building a good educational ecology, promoting students' comprehensive development, and implementing the fundamental task of cultivating morality and talent. Based on the actual situation in China, this paper summarizes the main achievements of family-school collaborative education in the new era, focuses on the main problems in family-school collaborative education, and explores specific solutions to these problems.",
+    "topics": [
+      "collaboration"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-teachers-professional-development-and-digital-readiness-global-trends-an",
+    "title": "TEACHERS\u2019 PROFESSIONAL DEVELOPMENT AND DIGITAL READINESS: GLOBAL TRENDS AND UKRAINIAN CONTEXT",
+    "authors": [
+      "\u041e\u043a\u0441\u0430\u043d\u0430 \u0412\u0430\u0441\u0438\u043b\u0456\u0432\u043d\u0430 \u041e\u0432\u0447\u0430\u0440\u0443\u043a"
+    ],
+    "year": 2026,
+    "doi": "10.33407/itlt.v113i3.6608",
+    "url": "https://openalex.org/W7166669558",
+    "openalex_id": "https://openalex.org/W7166669558",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Information Technologies and Learning Tools",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-sa",
+    "abstract": "The article analyses teachers\u2019 readiness to use digital self-assessment tools and their impact on teachers' motivation for professional development. International experience and research results on the use of digital tools by teachers are presented. The text discusses various frameworks and documents related to teachers' digital competence, including DigCompEdu: the European Framework for the Digital Competence of Educators; the UNESCO ICT Competency Framework for Teachers; and the AI Competency Framework for Teachers. It also presents international approaches to utilising digital self-assessment tools for motivation and professional development. Additionally, the text highlights Ukrainian teachers' perspectives on using digital tools for self-improvement. In addition, it presents valuable insights into Ukrainian teachers' perspectives on integrating digital tools into their self-development. Limitations in the use of self-assessment tools by domestic teachers are highlighted. The role of such tools in the modern educational environment and in teachers\u2019 working conditions is emphasised. The interrelationships among self-assessment methods, expected results, and their impact on teacher motivation and professional development are summarised and presented, which is a novelty of the study. For this generalisation, the results of surveys conducted in 2023-2025, with the author\u2019s participation, by the scientists of the National Academy of Educational Sciences of Ukraine, were used. Further study of international experience and best foreign and domestic practices of using digital tools for self-assessment and motivation of teachers has the potential to improve existing methods and standards for the professional development of teachers. The results of the study can be used to update professional development programs for teaching staff.",
+    "topics": [
+      "digital competence"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.3,
+    "audience": "educator"
+  },
+  {
+    "id": "src-attitudes-and-tendencies-of-students-taking-guitar-education-in-music-ed",
+    "title": "Attitudes and Tendencies of Students Taking Guitar Education in Music Education Department Towards Memorizing the Guitar Pieces",
+    "authors": [
+      "Engin Bayra",
+      "Emre Baysan"
+    ],
+    "year": 2021,
+    "doi": null,
+    "url": "https://openalex.org/W4221141653",
+    "openalex_id": "https://openalex.org/W4221141653",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Gazi Journal of Education Sciences",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "In this study, it was determined that the informatics ethics level of the students who continue their education at secondary education level throughout the province of Sinop. It is aimed to determine whether there is a statistically significant difference according to gender, grade level, school type, and information technology usage preferences variables. Since it is aimed to describe the informatics ethics levels of the study group students as they are, the survey model, one of the quantitative research methods, was used in the research. In the 2020-2021 academic year, students studying at secondary level throughout the province of Sinop constitute the universe of the research. The scale was delivered to all students online and feedback was received from 818 students. 412 of these students are female and 406 of them are male students. When examined in terms of grade level, it was determined that 242 students were in 9th grade, 222 students were in 10th grade, 172 students were in 11th grade, and 182 students were in 12th grades. \u201cReal Life Situation Scenario Information Technologies Scale\u201d developed by Yoon and \u201cInformation Ethics Scale with Real Life Situation Scenarios (GYDSBE)\u201d adapted into Turkish by Ar\u0131kan and Duymaz were used as data collection tools. The scale is a 5-point Likert type and consists of 17 items in four scenarios and 68 items in total. There are six sub-factors in the scale, two items for the \u201cJustice\u201d sub-factor, three items for the \u201cRelativity\u201d sub-factor, two items for the \u201cEgoism\u201d sub-factor, four items for the \u201cMission Knowledge\u201d sub-factor, and three items for the \u201cUtilitarianism\u201d sub-factor and three items for the \u201cEthical Judgment\u201d sub-factor. The collected data were interpreted with statistical analysis programs. According to the results obtained as a result of the research, it was determined that the secondary school students' informatics ethics average score was at the \"Good\" level, the gender status of the students affected their informatics ethical behavior, and the informatics ethics status of female students was better than male students. In terms of school types, it was observed that there was a significant difference in the ethical levels of the students studying in different school types. In addition, it can be said that the students' grade levels and the information technologies they prefer to use the most do not have a purifying or reducing effect on the information ethics levels of the students. Different behavioral tendencies according to gender should be taken into consideration while teaching the subject of informatics ethics and planning in-class activities.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
+  },
+  {
+    "id": "src-development-of-ai-ethics-education-model-based-on-dilemma-discussion",
+    "title": "Development of AI Ethics Education Model Based on Dilemma Discussion",
+    "authors": [
+      "Eungyeong Kim",
+      "Youngjun Lee"
+    ],
+    "year": 2024,
+    "doi": "10.32431/kace.2024.27.5.005",
+    "url": "https://openalex.org/W4404315390",
+    "openalex_id": "https://openalex.org/W4404315390",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "The Journal of Korean Association of Computer Education",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "The rapid development of AI technology is transforming all areas of society innovatively. However, various ethical problems arise by neglecting ethical factors in the development process, because the development subject values economic values over ethical values. In this situation, the subject that can promote ethical development is the public, and the public should have the ability to look at and judge AI from an ethical point of view. Therefore, this study developed an educational model for enhancing AI ethical sensitivity and ethical judgment. The educational model consisted of four stages: setting a dilemma, understanding a dilemma, discussion, and strengthening motivation for practice by combining the AI ethical sensitivity element with the dilemma discussion class model. The developed educational model was verified for validity by 7 ethics education experts and 7 AI education experts, and the level of appropriateness was confirmed by 11 elementary and middle school teachers. The AI ethics education model developed in this study is expected to be usefully used by teachers who want to conduct AI ethics education for elementary and middle school students. Through this, students will be able to understand AI from an ethical point of view and develop ethical judgment.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-the-irreplaceable-teacher-the-human-role-of-the-educator-in-the-smart-sc",
+    "title": "The Irreplaceable Teacher: The Human Role of the Educator in the Smart School",
+    "authors": [
+      "Soheila Karimi",
+      "Maliheh Mirza Ahmadi",
+      "Besharat Mehrnejad"
+    ],
+    "year": 2026,
+    "doi": "10.5281/zenodo.21477890",
+    "url": "https://openalex.org/W7169826601",
+    "openalex_id": "https://openalex.org/W7169826601",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "The present article aims to explain the irreplaceable position of the teacher in the smart school and to analyze the human role of the educator alongside modern educational technologies. The main issue addressed in this article is that the expansion of smart tools in the teaching and learning process, if applied without the conscious, ethical, and pedagogical presence of the teacher, may lead to a decline in human relationships, students\u2019 cognitive dependence, weakness in ethical judgment, and the superficialization of the learning experience. The research method of this article is analytical-descriptive and is based on library studies and credible articles. The findings of the article show that smart technology can play an effective role in personalizing education, providing feedback, analyzing learning data, and increasing educational access; however, it cannot replace the teacher\u2019s emotional presence, pedagogical diagnosis, understanding of complex human situations, and ethical guidance. In the smart school, the teacher is not merely a transmitter of knowledge, but also a guide of thinking, a psychological supporter, a supervisor of learning quality, a guardian of educational justice, and a regulator of the student\u2019s relationship with technology. The conclusion of the article indicates that the desirable future of the smart school is shaped when technology serves the teacher and when the human role of the educator is preserved as the axis of education, meaning, responsibility, and the holistic development of the student.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "educator"
+  },
+  {
+    "id": "src-the-effects-of-medical-ethics-education-centered-on-virtue-based-bioethi",
+    "title": "The Effects of Medical Ethics Education Centered on Virtue-based Bioethics: Focusing on a Perception Survey of a Medical School",
+    "authors": [
+      "Dong-Mi Yoo",
+      "Soo-Jung Kim"
+    ],
+    "year": 2024,
+    "doi": "10.37305/jkba.2024.12.25.2.19",
+    "url": "https://openalex.org/W4406605525",
+    "openalex_id": "https://openalex.org/W4406605525",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "\uc0dd\uba85\uc724\ub9ac",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "As advancements in healthcare technology continue, ethical challenges in clinical and research settings have grown increasingly complex. These challenges highlight the necessity of equipping future physicians with bioethical decision-making skills, empathy, and ethical sensitivity. Virtue ethics, emphasizing character formation and practical wisdom (phronesis), provides a foundational framework for addressing these challenges by integrating humanistic and philosophical approaches into medical practice. Objectives: This study aims to evaluate the effectiveness of a virtue ethics-centered medical ethics curriculum in enhancing medical students' ethical sensitivity, empathy, and bioethical judgment skills. Additionally, it examines students' satisfaction with activity-based learning methods, such as hospital ethics committee role-play and mock IRB activities, and identifies areas for curriculum improvement. Methods: A cross-sectional observational study was conducted with third-year medical students at A Medical School in 2018 and 2019. Data were collected through structured surveys assessing ethical sensitivity, empathy, bioethical decision-making, and overall satisfaction with the curriculum. Factor analysis and independent t-tests were employed for data analysis. Results: The curriculum significantly improved students' ethical sensitivity and empathy, with activity-based learning approaches playing a pivotal role in fostering bioethical decision-making capabilities. Role-play and mock IRB activities received particularly high satisfaction scores, highlighting their practical relevance. However, a slight decline in satisfaction in 2019 revealed areas for improvement in course structure and delivery. Conclusion: A virtue ethics-centered approach to medical ethics education is effective in cultivating ethically competent future physicians who can navigate complex bioethical dilemmas. To enhance the curriculum\u2019s impact, integrating interdisciplinary perspectives from philosophy, sociology, and clinical practice is recommended. Establishing a national framework for standardized bioethics education can further ensure consistency and quality across institutions, preparing students for the ethical complexities of modern medicine. This study underscores the value of virtue ethics in addressing the evolving needs of medical education and contributes to the global discourse on bioethics education.",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-preparing-future-generations-amid-the-development-of-artificial-intellig",
+    "title": "Preparing Future Generations Amid the Development of Artificial Intelligence: A Literature Review of Digital Literacy, Ethics, and Self-Directed Learning among Elementary School Students",
+    "authors": [
+      "Mustakim"
+    ],
+    "year": 2026,
+    "doi": "10.67028/ijes.v2i4.234",
+    "url": "https://openalex.org/W7224832701",
+    "openalex_id": "https://openalex.org/W7224832701",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Indonesian Journal of Education and Science",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "The rapid development of artificial intelligence (AI) is transforming elementary education, creating opportunities for personalized learning while raising concerns about information reliability, ethical responsibility, and student autonomy. This study aimed to synthesize how digital literacy, ethical awareness, and self-directed learning can contribute to preparing elementary school students for AI-integrated education. An integrative literature review was conducted using relevant scholarly publications, primarily published between 2021 and 2026. The literature was examined through qualitative content analysis and thematic synthesis to identify key concepts, recurring findings, educational challenges, and relationships among the three dimensions. The findings indicate that digital literacy requires students to critically evaluate AI-generated information, verify claims, and recognize the limitations of automated systems. Ethical awareness encompasses responsible technology use, privacy protection, fairness, academic integrity, and informed decision-making. Meanwhile, self-directed learning involves setting learning goals, selecting appropriate resources, monitoring understanding, and reflecting on learning outcomes. Although AI can facilitate exploration, feedback, and personalized learning, its educational benefits are not guaranteed and depend on instructional design, teacher guidance, and students\u2019 active engagement. This study proposes an integrated conceptual framework in which digital literacy, ethical awareness, and self-directed learning function as mutually reinforcing dimensions of AI readiness, supported by teachers, schools, and families. The review concludes that preparing elementary school students for an AI-mediated future requires an educational approach that combines critical judgment, ethical responsibility, and learner agency. Further empirical research is needed to validate the framework and examine its applicability across diverse educational contexts.",
+    "topics": [
+      "ai literacy",
+      "digital competence",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 1.0,
+    "audience": "educator"
+  },
+  {
+    "id": "src-educational-technology-and-the-crisis-of-critical-thinking-in-indonesian",
+    "title": "Educational Technology and the Crisis of Critical Thinking in Indonesian Education in the Post-Truth Era",
+    "authors": [
+      "Sansan Saefumillah",
+      "Rizki Mohammad Kalimi",
+      "Annisa Triani Yanuar",
+      "Hapsoh"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://openalex.org/W7219605279",
+    "openalex_id": "https://openalex.org/W7219605279",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "JETech: Journal of Education and Technology",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-sa",
+    "abstract": "The rapid integration of educational technology in Indonesian schools has transformed learning practices, access to information, and patterns of student interaction. However, in the post-truth era characterized by the dominance of emotional narratives, misinformation, and algorithm-driven content this transformation raises critical concerns regarding the erosion of students\u2019 critical thinking skills. This study examines how the use of digital platforms, social media, and AI-based learning systems influences students\u2019 cognitive engagement, information literacy, and evaluative reasoning within the Indonesian educational context. Using a qualitative approach with a critical-analytical perspective, the research explores the tension between technological innovation and epistemic responsibility. The findings indicate that while educational technology enhances accessibility and engagement, it often promotes surface-level learning, rapid content consumption, and dependence on automated answers, potentially weakening deep reflection and analytical judgment. Furthermore, limited digital literacy education exacerbates students\u2019 vulnerability to hoaxes, ideological bias, and unverified information. The study argues for a reorientation of educational technology policies toward fostering critical digital pedagogy, emphasizing reflective inquiry, media literacy, and ethical reasoning. Strengthening teachers\u2019 roles as critical mediators of technology is essential to ensure that digital transformation supports, rather than undermines, the cultivation of critical thinking in Indonesia\u2019s post-truth educational landscape.",
+    "topics": [
+      "critical thinking",
+      "digital competence",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "educator"
+  },
+  {
+    "id": "src-redefining-legal-pedagogy-integrating-ai-tools-without-undermining-human",
+    "title": "Redefining Legal Pedagogy: Integrating AI Tools Without Undermining Human Judgment",
+    "authors": [
+      "Shibanee Acharya",
+      "Ashish Mishra",
+      "Omkar Acharya"
+    ],
+    "year": 2026,
+    "doi": "10.71097/ijsat.v17.i1.10272",
+    "url": "https://openalex.org/W7127054195",
+    "openalex_id": "https://openalex.org/W7127054195",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "International Journal on Science and Technology",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-sa",
+    "abstract": "There is a growing need to analyze the traditional legal pedagogy due to the increasingly emergence of artificial intelligence into legal research, analysis and education at large. This study explores the incorporation of various tools into the legal education system in enhancing learning while on the verge of preserving and nurturing the essential human skills such as ethical reasoning, critical thinking, and professional judgment. The study further examines upon the existing tension between the structured technology and the expansion of human-centric legal suitability, arguing that legal education must evolve to maintain the balance between the two domains. While combining legal theory alongside educational psychology and technological ethics, the research investigates a multidisciplinary framework upon current legal practices across various schools where AI integration is gaining momentum. This estimates how various tools like legal chatbots, predictive analytics, and AI-powered research engines determine student learning outcomes, classroom dynamics, and the legal perception reasoning. The study employs qualitative methods, including interviews with law faculty and students, alongside case studies of institutions that have piloted AI-enhanced curricula. Various studies reveal that Artificial intelligence make it easier to find legal materials and speed up processes, but relying too much on them might make legal decisions less creative, less analytical, and less morally responsible. The study recommends a concept of \"augmented legal pedagogy\" that merges AI technology with human-centred teaching techniques to assemble the legal profession to meet the future needs and ensure it to be more ethical by nature. Hence, to conclude, it is suggested to educators, institutions and regulators to ensure that legal training procedure stays up-to-date with the technology and is still essentially human in the age of AI.",
+    "topics": [
+      "ai literacy",
+      "critical thinking",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-five-minds-for-the-future-reimagining-inclusive-education-in-the-age-of",
+    "title": "FIVE MINDS FOR THE FUTURE: REIMAGINING INCLUSIVE EDUCATION IN THE AGE OF AI",
+    "authors": [
+      "Omar J. Alkhatib",
+      "Francesco Ernesto Alessi Longa",
+      "Somia Shabbir",
+      "Summia Aziz",
+      "Abid Hussain"
+    ],
+    "year": 2026,
+    "doi": "10.66857/f1a4",
+    "url": "https://openalex.org/W7168798809",
+    "openalex_id": "https://openalex.org/W7168798809",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Journal of Innovative Research and Technology",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-nc-nd",
+    "abstract": "This study aims to explore how Howard Gardner\u2019s five minds for the future\u2014disciplined, synthesizing, creating, respectful, and ethical minds\u2014can be reimagined to support inclusive education at the school level in the age of artificial intelligence. It examines how AI-based tools, digital learning environments, and learner-centered classroom practices can promote equity, accessibility, participation, and meaningful learning among diverse school students. A quantitative research design was used, and data were collected from a sample of 400 school students studying in Private and Public schools in the 9th class through a structured questionnaire. The collected data were analyzed using descriptive and inferential statistical techniques, including frequency, percentage, mean, and standard deviation, to interpret students\u2019 responses and identify general trends. The findings suggest that inclusive education in the AI era requires more than access to digital tools; it requires teacher guidance, responsible technology use, cultural sensitivity, and equal learning opportunities. The study concludes that Gardner\u2019s five minds provide a useful framework for building inclusive and future-ready school education where AI supports student diversity, creativity, and meaningful participation rather than replacing human values and teacher judgment.",
+    "topics": [
+      "ai literacy",
+      "creativity",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.75,
+    "audience": "learner"
+  },
+  {
+    "id": "src-critical-education-amidst-the-dominance-of-technology-a-reinterpretation",
+    "title": "Critical Education Amidst the Dominance of Technology: A Reinterpretation of Paulo Freire\u2019s Thought in the Digital Era",
+    "authors": [
+      "Faiqoh Faiqoh",
+      "Bella Adelia Annata",
+      "Rusdiana Navlia"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://openalex.org/W7226052259",
+    "openalex_id": "https://openalex.org/W7226052259",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Comprehensive: Jurnal Ilmu Pendidikan dan Keguruan",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Digitalization has brought about significant changes in the realm of education. Learning processes, previously largely teacher-centered, are evolving to become more interactive, offering students opportunities for independent learning and active participation. This shift is facilitated by the use of various online learning platforms, such as Google Classroom, Moodle, and Edmodo. However, while information has become increasingly accessible, there are challenges that require attention: the difficulty of filtering vast amounts of data, the spread of emotionally driven opinions, and the assumption that information popular on digital media is inherently true. If not addressed properly, these conditions can undermine an individual's capacity for critical thinking and ethical judgment. Therefore, digital education needs to be underpinned by a critical philosophical approach; this ensures that it not only enhances technological proficiency but also fosters social, cultural, and moral awareness. Freire\u2019s concepts such as the culture of silence, dehumanization, conscientization, and critical consciousness remain relevant to contemporary learning. Freire criticized the \"banking\" model of education, which positions students merely as passive recipients of information from the teacher. Instead, he proposed a liberating education that encourages students to engage in dialogue, express their views boldly, think independently, and play an active role in social change. Based on these ideas, four strategies can be implemented for critical education in the digital era: project-based learning and collaborative discussion; creativity development through a \"deep learning\" approach; the use of digital technology as a learning aid under teacher guidance; and the integration of deep learning principles with traditional pesantren (Islamic boarding school) teaching methods, such as sorogan and bandongan.",
+    "topics": [
+      "critical thinking",
+      "creativity",
+      "collaboration",
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "learner"
+  },
+  {
+    "id": "src-teacher-ethics-and-teaching-quality-in-scandinavian-schools-new-reflecti",
+    "title": "Teacher Ethics and Teaching Quality in Scandinavian Schools: New Reflections, Future Challenges, and Global Impacts",
+    "authors": [
+      "Lars Emmerik Damgaard Knudsen",
+      "Merete Wiberg",
+      "Karen Bjerg Petersen",
+      "Lisbeth Haastrup"
+    ],
+    "year": 2023,
+    "doi": "10.4324/9781003407775",
+    "url": "https://openalex.org/W4389567307",
+    "openalex_id": "https://openalex.org/W4389567307",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Routledge eBooks",
+    "source_type": "book",
+    "license": null,
+    "abstract": "In this chapter, I will propose two epochal key questions for Danish teacher education by providing a careful description of the background and reasons for each suggestion. I acknowledge that many other issues are also important and that future developments might render these key questions outdated. Nonetheless, they form what Thomas H\u00f8jrup (2003) has termed a problematique, denoting insolvable but characteristic and formative questions and, in the context of Danish teacher education, are significant for the role of teachers today. 1. With a departure in a combination of Klafki\u2019s key questions of \u2018the ecological crisis\u2019 and \u2018peace,\u2019 I suggest an ethical awareness when teaching about global crises is addressed in Danish teacher education. The multiple world crisis forces teachers into an ethical dilemma of what and how to talk about these issues with the students. This issue concerns the development of teachers\u2019 ethical awareness and judgment when pedagogically deciding the proportionality of how to present and discuss global crises (such as financial or ecological crises, pandemics, and war) without either traumatizing or harming students or mollycoddling them. In a survey of 13,679 children in 23 countries conducted by UNICEF, 41.2 % of respondents said they feared climate change (UNICEF, 2018), which, according to Susan Clayton (2020) and Maria Ojala (2012), can lead to mental health issues. 2. With a departure from Klafki\u2019s key question of \u2018communication technologies,\u2019 I suggest teachers\u2019 critical uses of online teaching platforms, which threaten the teachers\u2019 professional and ethical judgment. Online platform solutions have been mandatory but are now voluntary in Danish schools; meanwhile, research has criticized the intense digitalization in Danish schools, arguing that the autonomy of teachers is being lost, leading to a homogenization of teaching methods and narrowly steering teaching through performance appraisals. In an international review, Tamborg et al. (2017) documented issues with the implementation of online teaching platforms. Recently, the new Danish Minister of Education, Mathias Tesfaye, has entered the debate on digitalization in Danish schools, expressing a critical stance on the rise of computer-based teaching (Dresling, 2023). A similar tendency is seen in Sweden where the Minister of Education claims digitalization in schools is a failed experiment and will now invest in making learning materials on paper available to teachers (Edholm, 2022).",
+    "topics": [
+      "ethics"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-moral-resilience-of-generation-z-students-in-responding-to-digital-fomo",
+    "title": "MORAL RESILIENCE OF GENERATION Z STUDENTS IN RESPONDING TO DIGITAL FOMO THROUGH MURAQABAH STRENGTHENING BY ISLAMIC RELIGIOUS EDUCATION TEACHERS",
+    "authors": [
+      "Amma Ainun",
+      "Luthfiyah Luthfiyah",
+      "Ihlas Ihlas"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://openalex.org/W7242362200",
+    "openalex_id": "https://openalex.org/W7242362200",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Edukasi Islami: Jurnal Pendidikan Islam",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "Digital Fear of Missing Out (FOMO) among Generation Z students concerns not only social media use but also the need for peer acceptance and the fear of being excluded from friends\u2019 activities. This study examines students\u2019 experiences of digital FOMO, Islamic Religious Education (PAI) teachers\u2019 practices for strengthening muraqabah, and students\u2019 interpretations of muraqabah in digital decision-making. A qualitative phenomenological approach was conducted in four schools in Belo Selatan, Bima Regency, involving 33 informants: 20 Generation Z students, four PAI teachers, four school representatives, and five parents. Data were collected through interviews, observations, and documentation and analyzed through data condensation, data display, and conclusion drawing and verification. The findings indicate that experiences suggestive of FOMO include concern about being considered \u201cout of date,\u201d disappointment when excluded from content creation, and a desire to join peers\u2019 digital activities. PAI teachers sought to strengthen muraqabah through reminders of Allah\u2019s watchfulness, guidance on adab, trustworthiness and honesty, and advice on responsible technology use. Students could explain muraqabah and reported considering religious values before joining certain online activities; however, some also acknowledged difficulty regulating phone use. The evidence therefore more clearly demonstrates spiritual awareness, moral judgment, and reported self-regulatory efforts than stable and sustained moral resilience. Islamic Digital Well-Being serves as an interpretive lens for examining digital responsibility through spiritual awareness, ethical judgment, self-regulation, and balance with educational and religious responsibilities.",
+    "topics": [
+      "self-regulation",
+      "ethics",
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.9,
+    "audience": "learner"
+  },
+  {
+    "id": "src-flexibility-and-resilience-are-essential-legal-skills",
+    "title": "Flexibility and Resilience are Essential Legal Skills",
+    "authors": [
+      "Margie Alsbrook"
+    ],
+    "year": 2025,
+    "doi": null,
+    "url": "https://openalex.org/W7125762265",
+    "openalex_id": "https://openalex.org/W7125762265",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "bepress Legal Repository",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "The legal profession is facing an era of change driven by technological advancements, environmental crises, shifting client expectations, and evolving societal norms. This article argues that flexibility and resilience are not just positive personality traits but essential legal skills that should be intentionally cultivated in law school curricula. By integrating adaptability into legal education\u2014through emphasizing the evolving nature of law, incorporating interdisciplinary approaches, reshaping assessments, and fostering collaborative learning\u2014law schools can better equip students to navigate an unpredictable future. Encouraging law students to embrace flexibility and resilience as a professional skill will not only enhance their long-term success but also strengthen the legal profession\u2019s ability to lead in times of transformation.",
+    "topics": [
+      "collaboration",
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-multidimensional-socio-economic-status-and-cognitive-resilience-among-se",
+    "title": "MULTIDIMENSIONAL SOCIO-ECONOMIC STATUS AND COGNITIVE RESILIENCE AMONG SECONDARY SCHOOL STUDENTS IN IKERE LOCAL GOVERNMENT AREA, NIGERIA: A MEDIATION ANALYSIS",
+    "authors": [
+      "Kehinde Sanni",
+      "Elizabeth Aarinola Ogundana"
+    ],
+    "year": 2026,
+    "doi": null,
+    "url": "https://openalex.org/W7250669216",
+    "openalex_id": "https://openalex.org/W7250669216",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "FUOYE INTERNATIONAL JOURNAL OF EDUCATION",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "What role does cognitive resilience play in the link between socio\u2011economic background and school performance? This study explored that question among secondary school students in Ikere Local Government Area, Ekiti State, Nigeria. Socio\u2011economic status (SES) was treated as a mix of four elements: parents\u2019 education, household income, parents\u2019 jobs, and family or community social support. Cognitive resilience was measured using four subscales \u2013 adaptability, persistence, coping, and emotional regulation \u2013 taken from the Academic Resilience Scale. Data from a cross\u2011sectional sample of 300 students were analysed with multiple regression and structural equation modelling (following Baron & Kenny\u2019s mediation framework). The results showed no significant direct effect of SES on either cognitive resilience or academic performance. Nor did cognitive resilience mediate the SES\u2011achievement relationship. These null findings suggest that within this Nigerian context, cognitive resilience grows largely independently of material wealth, probably nourished by communal support, fairly uniform schooling, and culturally familiar ways of dealing with hardship. Consequently, raising SES alone may not improve student outcomes unless resilience\u2011building becomes a deliberate part of education policy \u2013 for example, through curriculum changes, teacher training, and psychosocial programmes.",
+    "topics": [
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "educator"
+  },
+  {
+    "id": "src-a-longitudinal-cohort-study-observed-increasing-perfectionism-and-declin",
+    "title": "A longitudinal cohort study observed increasing perfectionism and declining resilience, ambiguity tolerance and calling during medical school which is not explained by student personality",
+    "authors": [
+      "Diann S. Eley",
+      "Janni Leung",
+      "Kevin M. Cloninger"
+    ],
+    "year": 2022,
+    "doi": "10.1186/s12909-022-03850-5",
+    "url": "https://openalex.org/W4308842530",
+    "openalex_id": "https://openalex.org/W4308842530",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "BMC Medical Education",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by",
+    "abstract": "BACKGROUND: The medical degree is a long and challenging program, not just academically, but regarding the expectations engrained in the culture of medical education. The recent proliferation of literature on the poor mental well-being among students suggests a dilemma that often lays the onus on students to improve their health. The link between personality and vulnerability to psychological distress is acknowledged. This longitudinal study looked at personality in 1st-year and changes in levels of certain psychological traits, as proxy indicators of well-being, in 4th-year. We aimed to determine to what extent changes in psychological traits over time may be attributed to personality. METHODS: Medical students completed surveys at the start (1st-year: baseline) and finish (4th-year: follow-up) of their medical degree (N = 154). Temperament and character personality, Perfectionism-Concern over mistakes (CoM), Ambiguity Tolerance, Resilience, Calling to medicine, and demographic variables were measured. Paired t-tests compared changes in psychological traits from baseline to follow-up. Linear regression examined whether personality at baseline would predict levels of psychological traits at follow-up. RESULTS: The temperament and character profile of the sample was as expected, and congruent with previous studies, which describe a mature personality. Over four years, levels of Perfectionism-CoM significantly increased, while Resilience, Ambiguity Tolerance and Calling to medicine decreased. Harm Avoidance, Persistence, Self-Directedness and Cooperativeness at baseline significantly predicted levels of these traits at follow-up, but effect sizes were weak. Correlations were in the expected direction and weak. CONCLUSIONS: Most commencing medical students, including this cohort, have mature personalities with an industrious temperament and an adaptable character. Yet over four years of medicine, Ambiguity Tolerance, Resilience and Calling declined while Perfectionism-CoM, already elevated at baseline, continued to increase to the final year. Of concern is the increased perfectionism that is strongly associated with poor mental health and psychological distress. The findings suggest a closer look at the entirety of the education environment and how its culture, including secondary school and the medical school admissions processes may influence these trends in students. As medical educators we should question why the pathway to medicine places such unhealthy pressure on students who aspire to be doctors.",
+    "topics": [
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-mentoring-for-resilience-and-mentality-strengthening-the-adversity-quoti",
+    "title": "Mentoring for Resilience and Mentality: Strengthening the Adversity Quotient of Senior High School Students Toward Sustainable Development Goals (SDGs)",
+    "authors": [
+      "Khalid D. Daud"
+    ],
+    "year": 2025,
+    "doi": null,
+    "url": "https://openalex.org/W7220159419",
+    "openalex_id": "https://openalex.org/W7220159419",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "ASEAN Journal of Community and Special Needs Education",
+    "source_type": "peer_reviewed_article",
+    "license": "cc-by-sa",
+    "abstract": "This study explored the impact of a structured mentoring program on improving the Adversity Quotient (AQ\u00ae) of senior high school students at Rufo dela Cruz Integrated School in the Philippines. Implemented during the Discipline and Ideas in Social Sciences (DISS) classes, the one-week program integrated mentoring strategies, reflection activities, and civic responsibility lessons to strengthen students\u2019 resilience, confidence, and coping mechanisms. Using a quasi-experimental design with pre- and post-assessment, the findings revealed a significant enhancement in students\u2019 ability to manage academic and personal challenges after the mentoring intervention. The results affirm that guided mentoring effectively develops learners\u2019 adaptability and emotional strength, fostering positive attitudes toward learning and self-development. This initiative aligns with Sustainable Development Goal 4 (Quality Education) by promoting inclusive and supportive learning environments that empower adolescents to thrive despite adversities.",
+    "topics": [
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.6,
+    "audience": "learner"
+  },
+  {
+    "id": "src-psychological-characteristics-of-stress-manifestations-in-high-school-st",
+    "title": "PSYCHOLOGICAL CHARACTERISTICS OF STRESS MANIFESTATIONS IN HIGH SCHOOL STUDENTS",
+    "authors": [
+      "Natalia Kosheleva",
+      "Iryna Trenbach"
+    ],
+    "year": 2024,
+    "doi": "10.32782/psych.studies/2024.2.6",
+    "url": "https://openalex.org/W4401688612",
+    "openalex_id": "https://openalex.org/W4401688612",
+    "semantic_scholar_id": null,
+    "eric_id": null,
+    "publisher": "Psychological Studies",
+    "source_type": "peer_reviewed_article",
+    "license": null,
+    "abstract": "The article discusses an important issue of stress among high school students. It identifies that adolescence can be accompanied by significant stress due to substantial changes in physical, emotional, social, and psychological development. The main stress factors for high school students are identified as grades, tests, homework, transitioning to the next grade, entering higher education after school, relationships with classmates and teachers, peer rejection, lack of friends and recognition, social interactions, unrequited love, appearance issues, self-acceptance, among others. It is noted that high school students with low stress resilience may exhibit psychological traits such as heightened anxiety, limited adaptability, ineffective emotional regulation, low self-esteem, heightened perfectionism, and tendencies towards social isolation. The article analyzes the manifestations and consequences of stress among male adolescents. The study hypothesizes that there is a connection between stress resilience of high school students and their levels of anxiety and adaptability. To test this hypothesis, an empirical study was conducted using psychodiagnostic methods: the \"Stress Resilience Questionnaire\" by Holmes- Rahe, the \"State-Trait Anxiety Inventory\" by Spielberger-Hanin, and the \"Self-Assessment of Psychological Adaptability\" by N. P. Fetiskin, V. V. Kozlov, G. M. Manuilov. The study involved both quantitative and qualitative analysis of the results obtained. Using correlation analysis, a statistically significant inverse correlation was found between stress resilience and anxiety, and a direct statistically significant correlation was found between stress resilience and adaptability, thus confirming the hypothesis. Based on the research findings, a proposal for developing a psychocorrective program to enhance stress resilience in high school students is suggested, which could be utilized by school psychologists.",
+    "topics": [
+      "resilience"
+    ],
+    "status": "candidate",
+    "created_at": "2026-12-28",
+    "reviewed_at": null,
+    "relevance_score": 0.45,
+    "audience": "learner"
   }
 ]
