@@ -973,6 +973,27 @@ function sourceLink(source) {
   return wrapper;
 }
 
+// The evidence path is only a path if each claim leads to its own source. The
+// source panel lists them all, but does not say which claim rests on which.
+function claimSources(claim, sourceMap) {
+  const list = document.createElement("ul");
+  list.className = "claim-sources";
+  list.setAttribute("aria-label", "Quelle dieser Aussage");
+  for (const id of claim.source_ids || []) {
+    const source = sourceMap.get(id);
+    if (!source) continue;
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    setSafeHref(link, source.url);
+    link.target = "_blank";
+    link.rel = "noreferrer";
+    link.textContent = source.title;
+    item.append("Quelle: ", link, ` (${source.publisher}, ${source.year ?? "Jahr unbekannt"})`);
+    list.append(item);
+  }
+  return list;
+}
+
 function renderLp21Comparison() {
   if (!els.lp21TableBody || !els.lp21Radar) return;
 
@@ -1842,7 +1863,7 @@ function renderDetail() {
     statement.textContent = claim.statement;
     const meta = document.createElement("small");
     meta.textContent = claimMetaText(claim);
-    claimEl.append(statement, meta);
+    claimEl.append(statement, meta, claimSources(claim, sourceMap));
     evidencePanel.append(claimEl);
   }
   if (contradictingClaims.length) {
@@ -1856,7 +1877,7 @@ function renderDetail() {
       statement.textContent = claim.statement;
       const meta = document.createElement("small");
       meta.textContent = claimMetaText(claim);
-      claimEl.append(statement, meta);
+      claimEl.append(statement, meta, claimSources(claim, sourceMap));
       evidencePanel.append(claimEl);
     }
   }

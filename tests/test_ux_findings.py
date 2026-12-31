@@ -1,0 +1,44 @@
+"""Regression tests for the findings of the UX audit of 2026-12-31.
+
+Each class names the check it guards (audit/findings/2026-12-31-<ID>.md).
+Markup order, wiring and colour values are pinned here; focus, scrolling and
+the rendered result are exercised in a browser by
+audit/evidence/2026-12-31-wave1-verify.mjs.
+"""
+
+from __future__ import annotations
+
+import re
+import unittest
+from pathlib import Path
+
+SITE = Path(__file__).resolve().parents[1] / "site"
+INDEX_HTML = (SITE / "index.html").read_text(encoding="utf-8")
+APP_JS = (SITE / "assets" / "app.js").read_text(encoding="utf-8")
+STYLES = (SITE / "assets" / "styles.css").read_text(encoding="utf-8")
+SUBMIT_CSS = (SITE / "assets" / "submit.css").read_text(encoding="utf-8")
+ARCH_CSS = (SITE / "assets" / "architektur.css").read_text(encoding="utf-8")
+
+
+def function_body(name: str) -> str:
+    match = re.search(rf"function {name}\([^\n]*\) \{{\n(.*?)\n\}}", APP_JS, re.DOTALL)
+    assert match, f"{name} not found in app.js"
+    return match.group(1)
+
+
+def rule(css: str, selector: str) -> str:
+    match = re.search(rf"^{re.escape(selector)} \{{(.*?)\}}", css, re.DOTALL | re.MULTILINE)
+    assert match, f"{selector} not found"
+    return match.group(1)
+
+
+class EvidencePathTests(unittest.TestCase):
+    """USE-006: every claim names and links its own source."""
+
+    def test_supporting_and_contradicting_claims_show_their_sources(self) -> None:
+        self.assertEqual(function_body("renderDetail").count("claimSources(claim, sourceMap)"), 2)
+
+    def test_claim_sources_link_the_records_named_by_the_claim(self) -> None:
+        body = function_body("claimSources")
+        self.assertIn("claim.source_ids", body)
+        self.assertIn("setSafeHref(link, source.url)", body)
