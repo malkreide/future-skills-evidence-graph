@@ -133,3 +133,15 @@ class SharedLinkTests(unittest.TestCase):
 
         params = {"search" if key == "q" else key for key in keys("URL_PARAM_MAP")}
         self.assertEqual(params, keys("FILTER_DEFAULTS"))
+
+
+class EducatorViewTests(unittest.TestCase):
+    """USE-010: "not applicable" is never shown as zero gaps."""
+
+    def test_educator_tiles_show_a_dash_and_the_reason(self) -> None:
+        body = function_body("renderLp21Comparison")
+        branch = body.split('if (currentAudience() === "educator") {')[1].split("return;")[0]
+        self.assertIn('tile.textContent = "–"', branch)
+        self.assertNotRegex(branch, r'textContent = "0')
+        self.assertIn('els.lp21SummaryNote.hidden = currentAudience() !== "educator"', body)
+        self.assertIn('id="lp21SummaryNote"', INDEX_HTML)

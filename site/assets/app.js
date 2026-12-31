@@ -54,6 +54,7 @@ const els = {
   lp21Average: document.querySelector("#lp21Average"),
   lp21GapCount: document.querySelector("#lp21GapCount"),
   lp21MappingCount: document.querySelector("#lp21MappingCount"),
+  lp21SummaryNote: document.querySelector("#lp21SummaryNote"),
   resetFilters: document.querySelector("#resetFilters"),
   filterSummary: document.querySelector("#filterSummary"),
   themeToggle: document.querySelector("#themeToggle"),
@@ -1011,14 +1012,14 @@ function renderLp21Comparison() {
   if (!els.lp21TableBody || !els.lp21Radar) return;
 
   const skillMap = byId(state.skills);
+  if (els.lp21SummaryNote) els.lp21SummaryNote.hidden = currentAudience() !== "educator";
 
   // Lehrplan 21 is a learner curriculum; the educator perspective is anchored to
   // the UNESCO AI Competency Framework for Teachers instead, so the LP21 view does
   // not apply when only educators are shown.
   if (currentAudience() === "educator") {
-    els.lp21Average.textContent = "0.00";
-    els.lp21GapCount.textContent = "0";
-    els.lp21MappingCount.textContent = "0";
+    // Not applicable, which is not the same as zero gaps.
+    for (const tile of [els.lp21Average, els.lp21GapCount, els.lp21MappingCount]) tile.textContent = "–";
     els.lp21TableBody.replaceChildren();
     const row = document.createElement("tr");
     const cell = document.createElement("td");
@@ -1044,7 +1045,7 @@ function renderLp21Comparison() {
   // scripts/common.py (lp21_coverage_label). A second cut-off here would make
   // this tile disagree with the labels shown in the matrix and the table.
   const gapCount = mappings.filter((mapping) => mapping.coverage_label === "Zukunftsluecke").length;
-  els.lp21Average.textContent = average.toFixed(2);
+  els.lp21Average.textContent = mappings.length ? average.toFixed(2) : "–";
   els.lp21GapCount.textContent = String(gapCount);
   els.lp21MappingCount.textContent = String(mappings.length);
 

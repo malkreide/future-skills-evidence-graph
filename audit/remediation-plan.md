@@ -22,7 +22,7 @@ USE-007 und USE-010 sind low, aber klein und verfälschen Aussagen. USE-008 komm
       Erster Schritt: `.submit-btn`: `color: var(--surface)` statt `#fff`.
 - [x] **USE-007** Fünf Filter fehlen im geteilten Link (low, S) — [Finding](findings/2026-12-31-USE-007.md)
       Erster Schritt: `syncStateToUrl()` über `URL_PARAM_MAP` laufen lassen, damit Lesen und Schreiben dieselbe Liste verwenden. Test ergänzen, der jeden Filter hin und zurück prüft.
-- [ ] **USE-010** Lehrenden-Sicht meldet «0 Zukunftslücken» (low, S) — [Finding](findings/2026-12-31-USE-010.md)
+- [x] **USE-010** Lehrenden-Sicht meldet «0 Zukunftslücken» (low, S) — [Finding](findings/2026-12-31-USE-010.md)
       Erster Schritt: Kacheln auf «–» setzen und mit «gilt nur für Lernende» beschriften, oder den ganzen Bereich ausblenden.
 - [ ] **USE-008** Suche und Ergebnis liegen mehrere Bildschirme auseinander (high, M) — [Finding](findings/2026-12-31-USE-008.md)
       Erster Schritt: Skill-Liste und Detail direkt unter «Filter & Suche» stellen.
