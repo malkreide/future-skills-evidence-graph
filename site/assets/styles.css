@@ -246,6 +246,33 @@ select {
   margin-top: 8px;
 }
 
+.intro-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.intro-details summary,
+.mapping-details summary {
+  color: var(--green);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 24px;
+}
+
+.intro-details[open] summary {
+  margin-bottom: 10px;
+}
+
+.mapping-details {
+  margin-top: 14px;
+}
+
+.lp21-comparison {
+  scroll-margin-top: 14px;
+}
+
 .intro-more a {
   color: var(--green);
   font-size: 14px;
@@ -473,8 +500,7 @@ select {
 
 @media (min-width: 720px) {
   .toolbar-fields label:first-child {
-    grid-column: auto;
-    min-width: 220px;
+    grid-column: span 2;
   }
 }
 

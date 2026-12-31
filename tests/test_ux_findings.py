@@ -145,3 +145,17 @@ class EducatorViewTests(unittest.TestCase):
         self.assertNotRegex(branch, r'textContent = "0')
         self.assertIn('els.lp21SummaryNote.hidden = currentAudience() !== "educator"', body)
         self.assertIn('id="lp21SummaryNote"', INDEX_HTML)
+
+
+class ResultNextToSearchTests(unittest.TestCase):
+    """USE-008: the skill list follows the search, the overview comes after."""
+
+    def test_section_order(self) -> None:
+        order = [
+            INDEX_HTML.index(marker)
+            for marker in ('id="searchInput"', 'id="skillList"', 'id="metricSkills"', 'id="reviewFunnel"', 'id="lehrplan21"')
+        ]
+        self.assertEqual(order, sorted(order))
+
+    def test_search_field_spans_columns_instead_of_outgrowing_one(self) -> None:
+        self.assertNotRegex(STYLES, r"\.toolbar-fields label:first-child \{[^}]*min-width")
