@@ -2,6 +2,7 @@
   {
     "id": "claim-ai-literacy-human-centered",
     "statement": "AI literacy for students should include understanding AI capabilities, limitations, ethical implications, and human-centered use.",
+    "statement_de": "KI-Kompetenz von Lernenden sollte umfassen, dass sie M\u00f6glichkeiten, Grenzen und ethische Folgen von KI sowie deren menschenzentrierte Nutzung verstehen.",
     "source_ids": [
       "src-unesco-ai-competency-students-2024",
       "src-long-magerko-ai-literacy-2020"
@@ -59,6 +60,7 @@
   {
     "id": "claim-k12-ai-big-ideas",
     "statement": "K-12 learners benefit from age-appropriate concepts about perception, representation, learning, natural interaction, and societal impact of AI.",
+    "statement_de": "Lernende von Kindergarten bis Sekundarstufe II profitieren von altersgerechten Konzepten zu Wahrnehmung, Repr\u00e4sentation, Lernen, nat\u00fcrlicher Interaktion und gesellschaftlicher Wirkung von KI.",
     "source_ids": [
       "src-touretzky-k12-ai-guidelines-2019"
     ],
@@ -117,6 +119,7 @@
   {
     "id": "claim-digital-competence-information-literacy",
     "statement": "Digital competence includes finding, evaluating, managing, communicating, creating, and safely using digital information.",
+    "statement_de": "Digitale Kompetenz umfasst, digitale Informationen zu finden, zu beurteilen, zu verwalten, zu kommunizieren, zu erstellen und sicher zu nutzen.",
     "source_ids": [
       "src-eu-digcomp-22-2022"
     ],
@@ -174,6 +177,7 @@
   {
     "id": "claim-critical-thinking-ai-outputs",
     "statement": "Generative AI use in education increases the need for learners to question output reliability, provenance, bias, and appropriateness.",
+    "statement_de": "Der Einsatz generativer KI in der Bildung macht es wichtiger, dass Lernende Zuverl\u00e4ssigkeit, Herkunft, Verzerrungen und Angemessenheit der Ergebnisse hinterfragen.",
     "source_ids": [
       "src-unesco-genai-guidance-2023",
       "src-us-ed-ai-future-teaching-learning-2023"
@@ -232,6 +236,7 @@
   {
     "id": "claim-ai-child-rights-ethics",
     "statement": "Children need developmentally appropriate understanding of AI rights, safety, privacy, inclusion, and accountability issues.",
+    "statement_de": "Kinder brauchen ein entwicklungsgerechtes Verst\u00e4ndnis von Rechten, Sicherheit, Privatsph\u00e4re, Inklusion und Verantwortlichkeit im Zusammenhang mit KI.",
     "source_ids": [
       "src-unicef-ai-children-policy-2021",
       "src-unesco-ai-competency-students-2024"
@@ -289,6 +294,7 @@
   {
     "id": "claim-trustworthy-ai-risk-reasoning",
     "statement": "Trustworthy AI requires identifying, measuring, and managing risks, which can be translated into learner-facing ethical technology judgment.",
+    "statement_de": "Vertrauensw\u00fcrdige KI verlangt, Risiken zu erkennen, zu messen und zu steuern. Das l\u00e4sst sich f\u00fcr Lernende in ethische Technikurteilskraft \u00fcbersetzen.",
     "source_ids": [
       "src-nist-ai-rmf-2023"
     ],
@@ -346,6 +352,7 @@
   {
     "id": "claim-student-agency-transformative-competencies",
     "statement": "Future-oriented education frameworks emphasize student agency, responsibility, creating new value, reconciling tensions, and taking action.",
+    "statement_de": "Zukunftsorientierte Bildungsrahmen betonen die Handlungsf\u00e4higkeit der Lernenden, Verantwortung, das Schaffen neuer Werte, den Umgang mit Spannungen und das Handeln.",
     "source_ids": [
       "src-oecd-learning-compass-2030",
       "src-oecd-future-education-skills-2030"
@@ -405,6 +412,7 @@
   {
     "id": "claim-learning-science-metacognition",
     "statement": "Learning science identifies metacognition and self-regulation as important for transfer, adaptive learning, and deeper understanding.",
+    "statement_de": "Die Lernforschung sieht Metakognition und Selbstregulation als wichtig f\u00fcr Transfer, anpassungsf\u00e4higes Lernen und tieferes Verst\u00e4ndnis.",
     "source_ids": [
       "src-nap-how-people-learn-ii-2018"
     ],
@@ -461,6 +469,7 @@
   {
     "id": "claim-creative-thinking-assessable",
     "statement": "Creative thinking can be defined and assessed as a learnable capability rather than treated only as innate talent.",
+    "statement_de": "Kreatives Denken l\u00e4sst sich als erlernbare F\u00e4higkeit definieren und erfassen, statt nur als angeborenes Talent zu gelten.",
     "source_ids": [
       "src-oecd-creative-thinking-pisa-2024"
     ],
@@ -517,6 +526,7 @@
   {
     "id": "claim-labor-market-analytical-ai-resilience",
     "statement": "Labor-market forecasts point to rising importance of analytical thinking, AI and big data, resilience, flexibility, and lifelong learning.",
+    "statement_de": "Arbeitsmarktprognosen weisen auf eine wachsende Bedeutung von analytischem Denken, KI und Big Data, Resilienz, Flexibilit\u00e4t und lebenslangem Lernen hin.",
     "source_ids": [
       "src-wef-future-jobs-2025"
     ],
@@ -575,6 +585,7 @@
   {
     "id": "claim-collaboration-social-contract",
     "statement": "Education for shared futures emphasizes cooperation, collective problem solving, and social responsibility.",
+    "statement_de": "Bildung f\u00fcr eine gemeinsame Zukunft betont Zusammenarbeit, gemeinsames Probleml\u00f6sen und soziale Verantwortung.",
     "source_ids": [
       "src-unesco-reimagining-futures-education-2021"
     ],
@@ -631,6 +642,7 @@
   {
     "id": "claim-data-literacy-digital-problem-solving",
     "statement": "Digital problem solving and information competence require interpreting data, using digital tools, and judging the limits of digitally mediated evidence.",
+    "statement_de": "Digitales Probleml\u00f6sen und Informationskompetenz verlangen, Daten zu interpretieren, digitale Werkzeuge zu nutzen und die Grenzen digital vermittelter Evidenz zu beurteilen.",
     "source_ids": [
       "src-eu-digcomp-22-2022",
       "src-wef-future-jobs-2025"
@@ -689,6 +701,7 @@
   {
     "id": "claim-ai-education-teacher-augmentation",
     "statement": "AI in education is most defensible when it augments human teaching and learning judgment rather than replacing human responsibility.",
+    "statement_de": "KI in der Bildung ist am besten vertretbar, wenn sie das menschliche Urteil beim Lehren und Lernen erg\u00e4nzt, statt menschliche Verantwortung zu ersetzen.",
     "source_ids": [
       "src-luckin-intelligence-unleashed-2016",
       "src-us-ed-ai-future-teaching-learning-2023"
@@ -747,6 +760,7 @@
   {
     "id": "claim-ai-literacy-multidimensional",
     "statement": "AI literacy is multidimensional and combines conceptual understanding, practical use, evaluation, ethics, and social implications.",
+    "statement_de": "KI-Kompetenz ist mehrdimensional. Sie verbindet konzeptuelles Verst\u00e4ndnis, praktische Nutzung, Beurteilung, Ethik und gesellschaftliche Auswirkungen.",
     "source_ids": [
       "src-ng-ai-literacy-review-2021",
       "src-long-magerko-ai-literacy-2020"
@@ -805,6 +819,7 @@
   {
     "id": "claim-future-schools-technology-human-skills",
     "statement": "Future-oriented school models connect technology fluency with interpersonal, creative, and self-directed learning capabilities.",
+    "statement_de": "Zukunftsorientierte Schulmodelle verbinden den sicheren Umgang mit Technologie mit zwischenmenschlichen, kreativen und selbstgesteuerten Lernf\u00e4higkeiten.",
     "source_ids": [
       "src-wef-schools-future-2020"
     ],
@@ -863,6 +878,7 @@
   {
     "id": "claim-equity-foundational-learning",
     "statement": "Future learning systems still depend on equitable access and strong foundational learning, so future skills should not replace core literacy and numeracy.",
+    "statement_de": "Auch k\u00fcnftige Lernsysteme sind auf gerechten Zugang und solide Grundlagen angewiesen. Future Skills sollten Lesen, Schreiben und Rechnen deshalb nicht ersetzen.",
     "source_ids": [
       "src-world-bank-realizing-future-learning-2020"
     ],
@@ -920,6 +936,7 @@
   {
     "id": "claim-critical-thinking-domain-specific",
     "statement": "Critical thinking is largely domain-specific: general reasoning strategies taught in isolation transfer poorly to new content areas, so teaching it as a standalone generic skill has limited effect.",
+    "statement_de": "Kritisches Denken ist weitgehend an Fachgebiete gebunden. Allgemeine Denkstrategien, die isoliert unterrichtet werden, lassen sich schlecht auf neue Inhalte \u00fcbertragen. Als eigenst\u00e4ndige allgemeine F\u00e4higkeit unterrichtet, ist die Wirkung deshalb begrenzt.",
     "source_ids": [
       "src-willingham-critical-thinking-2008"
     ],

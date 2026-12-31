@@ -39,12 +39,13 @@ USE-007 und USE-010 sind low, aber klein und verfälschen Aussagen. USE-008 komm
       Erster Schritt: `min-height: 44px` für die beiden Aufklapper, 24 px für Matrix-Links und Regler. Architektur-Diagramm auf schmalen Bildschirmen grösser zeichnen und scrollbar machen.
 - [x] **USE-004** Zwei Filter für denselben Zyklus mit verschiedenen Ergebnissen (medium, M) — [Finding](findings/2026-12-31-USE-004.md)
       Erster Schritt: Einen einzigen Zyklus-Filter führen, der auf Liste und Vergleich wirkt. Falls beide Sichten bleiben, den Unterschied benennen: «Altersband» gegenüber «im Lehrplan 21 zugeordnet».
-- [ ] **USE-002** Belege und Fachbegriffe bleiben für Laien unverständlich (medium, L) — [Finding](findings/2026-12-31-USE-002.md)
+- [x] **USE-002** Belege und Fachbegriffe bleiben für Laien unverständlich (medium, L) — [Finding](findings/2026-12-31-USE-002.md)
       Erster Schritt: Sofort: Trendwerte und Tabellenköpfe übersetzen, Änderungsprotokoll zuklappen (Aufwand S).
 
 Stand USE-002: Begriffe übersetzt, Protokoll zugeklappt, Anzeige für `statement_de` und
-`uncertainty_de` vorbereitet. Offen bleiben die deutschen Fassungen selbst (59 Aussagen inkl.
-Gegenbeleg, 16 Unsicherheitstexte), bis ein Mensch die Entwürfe geprüft hat.
+`uncertainty_de` vorbereitet. Die deutschen Fassungen (59 Aussagen inkl. Gegenbeleg,
+16 Unsicherheitstexte) sind von Claude entworfen, am 2026-12-31 von einem Menschen freigegeben und
+eingetragen.
 
 ⚠ A11Y-007 vor USE-002 umsetzen: Die Sprachauszeichnung hilft sofort, die Übersetzung braucht menschliche Prüfung.
 

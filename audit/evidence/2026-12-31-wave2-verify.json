@@ -9,7 +9,7 @@
   "focusFailed": "retryLoad",
   "recovered": [
    true,
-   "13",
+   "14",
    "searchInput"
   ]
  },
@@ -124,8 +124,8 @@
   ]
  },
  "search": [
-  1,
-  "1"
+  3,
+  "3"
  ],
  "legacy": "?cycle=Zyklus+1&skill=skill-digital-media-literacy",
  "small": [],
