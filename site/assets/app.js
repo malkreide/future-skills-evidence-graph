@@ -62,6 +62,7 @@ const els = {
   lp21SummaryNote: document.querySelector("#lp21SummaryNote"),
   resetFilters: document.querySelector("#resetFilters"),
   filterSummary: document.querySelector("#filterSummary"),
+  showResults: document.querySelector("#showResults"),
   themeToggle: document.querySelector("#themeToggle"),
   signalLayerToggle: document.querySelector("#signalLayerToggle"),
   signalSummary: document.querySelector("#signalSummary"),
@@ -491,7 +492,19 @@ function filteredSkills() {
     .filter((skill) => skillMatchesCycle(skill, cycle))
     .filter((skill) => Number(skill.evidence_score || 0) >= score)
     .filter((skill) => skillMatchesAdvanced(skill))
-    .sort(skillComparator(els.sortFilter ? els.sortFilter.value : "score"));
+    .sort(searchComparator(query, skillComparator(els.sortFilter ? els.sortFilter.value : "score")));
+}
+
+function nameMatches(skill, query) {
+  return normalize(`${skill.name} ${skill.name_de || ""}`).includes(query);
+}
+
+// The search also reads claims and sources, so a skill can match without being
+// about the term. Skills that carry it in their name go first; within both
+// groups the chosen order applies.
+function searchComparator(query, compare) {
+  if (!query) return compare;
+  return (a, b) => Number(nameMatches(b, query)) - Number(nameMatches(a, query)) || compare(a, b);
 }
 
 // The Lehrplan-21 coverage lives on the mapping, not the skill: mappings point
@@ -782,7 +795,22 @@ function renderFunnel() {
   target.append(result);
 }
 
+// On narrow screens the list lies below all filters, so typing changed nothing
+// in view. The count sits next to the search field and leads to the list.
+function updateShowResults(shown) {
+  if (!els.showResults) return;
+  els.showResults.hidden = !normalize(els.searchInput.value);
+  els.showResults.textContent = shown ? `${shown} Treffer ansehen ↓` : "Keine Treffer ↓";
+}
+
+function showResults() {
+  const target = els.skillList.querySelector(".skill-card") || els.skillList;
+  target.focus({ preventScroll: true });
+  els.skillList.closest(".skill-list").scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+}
+
 function updateFilterSummary(shown) {
+  updateShowResults(shown);
   if (!els.filterSummary) return;
   const total = state.skills.length;
   const active = activeFilterCount();
@@ -2115,8 +2143,15 @@ function debounce(fn, delay) {
 
 // Typing filters the whole list, so debounce it to avoid re-rendering on every
 // keystroke; the other controls fire discrete changes and update immediately.
-const debouncedRender = debounce(render, 200);
-els.searchInput.addEventListener("input", debouncedRender);
+// A new search shows its best match in the detail instead of keeping a skill
+// that merely still matches.
+const debouncedSearch = debounce(() => {
+  const [best] = normalize(els.searchInput.value) && state.loaded ? filteredSkills() : [];
+  if (best) state.selectedSkillId = best.id;
+  render();
+}, 200);
+els.searchInput.addEventListener("input", debouncedSearch);
+if (els.showResults) els.showResults.addEventListener("click", showResults);
 for (const control of [
   els.statusFilter,
   els.audienceFilter,

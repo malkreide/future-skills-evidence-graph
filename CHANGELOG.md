@@ -15,8 +15,9 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 ### Added
 
 - **UX-Re-Audit vom 2026-12-31: Score 79 → 99** (25 von 26 Checks verifiziert).
-  11 von 12 Findings sind geschlossen. Offen bleiben zwei mittlere zur Suche
-  (USE-008): das Ergebnis am Handy und die Reihenfolge bei Namenstreffern.
+  11 von 12 Findings waren geschlossen. Zwei Punkte zur Suche (USE-008) sind
+  danach behoben: Skills mit dem Suchbegriff im Namen stehen zuerst, und auf
+  schmalen Bildschirmen führt die Trefferzahl neben dem Suchfeld zur Liste.
   Bericht: `audit/reports/2026-12-31-re-audit.md`.
 
 - **Dashboard: Welle 2 aus dem UX-Audit vom 2026-12-31.** Ein Ladefehler steht oben

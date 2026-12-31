@@ -23,7 +23,7 @@ audit_meta:
   catalog_version: 0.1.1
   skill_version: ux-audit (main @ 9bc719c)
   last_audit: 2026-12-31 (Re-Audit / Phase C)
-  last_score: 99  # 25/26 verifiziert; 2 Findings offen (medium); Audit am selben Tag: 79
+  last_score: 99  # 25/26 verifiziert; beide offenen Findings danach mit Welle 3 behoben; Audit am selben Tag: 79
   journeys:
     - "Startseite → Filter/Suche → Skill-Detail (Evidenzpfad)"
     - "Startseite → Lehrplan-21-Vergleich (Radar + Tabelle, Zyklus-Filter)"

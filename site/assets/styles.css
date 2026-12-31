@@ -351,12 +351,6 @@ select {
   margin-top: 4px;
 }
 
-/* The advanced panel has no wide search box, so the first-child override that
-   stretches the search field across the main toolbar must not apply here. */
-.advanced-filters .toolbar-fields label:first-child {
-  grid-column: auto;
-}
-
 .score-context {
   background: var(--surface-2);
   border: 1px solid var(--line);
@@ -568,12 +562,46 @@ select {
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
 }
 
-.toolbar-fields label:first-child {
+.search-field {
+  align-items: center;
+  display: grid;
+  font-size: 13px;
+  font-weight: 700;
+  gap: 6px;
+  grid-column: 1 / -1;
+  grid-template-columns: 1fr auto;
+}
+
+.search-field input {
   grid-column: 1 / -1;
 }
 
+/* Only where the list sits below the filters: next to the search it is in view
+   anyway. The row keeps its height so the field does not jump while typing. */
+.show-results {
+  display: none;
+}
+
+@media (max-width: 920px) {
+  .search-field {
+    grid-template-rows: 44px auto;
+  }
+
+  .show-results:not([hidden]) {
+    background: none;
+    border: 0;
+    color: var(--blue);
+    cursor: pointer;
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    min-height: 44px;
+    padding: 0 4px;
+  }
+}
+
 @media (min-width: 720px) {
-  .toolbar-fields label:first-child {
+  .search-field {
     grid-column: span 2;
   }
 }

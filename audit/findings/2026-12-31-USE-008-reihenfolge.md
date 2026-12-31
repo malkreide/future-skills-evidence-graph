@@ -3,7 +3,7 @@
 | Feld | Wert |
 |---|---|
 | **Severity** | medium |
-| **Status** | open |
+| **Status** | closed |
 | **Lösung** | `future-skills-evidence-graph` |
 | **Check-Reference** | `USE-008` (partial) |
 | **WCAG/Heuristik-Ref** | Nielsen #8 |
@@ -42,3 +42,9 @@ Bei aktiver Suche Namenstreffer zuerst, danach die gewählte Sortierung.
 ### Verification After Fix
 
 «resilienz» und «datenkompetenz» zeigen den gleichnamigen Skill zuerst, in Liste und Detail.
+
+---
+
+### Welle 3, 2026-12-31
+
+**Status: closed (im Browser nachgemessen).** Namenstreffer stehen zuerst, und eine neue Suche zeigt den besten Treffer im Detail. Geprüft mit «resilienz», «datenkompetenz», «lehrpersonen» und «selbst». Rohdaten: `../evidence/2026-12-31-wave3-verify.json`.

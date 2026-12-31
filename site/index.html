@@ -140,8 +140,9 @@
         </div>
         <div class="toolbar">
         <div class="toolbar-fields">
-          <label>
-            Suche
+          <div class="search-field">
+            <label for="searchInput">Suche</label>
+            <button id="showResults" type="button" class="show-results" hidden></button>
             <input
               id="searchInput"
               type="search"
@@ -149,7 +150,7 @@
               autocomplete="off"
               aria-describedby="filterSummary"
             />
-          </label>
+          </div>
           <label>
             Status
             <select id="statusFilter">

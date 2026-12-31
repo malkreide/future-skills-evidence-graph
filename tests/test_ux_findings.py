@@ -3,7 +3,8 @@
 Each class names the check it guards (audit/findings/2026-12-31-<ID>.md).
 Markup order, wiring and colour values are pinned here; focus, scrolling and
 the rendered result are exercised in a browser by
-audit/evidence/2026-12-31-wave1-verify.mjs and -wave2-verify.mjs.
+audit/evidence/2026-12-31-wave1-verify.mjs, -wave2-verify.mjs and
+-wave3-verify.mjs.
 """
 
 from __future__ import annotations
@@ -160,7 +161,25 @@ class ResultNextToSearchTests(unittest.TestCase):
         self.assertEqual(order, sorted(order))
 
     def test_search_field_spans_columns_instead_of_outgrowing_one(self) -> None:
-        self.assertNotRegex(STYLES, r"\.toolbar-fields label:first-child \{[^}]*min-width")
+        self.assertIn("grid-column: 1 / -1;", rule(STYLES, ".search-field"))
+        self.assertNotRegex(STYLES, r"\.search-field \{[^}]*min-width")
+
+    def test_name_matches_come_before_matches_in_claims(self) -> None:
+        self.assertIn(".sort(searchComparator(query, skillComparator(", function_body("filteredSkills"))
+        self.assertIn(
+            "Number(nameMatches(b, query)) - Number(nameMatches(a, query)) || compare(a, b)",
+            function_body("searchComparator"),
+        )
+
+    def test_a_new_search_selects_its_best_match(self) -> None:
+        self.assertIn("if (best) state.selectedSkillId = best.id;", APP_JS)
+        self.assertIn('els.searchInput.addEventListener("input", debouncedSearch);', APP_JS)
+
+    def test_the_hit_count_sits_at_the_search_field_and_leads_to_the_list(self) -> None:
+        field = INDEX_HTML[INDEX_HTML.index('class="search-field"') : INDEX_HTML.index('id="statusFilter"')]
+        self.assertIn('id="showResults"', field)
+        self.assertIn("updateShowResults(shown);", function_body("updateFilterSummary"))
+        self.assertIn('els.showResults.addEventListener("click", showResults);', APP_JS)
 
 
 class LoadErrorTests(unittest.TestCase):

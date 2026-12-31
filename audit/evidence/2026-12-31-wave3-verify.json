@@ -1,0 +1,132 @@
+{
+ "errors": [],
+ "suche": {
+  "resilienz": {
+   "liste": [
+    "Resilienz und Anpassungsfähigkeit",
+    "KI-Kompetenz",
+    "Kritisches Denken und epistemische Wachsamkeit"
+   ],
+   "detail": "Resilienz und Anpassungsfähigkeit"
+  },
+  "datenkompetenz": {
+   "liste": [
+    "Datenkompetenz",
+    "KI-Kompetenz"
+   ],
+   "detail": "Datenkompetenz"
+  },
+  "lehrpersonen": {
+   "liste": [
+    "Digitale und KI-Kompetenz von Lehrpersonen",
+    "Digital- und Medienkompetenz",
+    "KI-Grundkonzepte",
+    "KI-Kompetenz unterrichten"
+   ],
+   "detail": "Digitale und KI-Kompetenz von Lehrpersonen"
+  },
+  "selbst": {
+   "liste": [
+    "Selbstreguliertes Lernen",
+    "KI-Kompetenz",
+    "Systemdenken",
+    "Kreatives Problemlösen",
+    "Kollaboratives Problemlösen",
+    "KI-Kompetenz unterrichten",
+    "Kritisches Denken und epistemische Wachsamkeit"
+   ],
+   "detail": "Selbstreguliertes Lernen"
+  },
+  "ki": {
+   "liste": [
+    "Kompetenz im Umgang mit generativer KI",
+    "KI-Kompetenz",
+    "Systemdenken",
+    "KI-Grundkonzepte",
+    "Digitale und KI-Kompetenz von Lehrpersonen",
+    "Frühkindliche KI-Kompetenz",
+    "KI-Kompetenz unterrichten",
+    "Kritisches Denken und epistemische Wachsamkeit",
+    "KI im Alltag erkennen",
+    "Ethische Technikurteilskraft",
+    "Digital- und Medienkompetenz",
+    "Selbstreguliertes Lernen",
+    "Kreatives Problemlösen",
+    "Resilienz und Anpassungsfähigkeit"
+   ],
+   "detail": "Kompetenz im Umgang mit generativer KI"
+  },
+  "zzzz": {
+   "liste": [],
+   "detail": "Kompetenz im Umgang mit generativer KI"
+  }
+ },
+ "ansicht": {
+  "320": {
+   "feldVerschoben": 0,
+   "knopf": [
+    "3 Treffer ansehen ↓",
+    279,
+    323,
+    44,
+    700
+   ],
+   "ueberlauf": 0,
+   "nachKlick": [
+    "skill-card is-selected",
+    51
+   ],
+   "leer": "Keine Treffer ↓",
+   "leerFokus": "skillList",
+   "versteckt": true
+  },
+  "375": {
+   "feldVerschoben": 0,
+   "knopf": [
+    "3 Treffer ansehen ↓",
+    335,
+    379,
+    44,
+    812
+   ],
+   "ueberlauf": 0,
+   "nachKlick": [
+    "skill-card is-selected",
+    51
+   ],
+   "leer": "Keine Treffer ↓",
+   "leerFokus": "skillList",
+   "versteckt": true
+  },
+  "768": {
+   "feldVerschoben": 0,
+   "knopf": [
+    "3 Treffer ansehen ↓",
+    586,
+    630,
+    44,
+    1024
+   ],
+   "ueberlauf": 0,
+   "nachKlick": [
+    "skill-card is-selected",
+    66
+   ],
+   "leer": "Keine Treffer ↓",
+   "leerFokus": "skillList",
+   "versteckt": true
+  },
+  "1280": {
+   "feldVerschoben": 0,
+   "knopf": [
+    "3 Treffer ansehen ↓",
+    0,
+    0,
+    0,
+    900
+   ],
+   "ueberlauf": 0
+  }
+ },
+ "ohneSuche": 16
+}
