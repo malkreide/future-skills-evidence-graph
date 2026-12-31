@@ -334,6 +334,13 @@ inzwischen hier verbrannt: die beiden Claims, deren `effect_direction`
 **57 saubere Fälle**, und das ist die grössere unbelastete Stichprobe von
 beiden.
 
+Seit dem 31.12.2026 sind es vier mehr: Vier Aussagen nannten nur Studienziel
+oder Einleitung, an ihrer Stelle stützt nun je der Befund aus demselben
+Abstract als neuer Claim den Skill. Die alten Claims bleiben ohne Skill im
+Bestand, sonst würde der gemessene Durchgang gegen Sätze gerechnet, die
+niemand bewertet hat. Ein neu erzeugter Bogen umfasst damit 63 Fälle, 61 davon
+sauber.
+
 Die Teil-Exposition des ersten Durchgangs (rund neun Fälle aus gelesenen
 PR-Beschreibungen) betrifft nur die Person, die ihn gemacht hat, und steht
 von Hand in `protocol.notes` — automatisch erkennen lässt sie sich nicht.

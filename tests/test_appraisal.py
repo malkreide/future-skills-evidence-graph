@@ -1241,7 +1241,9 @@ class WorkedExampleExposureTests(unittest.TestCase):
             },
         )
         clean = len(ea.primary_labels("catalog")) - len(named)
-        self.assertEqual(clean, 57)
+        # 59 claims of the first pass plus the four findings added on
+        # 2026-12-31, less the two named above.
+        self.assertEqual(clean, 61)
         # Still the larger clean sample of the two, and still above the
         # size a floor needs -- which is why the next pass goes here.
         self.assertGreaterEqual(clean, ea.MIN_N_FOR_GATE)
@@ -1616,6 +1618,10 @@ class SupportAnchorTests(unittest.TestCase):
         sys.path.insert(0, str(ROOT / "scripts"))
         from common import load_records
 
+        # Counted over the claims that existed then: the measured pass lists
+        # them. Claims added later are checked for validity, not counted.
+        path = ROOT / "eval" / "catalog_second_rater_completed.json"
+        measured = {item["key"] for item in json.loads(path.read_text("utf-8"))["labels"]}
         supported = 0
         for claim in load_records("claims"):
             block = claim.get("appraisal")
@@ -1624,7 +1630,8 @@ class SupportAnchorTests(unittest.TestCase):
             with self.subTest(claim["id"]):
                 self.assertEqual(ap.validate_appraisal(block), [])
                 self.assertEqual(ap.certainty_conflicts(block), [])
-            supported += block["claim_supported_by_source"] == "supported"
+            if claim["id"] in measured:
+                supported += block["claim_supported_by_source"] == "supported"
         self.assertEqual(supported, 57)
 
 

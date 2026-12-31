@@ -103,7 +103,7 @@
     "age_range": "Lehrende",
     "audience": "educator",
     "status": "active",
-    "evidence_score": 0.69,
+    "evidence_score": 0.65,
     "trend": "growing",
     "topics": [
       "digital competence",
@@ -115,7 +115,7 @@
       "claim-investigation-of-digital-competencies-and-artificial-intelligence-litera",
       "claim-reviewing-computational-thinking-in-compulsory-education-state-of-play-a-9",
       "claim-reviewing-computational-thinking-in-compulsory-education-state-of-play-a-11",
-      "claim-research-on-digital-literacy-cultivation-strategies-for-primary-and-seco",
+      "claim-research-on-digital-literacy-cultivation-strategies-for-primary-and-seco-abstract-s5",
       "claim-chatbots-as-pedagogical-co-support-exploring-teachers-practices-and-perc-2"
     ],
     "contradicting_claim_ids": [],
@@ -219,6 +219,16 @@
         "date": "2026-12-31",
         "change": "evidence_score method 1.2.0 -> 1.3.0",
         "reason": "Recomputed under scoring method 1.3.0; the value stayed at 0.69."
+      },
+      {
+        "date": "2026-12-31",
+        "change": "Replaced claim-research-on-digital-literacy-cultivation-strategies-for-primary-and-seco with claim-research-on-digital-literacy-cultivation-strategies-for-primary-and-seco-abstract-s5",
+        "reason": "The old sentence stated an aim or background, not a finding. The new one is the finding from the same abstract."
+      },
+      {
+        "date": "2026-12-31",
+        "change": "evidence_score 0.69 -> 0.65",
+        "reason": "Recomputed deterministically from supporting claim scores (scoring method 1.3.0)."
       }
     ],
     "created_at": "2026-06-24",

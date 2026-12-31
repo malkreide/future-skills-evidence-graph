@@ -70,6 +70,13 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Changed
 
+- **Vier Aussagen durch den Befund aus demselben Abstract ersetzt.** Sie nannten
+  bisher nur Studienziel oder Einleitung, zählten aber als Beleg. Die Befunde sind
+  neue Claims (`…-abstract-sN`). Die alten bleiben ohne Skill im Bestand, weil der
+  gemessene Zweitdurchgang auf ihnen beruht. Drei behalten ihre Belegstärke. Bei der Studie zum Modell in Zhejiang behauptet der Befund
+  eine Wirkung, die eine Übersichtsarbeit nur sehr schwach stützt
+  (`moderate` → `very_low`); «Digitale und KI-Kompetenz von Lehrpersonen» sinkt
+  von 0.69 auf 0.65.
 - **Arbeitsmarktprognosen zählen nicht mehr im Evidenz-Score
   (`METHOD_VERSION` 1.3.0).** Eine WEF-Prognose von 2025 galt als Beleg für
   drei Skills, obwohl Arbeitsmarktdaten laut Methodik Kontext sind. Claims
