@@ -42,3 +42,18 @@ class EvidencePathTests(unittest.TestCase):
         body = function_body("claimSources")
         self.assertIn("claim.source_ids", body)
         self.assertIn("setSafeHref(link, source.url)", body)
+
+
+class SelectionFocusTests(unittest.TestCase):
+    """A11Y-001: selecting a skill never drops focus to <body>."""
+
+    def test_a_selection_moves_focus_by_default(self) -> None:
+        self.assertIn('{ focus = "card" } = {}', APP_JS)
+        self.assertIn('if (focus === "card") focusSelectedCard = true;', function_body("selectSkill"))
+
+    def test_the_matrix_hands_focus_to_the_detail(self) -> None:
+        self.assertIn('selectSkill(id, { focus: "detail" })', function_body("openSkillDetail"))
+
+    def test_the_detail_heading_can_take_focus(self) -> None:
+        self.assertIn("title.tabIndex = -1;", function_body("renderDetail"))
+        self.assertIn("heading.focus(", function_body("focusDetail"))

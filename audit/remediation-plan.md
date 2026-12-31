@@ -16,7 +16,7 @@ USE-007 und USE-010 sind low, aber klein und verfälschen Aussagen. USE-008 komm
 
 - [x] **USE-006** Evidenzpfad: Aussagen nennen ihre Quelle nicht (high, S) — [Finding](findings/2026-12-31-USE-006.md)
       Erster Schritt: Unter jeder Aussage die Quelle(n) aus `claim.source_ids` mit Herausgeber, Jahr und Link anzeigen. `sourceLink()` besteht bereits und kann wiederverwendet werden.
-- [ ] **A11Y-001** Tastaturfokus geht nach der Auswahl verloren (high, S) — [Finding](findings/2026-12-31-A11Y-001.md)
+- [x] **A11Y-001** Tastaturfokus geht nach der Auswahl verloren (high, S) — [Finding](findings/2026-12-31-A11Y-001.md)
       Erster Schritt: In `selectSkill()` den Fokus nach dem Neuaufbau setzen: bei der Liste auf die gewählte Karte, beim Sprung aus der Matrix auf die Überschrift des Details (`tabindex="-1"`).
 - [ ] **A11Y-005** Zu schwacher Kontrast, vor allem beim Absenden im dunklen Modus (high, S) — [Finding](findings/2026-12-31-A11Y-005.md)
       Erster Schritt: `.submit-btn`: `color: var(--surface)` statt `#fff`.

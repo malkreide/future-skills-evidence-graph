@@ -63,8 +63,8 @@ const els = {
   metricFilters: [...document.querySelectorAll(".metric-filter")],
 };
 
-// When keyboard navigation moves the selection, the list is re-rendered, so we
-// remember to move focus onto the freshly built selected card afterwards.
+// A selection re-renders the list, so we remember to move focus onto the
+// freshly built selected card afterwards.
 let focusSelectedCard = false;
 
 // Default values for every filter control. Used to detect whether any filter is
@@ -738,15 +738,29 @@ function updateFilterSummary(shown) {
   els.filterSummary.textContent = `${shown} von ${total} Skills · ${active} ${filterWord} aktiv`;
 }
 
-function selectSkill(id, { scroll = true } = {}) {
+// render() rebuilds the list, the matrix and the detail, so the control that was
+// just activated no longer exists and focus would drop to <body>. Every
+// selection therefore says where focus goes next: "card" (the rebuilt card) or
+// "detail" (the detail heading, which also announces the new skill).
+function selectSkill(id, { focus = "card" } = {}) {
   state.selectedSkillId = id;
+  if (focus === "card") focusSelectedCard = true;
   render();
-  // On narrow screens the detail sits far below the list; bring it into view so
-  // the tap has a visible effect. Skipped for keyboard navigation, which keeps
-  // focus (and the viewport) on the list.
-  if (scroll && window.matchMedia("(max-width: 920px)").matches && els.detailPane) {
-    els.detailPane.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
-  }
+  if (focus === "detail") focusDetail();
+}
+
+function focusDetail() {
+  if (!els.detailPane) return;
+  const heading = els.detailPane.querySelector("h2");
+  if (heading) heading.focus({ preventScroll: true });
+  els.detailPane.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+}
+
+// On narrow screens the detail sits far below the list; go there so the tap
+// has a visible effect. Next to the list it is already in view.
+function selectFromCard(id) {
+  const stacked = window.matchMedia("(max-width: 920px)").matches;
+  selectSkill(id, { focus: stacked ? "detail" : "card" });
 }
 
 // Arrow / Home / End move the selection through the visible skill cards, so the
@@ -764,8 +778,7 @@ function handleSkillListKeydown(event) {
   else next = current + (event.key === "ArrowDown" ? 1 : -1);
   if (next < 0 || next >= cards.length) return;
   event.preventDefault();
-  focusSelectedCard = true;
-  selectSkill(cards[next].dataset.skillId, { scroll: false });
+  selectSkill(cards[next].dataset.skillId);
 }
 
 function renderSkillList() {
@@ -791,7 +804,7 @@ function renderSkillList() {
     button.type = "button";
     button.dataset.skillId = skill.id;
     button.setAttribute("aria-pressed", String(selected));
-    button.addEventListener("click", () => selectSkill(skill.id));
+    button.addEventListener("click", () => selectFromCard(skill.id));
     if (selected) selectedButton = button;
 
     const title = document.createElement("h3");
@@ -810,9 +823,9 @@ function renderSkillList() {
     els.skillList.append(button);
   }
 
-  // Restore focus onto the selected card after a keyboard-driven re-render.
+  // Restore focus onto the selected card after a re-render.
   if (focusSelectedCard && selectedButton) {
-    selectedButton.focus();
+    selectedButton.focus({ preventScroll: true });
     selectedButton.scrollIntoView({ block: "nearest" });
   }
   focusSelectedCard = false;
@@ -1313,10 +1326,7 @@ function renderLp21Matrix(mappings, skillMap, emptyText = "") {
 }
 
 function openSkillDetail(id) {
-  selectSkill(id, { scroll: false });
-  if (els.detailPane) {
-    els.detailPane.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
-  }
+  selectSkill(id, { focus: "detail" });
 }
 
 function setLp21View(view) {
@@ -1803,6 +1813,7 @@ function renderDetail() {
   header.className = "detail-header";
   const title = document.createElement("h2");
   title.textContent = skillName(skill);
+  title.tabIndex = -1; // focus target after a selection, see selectSkill
   const definition = document.createElement("p");
   definition.className = "definition";
   definition.textContent = skillDefinition(skill);
