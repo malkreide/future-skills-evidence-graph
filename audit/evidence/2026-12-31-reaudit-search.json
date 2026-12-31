@@ -1,0 +1,73 @@
+{
+ "resilienz": {
+  "treffer": [
+   "KI-Kompetenz",
+   "Resilienz und Anpassungsfähigkeit",
+   "Kritisches Denken und epistemische Wachsamkeit"
+  ],
+  "detail": "KI-Kompetenz"
+ },
+ "kreativität": {
+  "treffer": [
+   "Digitale und KI-Kompetenz von Lehrpersonen",
+   "Frühkindliche KI-Kompetenz"
+  ],
+  "detail": "Digitale und KI-Kompetenz von Lehrpersonen"
+ },
+ "datenkompetenz": {
+  "treffer": [
+   "KI-Kompetenz",
+   "Datenkompetenz"
+  ],
+  "detail": "KI-Kompetenz"
+ },
+ "kooperation": {
+  "treffer": [],
+  "detail": "KI-Kompetenz"
+ },
+ "kritisches denken": {
+  "treffer": [
+   "Kritisches Denken und epistemische Wachsamkeit"
+  ],
+  "detail": "Kritisches Denken und epistemische Wachsamkeit"
+ },
+ "medienkompetenz": {
+  "treffer": [
+   "Digital- und Medienkompetenz"
+  ],
+  "detail": "Digital- und Medienkompetenz"
+ },
+ "lehrpersonen": {
+  "treffer": [
+   "Digital- und Medienkompetenz",
+   "KI-Grundkonzepte",
+   "Digitale und KI-Kompetenz von Lehrpersonen",
+   "KI-Kompetenz unterrichten"
+  ],
+  "detail": "Digital- und Medienkompetenz"
+ },
+ "selbst": {
+  "treffer": [
+   "KI-Kompetenz",
+   "Systemdenken",
+   "Selbstreguliertes Lernen",
+   "Kreatives Problemlösen",
+   "Kollaboratives Problemlösen",
+   "KI-Kompetenz unterrichten",
+   "Kritisches Denken und epistemische Wachsamkeit"
+  ],
+  "detail": "KI-Kompetenz"
+ },
+ "langMeta": [
+  [
+   "P",
+   "Labor-market forecasts point to rising importance of analyti",
+   "en"
+  ],
+  [
+   "SPAN",
+   "WEF skills outlook sections",
+   "en"
+  ]
+ ]
+}

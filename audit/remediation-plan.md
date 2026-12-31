@@ -49,8 +49,12 @@ eingetragen.
 
 ⚠ A11Y-007 vor USE-002 umsetzen: Die Sprachauszeichnung hilft sofort, die Übersetzung braucht menschliche Prüfung.
 
-## Welle 3 — Vorsorge
+## Welle 3 — Reste aus dem Re-Audit und Vorsorge
 
+[Re-Audit 2026-12-31](reports/2026-12-31-re-audit.md): Score 99/100, 11 von 12 Findings geschlossen.
+
+- [ ] **USE-008** Am Handy nach der Suche nichts sichtbar (medium, S) — [Finding](findings/2026-12-31-USE-008.md)
+- [ ] **USE-008** Namenstreffer stehen nicht zuerst (medium, S) — [Finding](findings/2026-12-31-USE-008-reihenfolge.md)
 - [ ] Ungeprüfte Aussagen aus `index.json` in eine eigene Datei auslagern (Warnung zu PERF-004)
 
 ## Nicht angegangen (accepted-risk)

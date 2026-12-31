@@ -17,13 +17,13 @@ profile:
   # Behördenbezug, auf "none" ändern → A11Y-Severities eine Stufe niedriger.
   compliance: eCH-0059
   viewports: [mobile, desktop]
-  baseline_report: audit/reports/2026-12-31-audit.md
+  baseline_report: audit/reports/2026-12-31-re-audit.md
 
 audit_meta:
   catalog_version: 0.1.1
   skill_version: ux-audit (main @ 9bc719c)
-  last_audit: 2026-12-31 (vollständiges Audit / Phase A)
-  last_score: 79  # 25/26 verifiziert; 12 Findings offen (18.7.2026: 100)
+  last_audit: 2026-12-31 (Re-Audit / Phase C)
+  last_score: 99  # 25/26 verifiziert; 2 Findings offen (medium); Audit am selben Tag: 79
   journeys:
     - "Startseite → Filter/Suche → Skill-Detail (Evidenzpfad)"
     - "Startseite → Lehrplan-21-Vergleich (Radar + Tabelle, Zyklus-Filter)"

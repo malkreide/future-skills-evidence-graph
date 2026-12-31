@@ -14,6 +14,11 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Added
 
+- **UX-Re-Audit vom 2026-12-31: Score 79 → 99** (25 von 26 Checks verifiziert).
+  11 von 12 Findings sind geschlossen. Offen bleiben zwei mittlere zur Suche
+  (USE-008): das Ergebnis am Handy und die Reihenfolge bei Namenstreffern.
+  Bericht: `audit/reports/2026-12-31-re-audit.md`.
+
 - **Dashboard: Welle 2 aus dem UX-Audit vom 2026-12-31.** Ein Ladefehler steht oben
   auf der Seite, in Alltagssprache und mit «Erneut versuchen»; ohne Daten zeigt
   keine Kachel mehr 0. Die Zurück-Taste führt nach dem Öffnen eines Skills zur
