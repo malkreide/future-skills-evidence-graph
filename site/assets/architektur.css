@@ -61,7 +61,7 @@
    vom grünen Aktiv-Zustand unterscheidbar. [A11Y-002] */
 
 .arch-tab.is-active {
-  background: #e7f4ee;
+  background: var(--green-tint);
   border-color: var(--green);
   color: var(--green);
 }

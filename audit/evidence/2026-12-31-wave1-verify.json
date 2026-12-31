@@ -1,0 +1,70 @@
+{
+ "errors": [],
+ "desktop": {
+  "scrollY": 0,
+  "firstCardTop": 794,
+  "searchToList": 241,
+  "cardEnter": "BUTTON KI-KompetenzFähigkeit, KI-Syst",
+  "matrixEnter": "H2 KI-Grundkonzepte",
+  "detailTop": 14,
+  "arrow": "BUTTON KI-KompetenzFähigkeit, KI-Syst",
+  "end": [
+   true,
+   true
+  ]
+ },
+ "mobile": {
+  "scrollY": 20,
+  "firstCardTop": 1474,
+  "searchToList": 692,
+  "cardEnter": "H2 KI-Kompetenz",
+  "matrixEnter": "H2 KI-Grundkonzepte",
+  "detailTop": 14,
+  "arrow": "BUTTON KI-KompetenzFähigkeit, KI-Syst",
+  "end": [
+   true,
+   true
+  ]
+ },
+ "claims": {
+  "n": 78,
+  "ok": 78
+ },
+ "overlap": {
+  "360": [
+   "eigene Zeile",
+   0
+  ],
+  "720": [
+   -14,
+   0
+  ],
+  "768": [
+   -14,
+   0
+  ],
+  "1024": [
+   -14,
+   0
+  ],
+  "1280": [
+   -14,
+   0
+  ],
+  "1366": [
+   -14,
+   0
+  ],
+  "1440": [
+   -14,
+   0
+  ],
+  "1920": [
+   -14,
+   0
+  ]
+ },
+ "roundTrip": [],
+ "educator": "– Durchschnittliche LP21-Abdeckung / 3 – Zukunftslücken – Mappings im Filter Nicht anwendbar: Der Lehrplan 21 gilt nur für Lernende.",
+ "learner": "1.91 Durchschnittliche LP21-Abdeckung / 3 3 Zukunftslücken 14 Mappings im Filter"
+}

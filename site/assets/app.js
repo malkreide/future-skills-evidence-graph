@@ -54,6 +54,7 @@ const els = {
   lp21Average: document.querySelector("#lp21Average"),
   lp21GapCount: document.querySelector("#lp21GapCount"),
   lp21MappingCount: document.querySelector("#lp21MappingCount"),
+  lp21SummaryNote: document.querySelector("#lp21SummaryNote"),
   resetFilters: document.querySelector("#resetFilters"),
   filterSummary: document.querySelector("#filterSummary"),
   themeToggle: document.querySelector("#themeToggle"),
@@ -63,8 +64,8 @@ const els = {
   metricFilters: [...document.querySelectorAll(".metric-filter")],
 };
 
-// When keyboard navigation moves the selection, the list is re-rendered, so we
-// remember to move focus onto the freshly built selected card afterwards.
+// A selection re-renders the list, so we remember to move focus onto the
+// freshly built selected card afterwards.
 let focusSelectedCard = false;
 
 // Default values for every filter control. Used to detect whether any filter is
@@ -301,12 +302,12 @@ function applyStateFromUrl() {
 function syncStateToUrl() {
   const values = currentControlValues();
   const params = new URLSearchParams();
-  if (values.search) params.set("q", values.search);
-  if (values.status !== FILTER_DEFAULTS.status) params.set("status", values.status);
-  if (values.audience !== FILTER_DEFAULTS.audience) params.set("audience", values.audience);
-  if (values.age !== FILTER_DEFAULTS.age) params.set("age", values.age);
-  if (String(values.score) !== FILTER_DEFAULTS.score) params.set("score", values.score);
-  if (values.cycle !== FILTER_DEFAULTS.cycle) params.set("cycle", values.cycle);
+  // Written from the same map applyStateFromUrl reads, so a new filter cannot
+  // be restorable but missing from the shared link.
+  for (const param of Object.keys(URL_PARAM_MAP)) {
+    const key = param === "q" ? "search" : param;
+    if (String(values[key]) !== FILTER_DEFAULTS[key]) params.set(param, values[key]);
+  }
   if (state.selectedSkillId) params.set("skill", state.selectedSkillId);
   if (state.lp21View !== LP21_VIEWS[0]) params.set("view", state.lp21View);
   if (state.signalLayer) params.set("signale", "1");
@@ -738,15 +739,29 @@ function updateFilterSummary(shown) {
   els.filterSummary.textContent = `${shown} von ${total} Skills · ${active} ${filterWord} aktiv`;
 }
 
-function selectSkill(id, { scroll = true } = {}) {
+// render() rebuilds the list, the matrix and the detail, so the control that was
+// just activated no longer exists and focus would drop to <body>. Every
+// selection therefore says where focus goes next: "card" (the rebuilt card) or
+// "detail" (the detail heading, which also announces the new skill).
+function selectSkill(id, { focus = "card" } = {}) {
   state.selectedSkillId = id;
+  if (focus === "card") focusSelectedCard = true;
   render();
-  // On narrow screens the detail sits far below the list; bring it into view so
-  // the tap has a visible effect. Skipped for keyboard navigation, which keeps
-  // focus (and the viewport) on the list.
-  if (scroll && window.matchMedia("(max-width: 920px)").matches && els.detailPane) {
-    els.detailPane.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
-  }
+  if (focus === "detail") focusDetail();
+}
+
+function focusDetail() {
+  if (!els.detailPane) return;
+  const heading = els.detailPane.querySelector("h2");
+  if (heading) heading.focus({ preventScroll: true });
+  els.detailPane.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+}
+
+// On narrow screens the detail sits far below the list; go there so the tap
+// has a visible effect. Next to the list it is already in view.
+function selectFromCard(id) {
+  const stacked = window.matchMedia("(max-width: 920px)").matches;
+  selectSkill(id, { focus: stacked ? "detail" : "card" });
 }
 
 // Arrow / Home / End move the selection through the visible skill cards, so the
@@ -764,8 +779,7 @@ function handleSkillListKeydown(event) {
   else next = current + (event.key === "ArrowDown" ? 1 : -1);
   if (next < 0 || next >= cards.length) return;
   event.preventDefault();
-  focusSelectedCard = true;
-  selectSkill(cards[next].dataset.skillId, { scroll: false });
+  selectSkill(cards[next].dataset.skillId);
 }
 
 function renderSkillList() {
@@ -791,7 +805,7 @@ function renderSkillList() {
     button.type = "button";
     button.dataset.skillId = skill.id;
     button.setAttribute("aria-pressed", String(selected));
-    button.addEventListener("click", () => selectSkill(skill.id));
+    button.addEventListener("click", () => selectFromCard(skill.id));
     if (selected) selectedButton = button;
 
     const title = document.createElement("h3");
@@ -810,9 +824,9 @@ function renderSkillList() {
     els.skillList.append(button);
   }
 
-  // Restore focus onto the selected card after a keyboard-driven re-render.
+  // Restore focus onto the selected card after a re-render.
   if (focusSelectedCard && selectedButton) {
-    selectedButton.focus();
+    selectedButton.focus({ preventScroll: true });
     selectedButton.scrollIntoView({ block: "nearest" });
   }
   focusSelectedCard = false;
@@ -973,18 +987,39 @@ function sourceLink(source) {
   return wrapper;
 }
 
+// The evidence path is only a path if each claim leads to its own source. The
+// source panel lists them all, but does not say which claim rests on which.
+function claimSources(claim, sourceMap) {
+  const list = document.createElement("ul");
+  list.className = "claim-sources";
+  list.setAttribute("aria-label", "Quelle dieser Aussage");
+  for (const id of claim.source_ids || []) {
+    const source = sourceMap.get(id);
+    if (!source) continue;
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    setSafeHref(link, source.url);
+    link.target = "_blank";
+    link.rel = "noreferrer";
+    link.textContent = source.title;
+    item.append("Quelle: ", link, ` (${source.publisher}, ${source.year ?? "Jahr unbekannt"})`);
+    list.append(item);
+  }
+  return list;
+}
+
 function renderLp21Comparison() {
   if (!els.lp21TableBody || !els.lp21Radar) return;
 
   const skillMap = byId(state.skills);
+  if (els.lp21SummaryNote) els.lp21SummaryNote.hidden = currentAudience() !== "educator";
 
   // Lehrplan 21 is a learner curriculum; the educator perspective is anchored to
   // the UNESCO AI Competency Framework for Teachers instead, so the LP21 view does
   // not apply when only educators are shown.
   if (currentAudience() === "educator") {
-    els.lp21Average.textContent = "0.00";
-    els.lp21GapCount.textContent = "0";
-    els.lp21MappingCount.textContent = "0";
+    // Not applicable, which is not the same as zero gaps.
+    for (const tile of [els.lp21Average, els.lp21GapCount, els.lp21MappingCount]) tile.textContent = "–";
     els.lp21TableBody.replaceChildren();
     const row = document.createElement("tr");
     const cell = document.createElement("td");
@@ -1010,7 +1045,7 @@ function renderLp21Comparison() {
   // scripts/common.py (lp21_coverage_label). A second cut-off here would make
   // this tile disagree with the labels shown in the matrix and the table.
   const gapCount = mappings.filter((mapping) => mapping.coverage_label === "Zukunftsluecke").length;
-  els.lp21Average.textContent = average.toFixed(2);
+  els.lp21Average.textContent = mappings.length ? average.toFixed(2) : "–";
   els.lp21GapCount.textContent = String(gapCount);
   els.lp21MappingCount.textContent = String(mappings.length);
 
@@ -1292,10 +1327,7 @@ function renderLp21Matrix(mappings, skillMap, emptyText = "") {
 }
 
 function openSkillDetail(id) {
-  selectSkill(id, { scroll: false });
-  if (els.detailPane) {
-    els.detailPane.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
-  }
+  selectSkill(id, { focus: "detail" });
 }
 
 function setLp21View(view) {
@@ -1782,6 +1814,7 @@ function renderDetail() {
   header.className = "detail-header";
   const title = document.createElement("h2");
   title.textContent = skillName(skill);
+  title.tabIndex = -1; // focus target after a selection, see selectSkill
   const definition = document.createElement("p");
   definition.className = "definition";
   definition.textContent = skillDefinition(skill);
@@ -1842,7 +1875,7 @@ function renderDetail() {
     statement.textContent = claim.statement;
     const meta = document.createElement("small");
     meta.textContent = claimMetaText(claim);
-    claimEl.append(statement, meta);
+    claimEl.append(statement, meta, claimSources(claim, sourceMap));
     evidencePanel.append(claimEl);
   }
   if (contradictingClaims.length) {
@@ -1856,7 +1889,7 @@ function renderDetail() {
       statement.textContent = claim.statement;
       const meta = document.createElement("small");
       meta.textContent = claimMetaText(claim);
-      claimEl.append(statement, meta);
+      claimEl.append(statement, meta, claimSources(claim, sourceMap));
       evidencePanel.append(claimEl);
     }
   }

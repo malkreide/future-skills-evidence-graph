@@ -84,8 +84,11 @@
               target="_blank"
               rel="noreferrer"
             >Ausführliche Erklärung für Laien – ohne Technik →</a>
+            <a href="#lehrplan21">Zum Lehrplan-21-Vergleich ↓</a>
           </p>
         </div>
+        <details class="intro-details">
+        <summary>Lösung, Ziel und Funktionsweise in Kürze</summary>
         <div class="intro-cards">
           <article class="intro-card">
             <p class="eyebrow">Die Lösung</p>
@@ -119,6 +122,7 @@
             </p>
           </article>
         </div>
+        </details>
       </section>
 
       <section class="panel-section" aria-label="Filter und Suche">
@@ -261,6 +265,23 @@
         </div>
       </section>
 
+      <section class="workspace">
+        <aside class="skill-list" aria-label="Skill Liste">
+          <div class="section-heading">
+            <h2>Skills</h2>
+            <span id="resultCount">0</span>
+          </div>
+          <div id="skillList" tabindex="-1"></div>
+        </aside>
+
+        <article class="detail" id="detailPane" role="region" aria-label="Skill-Detail">
+          <div class="empty-state">
+            <h2>Daten werden geladen</h2>
+            <p>Das Dashboard verbindet Skills, Claims und Quellen zu einem nachvollziehbaren Evidenzpfad.</p>
+          </div>
+        </article>
+      </section>
+
       <section class="panel-section" aria-label="Kennzahlen">
         <div class="section-head">
           <p class="eyebrow">Überblick</p>
@@ -307,7 +328,7 @@
         </p>
       </section>
 
-      <section class="lp21-comparison" aria-label="Lehrplan 21 Vergleich">
+      <section class="lp21-comparison" id="lehrplan21" aria-label="Lehrplan 21 Vergleich">
         <div class="comparison-header">
           <div>
             <p class="eyebrow">Curriculum Mapping</p>
@@ -408,6 +429,9 @@
               <span id="lp21MappingCount">0</span>
               <p>Mappings im Filter</p>
             </div>
+            <p id="lp21SummaryNote" class="field-hint" hidden>
+              Nicht anwendbar: Der Lehrplan 21 gilt nur für Lernende.
+            </p>
           </section>
         </div>
 
@@ -421,6 +445,8 @@
           >Methodik und Grenzen →</a>
         </p>
 
+        <details class="mapping-details">
+        <summary>Vergleich als Tabelle, mit Lehrplan-Bezug und Begründung</summary>
         <div class="mapping-table-wrap">
           <table class="mapping-table">
             <caption class="visually-hidden">
@@ -439,23 +465,7 @@
             <tbody id="lp21TableBody"></tbody>
           </table>
         </div>
-      </section>
-
-      <section class="workspace">
-        <aside class="skill-list" aria-label="Skill Liste">
-          <div class="section-heading">
-            <h2>Skills</h2>
-            <span id="resultCount">0</span>
-          </div>
-          <div id="skillList" tabindex="-1"></div>
-        </aside>
-
-        <article class="detail" id="detailPane" role="region" aria-label="Skill-Detail">
-          <div class="empty-state">
-            <h2>Daten werden geladen</h2>
-            <p>Das Dashboard verbindet Skills, Claims und Quellen zu einem nachvollziehbaren Evidenzpfad.</p>
-          </div>
-        </article>
+        </details>
       </section>
 
       <details class="ops-panel" id="pipelinePanel" aria-label="Pipeline und Jobs">

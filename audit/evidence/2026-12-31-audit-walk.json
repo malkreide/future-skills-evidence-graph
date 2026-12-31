@@ -1,0 +1,437 @@
+{
+ "einreichen.html": {
+  "visibility": "visible",
+  "lang": "de",
+  "title": "Bericht einreichen · Future Skills Evidence Graph",
+  "h1": 1,
+  "main": 1,
+  "skip": "#hauptinhalt",
+  "unnamedButtons": 0,
+  "lcp": 76,
+  "cls": 0,
+  "navCurrent": 0,
+  "light": {
+   "minText": 5.25,
+   "minEl": "eyebrow",
+   "low": [],
+   "borders": {
+    "#urlInput": 1.34,
+    "#textInput": 1.34,
+    "#dropzone": 1.34,
+    ".theme-toggle": 1.34
+   }
+  },
+  "dark": {
+   "minText": 2.44,
+   "minEl": "submit-btn",
+   "low": [
+    [
+     "submit-btn",
+     2.44
+    ]
+   ],
+   "borders": {
+    "#urlInput": 1.39,
+    "#textInput": 1.39,
+    "#dropzone": 1.39,
+    ".theme-toggle": 7.26
+   }
+  },
+  "focusStyles": [
+   "solid 2px",
+   "body"
+  ],
+  "scrollWidth320": 320,
+  "targetsUnder24at375": []
+ },
+ "architektur.html": {
+  "visibility": "visible",
+  "lang": "de",
+  "title": "Architektur · Future Skills Evidence Graph",
+  "h1": 1,
+  "main": 1,
+  "skip": "#hauptinhalt",
+  "unnamedButtons": 0,
+  "lcp": 72,
+  "cls": 0.009,
+  "navCurrent": 0,
+  "light": {
+   "minText": 4.64,
+   "minEl": "arch-tab is-active",
+   "low": [],
+   "borders": {
+    ".theme-toggle": 1.34
+   }
+  },
+  "dark": {
+   "minText": 2.16,
+   "minEl": "arch-tab is-active",
+   "low": [
+    [
+     "arch-tab is-active",
+     2.16
+    ]
+   ],
+   "borders": {
+    ".theme-toggle": 7.26
+   }
+  },
+  "focusStyles": [
+   "solid 2px"
+  ],
+  "scrollWidth320": 320,
+  "targetsUnder24at375": [
+   [
+    "Externe Quellen-APIsOpenAlex · C",
+    24
+   ],
+   [
+    "Web-Suche (grau, manuell)SearXNG",
+    24
+   ],
+   [
+    "Importingest_*.py",
+    21
+   ],
+   [
+    "Deduplizierendeduplicate_sources",
+    21
+   ],
+   [
+    "RelevanzfilterTopic · Zielgruppe",
+    21
+   ],
+   [
+    "Claims extrahierenextract_claims",
+    21
+   ],
+   [
+    "Clusterncluster_claims.py",
+    21
+   ],
+   [
+    "Pull Requestresearch/candidates",
+    21
+   ],
+   [
+    "Kandidaten-Triagetriage_candidat",
+    20
+   ],
+   [
+    "Menschliche Reviewpromote_candid",
+    24
+   ],
+   [
+    "Validierungvalidate_data.py",
+    21
+   ],
+   [
+    "Evidenz-Scorescore_evidence.py",
+    21
+   ],
+   [
+    "Buildbuild_site.py",
+    21
+   ],
+   [
+    "Statisches DashboardGitHub Pages",
+    24
+   ],
+   [
+    "docs/architektur.md",
+    16
+   ]
+  ]
+ },
+ "index.html": {
+  "visibility": "visible",
+  "lang": "de",
+  "title": "Future Skills Evidence Graph",
+  "h1": 1,
+  "main": 1,
+  "skip": "#skillList",
+  "unnamedButtons": 0,
+  "lcp": 124,
+  "cls": 0,
+  "navCurrent": 0,
+  "light": {
+   "minText": 4.23,
+   "minEl": "pill active",
+   "low": [
+    [
+     "chain-node",
+     4.46
+    ],
+    [
+     "chain-node",
+     4.46
+    ],
+    [
+     "chain-node",
+     4.46
+    ],
+    [
+     "chain-node",
+     4.46
+    ],
+    [
+     "BUTTON",
+     4.46
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ],
+    [
+     "pill active",
+     4.23
+    ]
+   ],
+   "borders": {
+    "#searchInput": 1.34,
+    "#statusFilter": 1.34,
+    ".theme-toggle": 1.34
+   }
+  },
+  "dark": {
+   "minText": 5.11,
+   "minEl": "pill active",
+   "low": [],
+   "borders": {
+    "#searchInput": 1.39,
+    "#statusFilter": 1.39,
+    ".theme-toggle": 7.26
+   }
+  },
+  "focusStyles": [
+   "solid 2px"
+  ],
+  "scrollWidth320": 320,
+  "targetsUnder24at375": [
+   [
+    "scoreFilter",
+    18
+   ],
+   [
+    "Erweiterte Filter 0 aktiv",
+    19
+   ],
+   [
+    "qualityFilter",
+    18
+   ],
+   [
+    "KI-Grundkonzepte",
+    19
+   ],
+   [
+    "Systemdenken",
+    19
+   ],
+   [
+    "KI-Kompetenz",
+    19
+   ],
+   [
+    "KI im Alltag erkennen",
+    19
+   ],
+   [
+    "Datenkompetenz",
+    19
+   ],
+   [
+    "Methodik und Grenzen →",
+    16
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Wie entsteht der Evidenz-Score?",
+    19
+   ],
+   [
+    "Ausführliche Erklärung für Laien",
+    16
+   ],
+   [
+    "Lehrplan 21",
+    20
+   ]
+  ]
+ },
+ "journeys": {
+  "desktop": {
+   "pageScreens": 8.8,
+   "searchFieldTop": 750,
+   "afterSearch": {
+    "summary": "1 von 16 Skills · 1 Filter aktiv",
+    "lp21Rows": 14,
+    "skillsTile": "16",
+    "listBelowSearchPx": 3823,
+    "innerHeight": 900
+   },
+   "focusAfterCardEnter": "BODY",
+   "focusAfterMatrixEnter": "BODY",
+   "nextTabAfterMatrix": "SUMMARY"
+  },
+  "mobile": {
+   "pageScreens": 18.7,
+   "searchFieldTop": 1331,
+   "afterSearch": {
+    "summary": "1 von 16 Skills · 1 Filter aktiv",
+    "lp21Rows": 14,
+    "skillsTile": "16",
+    "listBelowSearchPx": 6600,
+    "innerHeight": 812
+   },
+   "focusAfterCardEnter": "BODY",
+   "focusAfterMatrixEnter": "BODY",
+   "nextTabAfterMatrix": "SUMMARY"
+  },
+  "tabsToFirstCard": 46,
+  "focusAfterArrow": "BUTTON.skill-card is-selected",
+  "url": {
+   "sortFilter": "?",
+   "lp21CoverageFilter": "?",
+   "claimCountFilter": "?",
+   "trendFilter": "?",
+   "qualityFilter": "?",
+   "statusFilter": "?status=active&",
+   "ageFilter": "?age=z1&",
+   "scoreFilter": "?score=0.5&"
+  },
+  "historyEntriesAdded": 0,
+  "educator": "0.00 Durchschnittliche LP21-Abdeckung / 3 0 Zukunftslücken 0 Mappings im Filter",
+  "searchOverlapPx": {
+   "768": 48,
+   "1024": 35,
+   "1280": 23,
+   "1366": 10,
+   "1440": 10,
+   "1920": 10
+  },
+  "content": {
+   "claims": 58,
+   "claimsWithGerman": 0,
+   "uncertaintyGerman": 0,
+   "trends": [
+    "growing",
+    "emerging",
+    "stable"
+   ],
+   "trendPills": [
+    "Trend growing",
+    "Trend emerging",
+    "Trend stable"
+   ],
+   "claimsWithSourceLink": 0,
+   "claimsShown": 78,
+   "langEnElements": 0,
+   "unlinked": 0
+  },
+  "formEmpty": [
+   "Bitte eine Quellen-URL angeben (Pflichtfeld).",
+   "INPUT#urlInput"
+  ],
+  "formBadUrl": [
+   "Die Quellen-URL ist nicht wohlgeformt (z. B. https://… oder eine DOI-URL).",
+   "true"
+  ],
+  "cpu4x": {
+   "filterMs": [
+    89,
+    84,
+    82,
+    80
+   ],
+   "jsonBytes": 5412149,
+   "parseMs": 26
+  },
+  "loadError": "Daten konnten nicht geladen werdendata/index.json fehlt. Erst `python scripts/build_site.py` ausführen und `public/` serven.",
+  "loadErrorFunnel": "Prüfstand wird geladen …",
+  "loadErrorTop": 2045
+ }
+}
