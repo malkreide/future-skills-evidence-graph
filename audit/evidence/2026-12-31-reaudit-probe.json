@@ -1,0 +1,215 @@
+{
+ "errors": [],
+ "contrast": {
+  "formularfehler": {
+   "hell": {
+    "n": 30,
+    "low": []
+   },
+   "dunkel": {
+    "n": 30,
+    "low": []
+   }
+  },
+  "offen": {
+   "hell": {
+    "n": 571,
+    "low": []
+   },
+   "dunkel": {
+    "n": 571,
+    "low": []
+   }
+  },
+  "netz": {
+   "hell": {
+    "n": 444,
+    "low": []
+   },
+   "dunkel": {
+    "n": 444,
+    "low": []
+   }
+  },
+  "ladefehler": {
+   "hell": {
+    "n": 115,
+    "low": []
+   },
+   "dunkel": {
+    "n": 115,
+    "low": []
+   }
+  },
+  "lehrende": {
+   "hell": {
+    "n": 307,
+    "low": []
+   },
+   "dunkel": {
+    "n": 307,
+    "low": []
+   }
+  },
+  "leer": {
+   "hell": {
+    "n": 252,
+    "low": []
+   },
+   "dunkel": {
+    "n": 252,
+    "low": []
+   }
+  }
+ },
+ "loadErr": {
+  "375x812": [
+   293,
+   505,
+   0
+  ],
+  "1280x720": [
+   163,
+   247,
+   0
+  ],
+  "1280x900": [
+   163,
+   247,
+   0
+  ],
+  "1920x1080": [
+   163,
+   247,
+   0
+  ]
+ },
+ "searchView": {
+  "375x812": {
+   "suche": 770,
+   "karte": 1514,
+   "trefferzahl": 1361,
+   "scrollY": 33
+  },
+  "1280x720": {
+   "suche": 515,
+   "karte": 819,
+   "trefferzahl": 698,
+   "scrollY": 0
+  },
+  "1280x900": {
+   "suche": 515,
+   "karte": 819,
+   "trefferzahl": 698,
+   "scrollY": 0
+  },
+  "1920x1080": {
+   "suche": 515,
+   "karte": 819,
+   "trefferzahl": 698,
+   "scrollY": 0
+  }
+ },
+ "targets": {
+  "einreichen.html": [],
+  "architektur.html": [
+   [
+    "docs/architektur.md",
+    "P.arch-footnote",
+    "130x16",
+    "im Fliesstext",
+    "zu nah: Erklärung für Laien"
+   ]
+  ],
+  "index.html": [
+   [
+    "Zum Lehrplan-21-Vergleich ↓",
+    "P.intro-more",
+    "200x20",
+    "eigenständig",
+    "Abstand ok"
+   ],
+   [
+    "Lehrplan 21",
+    "DIV.source",
+    "90x20",
+    "eigenständig",
+    "Abstand ok"
+   ],
+   [
+    "Methodik und Grenzen →",
+    "P.method-note",
+    "156x16",
+    "im Fliesstext",
+    "Abstand ok"
+   ],
+   [
+    "Medien und Informatik",
+    "TD.",
+    "149x17",
+    "eigenständig",
+    "Abstand ok"
+   ],
+   [
+    "Medien und Informatik",
+    "TD.",
+    "149x17",
+    "eigenständig",
+    "Abstand ok"
+   ],
+   [
+    "Medien und Informatik",
+    "TD.",
+    "149x17",
+    "eigenständig",
+    "Abstand ok"
+   ],
+   [
+    "Medien und Informatik",
+    "TD.",
+    "149x17",
+    "eigenständig",
+    "Abstand ok"
+   ],
+   [
+    "Medien und Informatik",
+    "TD.",
+    "149x17",
+    "eigenständig",
+    "Abstand ok"
+   ],
+   [
+    "Medien und Informatik",
+    "TD.",
+    "149x17",
+    "eigenständig",
+    "Abstand ok"
+   ]
+  ]
+ },
+ "english": {
+  "score": [
+   18,
+   "Ein offener, transparenter Katalog von Future Skills – wie ein wissenschaftlich geprüftes ",
+   "Belege hängen als Kette zusammen. Der Score wird aus Quellenqualität und Belegstärke berec",
+   "Evidenz-Score von 0 (keine) bis 1 (stark belegt)"
+  ],
+  "review": [
+   11,
+   "starke Evidenz - Systematisches Review -",
+   "International Journal of STEM Education - 2023 - Systematisches Review",
+   "Future Skill wird durch UNESCO-GenAI-Guidance und einen ChatGPT-Rapid-Review gestützt; LP2"
+  ],
+  "reviewte": [
+   1,
+   "Gestützt durch reviewte Vorschul-Studien (Hongkong-Kindergarten-Interventionsstudie, valid"
+  ],
+  "framework": [
+   3,
+   "Future Skill wird durch UNESCO AI Competency Framework und AI-Literacy-Forschung gestützt;",
+   "UNESCO AI Competency Framework for Teachers",
+   "UNESCO AI Competency Framework for Students"
+  ]
+ },
+ "empty": "Keine Treffer\n\nFilter reduzieren oder Suchbegriff anpassen."
+}

@@ -1,0 +1,246 @@
+{
+ "einreichen.html": {
+  "visibility": "visible",
+  "lang": "de",
+  "title": "Bericht einreichen · Future Skills Evidence Graph",
+  "h1": 1,
+  "main": 1,
+  "skip": "#hauptinhalt",
+  "unnamedButtons": 0,
+  "lcp": 52,
+  "cls": 0,
+  "navCurrent": 0,
+  "light": {
+   "minText": 5.25,
+   "minEl": "eyebrow",
+   "low": [],
+   "borders": {
+    "#urlInput": 3.59,
+    "#textInput": 3.59,
+    "#dropzone": 3.59,
+    ".theme-toggle": 1.34
+   }
+  },
+  "dark": {
+   "minText": 6.43,
+   "minEl": "dropzone-sub",
+   "low": [],
+   "borders": {
+    "#urlInput": 3.75,
+    "#textInput": 3.75,
+    "#dropzone": 3.75,
+    ".theme-toggle": 7.26
+   }
+  },
+  "focusStyles": [
+   "solid 2px",
+   "body"
+  ],
+  "scrollWidth320": 320,
+  "targetsUnder24at375": []
+ },
+ "architektur.html": {
+  "visibility": "visible",
+  "lang": "de",
+  "title": "Architektur · Future Skills Evidence Graph",
+  "h1": 1,
+  "main": 1,
+  "skip": "#hauptinhalt",
+  "unnamedButtons": 0,
+  "lcp": 72,
+  "cls": 0,
+  "navCurrent": 0,
+  "light": {
+   "minText": 4.6,
+   "minEl": "arch-tab is-active",
+   "low": [],
+   "borders": {
+    ".theme-toggle": 1.34
+   }
+  },
+  "dark": {
+   "minText": 5.73,
+   "minEl": "arch-tab is-active",
+   "low": [],
+   "borders": {
+    ".theme-toggle": 7.26
+   }
+  },
+  "focusStyles": [
+   "solid 2px"
+  ],
+  "scrollWidth320": 320,
+  "targetsUnder24at375": [
+   [
+    "docs/architektur.md",
+    16
+   ]
+  ]
+ },
+ "index.html": {
+  "visibility": "visible",
+  "lang": "de",
+  "title": "Future Skills Evidence Graph",
+  "h1": 1,
+  "main": 1,
+  "skip": "#skillList",
+  "unnamedButtons": 0,
+  "lcp": 76,
+  "cls": 0,
+  "navCurrent": 0,
+  "light": {
+   "minText": 4.6,
+   "minEl": "chain-node",
+   "low": [],
+   "borders": {
+    "#searchInput": 3.59,
+    "#statusFilter": 3.59,
+    ".theme-toggle": 1.34
+   }
+  },
+  "dark": {
+   "minText": 5.73,
+   "minEl": "chain-node",
+   "low": [],
+   "borders": {
+    "#searchInput": 3.75,
+    "#statusFilter": 3.75,
+    ".theme-toggle": 7.26
+   }
+  },
+  "focusStyles": [
+   "solid 2px"
+  ],
+  "scrollWidth320": 320,
+  "targetsUnder24at375": [
+   [
+    "Zum Lehrplan-21-Vergleich ↓",
+    20
+   ],
+   [
+    "Lehrplan 21",
+    20
+   ],
+   [
+    "Methodik und Grenzen →",
+    16
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ],
+   [
+    "Medien und Informatik",
+    17
+   ]
+  ]
+ },
+ "journeys": {
+  "desktop": {
+   "pageScreens": 5.2,
+   "searchFieldTop": 515,
+   "afterSearch": {
+    "summary": "3 von 16 Skills · 1 Filter aktiv",
+    "lp21Rows": 3,
+    "skillsTile": "16",
+    "listBelowSearchPx": 304,
+    "innerHeight": 900
+   },
+   "focusAfterCardEnter": "BUTTON.skill-card is-selected",
+   "focusAfterMatrixEnter": "H2",
+   "nextTabAfterMatrix": "SUMMARY"
+  },
+  "mobile": {
+   "pageScreens": 14.5,
+   "searchFieldTop": 803,
+   "afterSearch": {
+    "summary": "3 von 16 Skills · 1 Filter aktiv",
+    "lp21Rows": 3,
+    "skillsTile": "16",
+    "listBelowSearchPx": 745,
+    "innerHeight": 812
+   },
+   "focusAfterCardEnter": "H2",
+   "focusAfterMatrixEnter": "H2",
+   "nextTabAfterMatrix": "SUMMARY"
+  },
+  "tabsToFirstCard": 15,
+  "focusAfterArrow": "BUTTON.skill-card is-selected",
+  "url": {
+   "sortFilter": "?sort=claims&",
+   "lp21CoverageFilter": "?coverage=Zukunftsluecke&",
+   "claimCountFilter": "?claims=3&",
+   "trendFilter": "?trend=emerging&",
+   "qualityFilter": "?quality=0.5&",
+   "statusFilter": "?status=active&",
+   "lp21CycleFilter": "?cycle=Zyklus+1&",
+   "scoreFilter": "?score=0.5&"
+  },
+  "historyEntriesAdded": 1,
+  "educator": "– Durchschnittliche LP21-Abdeckung / 3 – Zukunftslücken – Skills im Vergleich Nicht anwendbar: Der Lehrplan 21 gilt nur für Lernende.",
+  "searchOverlapPx": {
+   "768": -14,
+   "1024": -14,
+   "1280": -14,
+   "1366": -14,
+   "1440": -14,
+   "1920": -14
+  },
+  "content": {
+   "claims": 58,
+   "claimsWithGerman": 58,
+   "uncertaintyGerman": 16,
+   "trends": [
+    "growing",
+    "emerging",
+    "stable"
+   ],
+   "trendPills": [
+    "Trend wachsend",
+    "Trend aufkommend",
+    "Trend stabil"
+   ],
+   "claimsWithSourceLink": 92,
+   "claimsShown": 78,
+   "langEnElements": 741,
+   "unlinked": 0
+  },
+  "formEmpty": [
+   "Bitte eine Quellen-URL angeben (Pflichtfeld).",
+   "INPUT#urlInput"
+  ],
+  "formBadUrl": [
+   "Die Quellen-URL ist nicht wohlgeformt (z. B. https://… oder eine DOI-URL).",
+   "true"
+  ],
+  "cpu4x": {
+   "filterMs": [
+    57,
+    50,
+    51,
+    50
+   ],
+   "jsonBytes": 5446705,
+   "parseMs": 26
+  },
+  "loadError": "\n        \n          Der Katalog konnte nicht geladen werden\n          Prüfen Sie die Internetverbindung und versuchen Sie es erneut. Die Angaben auf dieser Seite fehlen bis dahin.\n        \n        Erneut versuchen\n      ",
+  "loadErrorFunnel": "Keine Angaben, weil der Katalog nicht geladen werden konnte.",
+  "loadErrorTop": 163
+ }
+}
