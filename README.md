@@ -78,8 +78,9 @@ catalog approaches ~5,000 sources.
 - `Skill`: reviewed or candidate future-skill profile. The editorial display
   fields carry an optional German translation (`name_de`, `definition_de`): the
   dashboard prefers them and falls back to English, active skills ship both
-  (guarded by a test), and claims stay verbatim in their source language —
-  only editorial text translates. `promote_candidate.py skill` accepts
+  (guarded by a test). `uncertainty_de` and, on claims, `statement_de` work the
+  same way: optional, reviewed by a person, and always shown with the original,
+  because the verbatim `statement` stays the evidence. `promote_candidate.py skill` accepts
   `--name-de` / `--definition-de`. An optional `audience`
   field separates the two perspectives the catalog tracks: `learner` (default —
   the future skills of learners aged 0-18, anchored to Lehrplan 21 and learner

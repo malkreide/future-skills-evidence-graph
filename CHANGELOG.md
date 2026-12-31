@@ -14,6 +14,17 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Added
 
+- **Dashboard: Welle 2 aus dem UX-Audit vom 2026-12-31.** Ein Ladefehler steht oben
+  auf der Seite, in Alltagssprache und mit «Erneut versuchen»; ohne Daten zeigt
+  keine Kachel mehr 0. Die Zurück-Taste führt nach dem Öffnen eines Skills zur
+  vorherigen Ansicht samt Scrollposition zurück. Es gibt nur noch einen
+  Zyklus-Filter: Er folgt der Lehrplan-21-Zuordnung, und der Vergleich zeigt
+  dieselbe Auswahl wie die Liste. Alte Links mit `?age=z1` gelten weiter.
+  Englische Texte sind für Screenreader ausgezeichnet, Klickziele grösser,
+  Fachbegriffe übersetzt, das Änderungsprotokoll ist zugeklappt. Neu sind die
+  optionalen Felder `statement_de` (Claim) und `uncertainty_de` (Skill): Das
+  Dashboard zeigt die geprüfte deutsche Fassung und das Original dazu.
+
 - **Die PDF-Anleitung für Bewertende lässt sich aus dem Repository bauen.**
   `scripts/build_rater_guide.py` macht aus `docs/anleitung-bewertungsbogen.md`
   das PDF, das mit dem Excel-Bogen verschickt wird, dazu die Seite, aus der

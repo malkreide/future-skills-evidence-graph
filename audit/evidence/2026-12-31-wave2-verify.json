@@ -1,0 +1,137 @@
+{
+ "errors": [],
+ "loadError": {
+  "top": 293,
+  "text": "Der Katalog konnte nicht geladen werden\n\nPrüfen Sie die Internetverbindung und versuchen Sie es erneut. Die Angaben auf dieser Seite fehlen bis dahin.\n\nErneut versuchen",
+  "leftovers": [],
+  "tiles": "–––––––",
+  "afterTyping": "Keine Angaben, weil der Katalog nicht geladen werden konnte.",
+  "focusFailed": "retryLoad",
+  "recovered": [
+   true,
+   "13",
+   "searchInput"
+  ]
+ },
+ "back_desktop": {
+  "start": "skill-generative-ai-literacy",
+  "first": "skill-ethical-technology-judgment",
+  "opened": "skill-resilience-adaptability",
+  "added": 1,
+  "back": "skill-ethical-technology-judgment",
+  "cycle": "Zyklus 2",
+  "scrollDelta": 0,
+  "focusOnOpener": true,
+  "forward": "skill-resilience-adaptability",
+  "button": "skill-ethical-technology-judgment",
+  "buttonShown": false,
+  "arrowsAdded": 1
+ },
+ "back_mobile": {
+  "start": "skill-generative-ai-literacy",
+  "first": "skill-ethical-technology-judgment",
+  "opened": "skill-resilience-adaptability",
+  "added": 1,
+  "back": "skill-ethical-technology-judgment",
+  "cycle": "Zyklus 2",
+  "scrollDelta": 0,
+  "focusOnOpener": true,
+  "forward": "skill-resilience-adaptability",
+  "button": "skill-ethical-technology-judgment",
+  "buttonShown": true,
+  "buttonAtStart": "/index.html skill-card is-selected",
+  "arrowsAdded": 1
+ },
+ "lang": {
+  "marked": 731,
+  "bad": [
+   " (International Journal of STEM Education, 2023)",
+   " (Computers and Education: Artificial Intelligence, 2023)",
+   " (International Conference on Interaction Design and Children, 2025)",
+   "International Journal of STEM Education - 2023 - Systematisches Review",
+   "Computers and Education: Artificial Intelligence - 2023 - Konzeptionelle Übersic",
+   "International Conference on Interaction Design and Children - 2025 - Begutachtet",
+   "UNESCO Guidance for Generative AI in Education and Research",
+   " (Education and Information Technologies, 2024)",
+   " (Education and Information Technologies, 2025)",
+   "Education and Information Technologies - 2024 - Begutachteter Artikel",
+   "Education and Information Technologies - 2025 - Begutachteter Artikel",
+   " (Information and Learning Sciences, 2025)",
+   "UNESCO AI Competency Framework for Teachers",
+   "Information and Learning Sciences - 2025 - Begutachteter Artikel",
+   " (International Journal of Modern Education Studies, 2025)",
+   " (SHS Web of Conferences, 2025)",
+   "International Journal of Modern Education Studies - 2025 - Begutachteter Artikel",
+   "SHS Web of Conferences - 2025 - Begutachteter Artikel",
+   " (U.S. Department of Education, 2023)",
+   " (Computers and Education: Artificial Intelligence, 2021)",
+   " (Educational Technology Research and Development, 2025)",
+   " (International Journal of Technology and Design Education, 2025)",
+   " (International Journal of Artificial Intelligence in Education, 2025)",
+   "UNESCO AI Competency Framework for Students",
+   "U.S. Department of Education - 2023 - Strategiebericht",
+   "Computers and Education: Artificial Intelligence - 2021 - Konzeptionelle Übersic",
+   "Educational Technology Research and Development - 2025 - Begutachteter Artikel",
+   "International Journal of Technology and Design Education - 2025 - Begutachteter ",
+   "International Journal of Artificial Intelligence in Education - 2025 - Begutacht",
+   " (Research Journal for Social Affairs, 2026)",
+   "Research Journal for Social Affairs - 2026 - Begutachteter Artikel",
+   " (Journal of Children and Media, 2023)",
+   " (Journal of Media Literacy Education, 2025)",
+   "Journal of Children and Media - 2023 - Begutachteter Artikel",
+   "Journal of Media Literacy Education - 2025 - Begutachteter Artikel",
+   " (Journal of the Association for Information Systems, 2026)",
+   "UNICEF Policy Guidance on AI for Children",
+   "Journal of the Association for Information Systems - 2026 - Begutachteter Artike",
+   " (International Conference on Teaching, Assessment, and Learning for Engineering",
+   "International Conference on Teaching, Assessment, and Learning for Engineering -",
+   "World Economic Forum Future of Jobs Report 2025"
+  ]
+ },
+ "trends": [
+  "Trend wachsend",
+  "Trend aufkommend",
+  "Trend stabil"
+ ],
+ "cycles": {
+  "all": [
+   16,
+   14,
+   14,
+   "14",
+   "Zeigt die Auswahl von oben: 14 von 16 Skills, 2 ohne Lehrplan-21-Bezug."
+  ],
+  "Zyklus 1": [
+   8,
+   8,
+   8,
+   "8",
+   "Zeigt die Auswahl von oben: 8 von 8 Skills."
+  ],
+  "Zyklus 2": [
+   12,
+   12,
+   12,
+   "12",
+   "Zeigt die Auswahl von oben: 12 von 12 Skills."
+  ],
+  "Zyklus 3": [
+   13,
+   13,
+   13,
+   "13",
+   "Zeigt die Auswahl von oben: 13 von 13 Skills."
+  ]
+ },
+ "search": [
+  1,
+  "1"
+ ],
+ "legacy": "?cycle=Zyklus+1&skill=skill-digital-media-literacy",
+ "small": [],
+ "pageOverflow": 0,
+ "arch": [
+  45.5994873046875,
+  0
+ ]
+}

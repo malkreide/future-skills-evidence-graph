@@ -69,6 +69,14 @@
     </header>
 
     <main class="shell">
+      <section id="loadError" class="load-error" role="alert" hidden>
+        <div>
+          <h2>Der Katalog konnte nicht geladen werden</h2>
+          <p>Prüfen Sie die Internetverbindung und versuchen Sie es erneut. Die Angaben auf dieser Seite fehlen bis dahin.</p>
+        </div>
+        <button id="retryLoad" type="button" class="ghost-button">Erneut versuchen</button>
+      </section>
+
       <section class="intro" aria-label="Über dieses Dashboard">
         <div class="intro-lead">
           <p class="eyebrow">Über dieses Dashboard</p>
@@ -125,7 +133,7 @@
         </details>
       </section>
 
-      <section class="panel-section" aria-label="Filter und Suche">
+      <section class="panel-section" id="auswahl" aria-label="Filter und Suche">
         <div class="section-head">
           <p class="eyebrow">Auswahl</p>
           <h2>Filter &amp; Suche</h2>
@@ -160,13 +168,14 @@
             </select>
           </label>
           <label>
-            Alter
-            <select id="ageFilter">
+            Zyklus
+            <select id="lp21CycleFilter">
               <option value="all">Alle Zyklen</option>
-              <option value="z1">Zyklus 1 (4–8 J.)</option>
-              <option value="z2">Zyklus 2 (8–12 J.)</option>
-              <option value="z3">Zyklus 3 (12–15 J.)</option>
+              <option value="Zyklus 1">Zyklus 1 (4–8 J.)</option>
+              <option value="Zyklus 2">Zyklus 2 (8–12 J.)</option>
+              <option value="Zyklus 3">Zyklus 3 (12–15 J.)</option>
             </select>
+            <span class="field-hint">Nach Zuordnung zum Lehrplan 21, nur Lernende.</span>
           </label>
           <label>
             Min. Evidenz
@@ -269,7 +278,7 @@
         <aside class="skill-list" aria-label="Skill Liste">
           <div class="section-heading">
             <h2>Skills</h2>
-            <span id="resultCount">0</span>
+            <span id="resultCount">–</span>
           </div>
           <div id="skillList" tabindex="-1"></div>
         </aside>
@@ -277,7 +286,7 @@
         <article class="detail" id="detailPane" role="region" aria-label="Skill-Detail">
           <div class="empty-state">
             <h2>Daten werden geladen</h2>
-            <p>Das Dashboard verbindet Skills, Claims und Quellen zu einem nachvollziehbaren Evidenzpfad.</p>
+            <p>Das Dashboard verbindet Skills, Aussagen und Quellen zu einem nachvollziehbaren Evidenzpfad.</p>
           </div>
         </article>
       </section>
@@ -289,21 +298,21 @@
         </div>
         <div class="metrics">
           <button type="button" class="metric-filter" data-status="all" aria-pressed="false" title="Alle Skills anzeigen">
-            <span id="metricSkills">0</span>
+            <span id="metricSkills">–</span>
             <p>Skills</p>
           </button>
           <div class="metric">
-            <span id="metricClaims">0</span>
+            <span id="metricClaims">–</span>
             <p>Aussagen</p>
             <small id="metricClaimsNote" class="metric-note"></small>
           </div>
           <div class="metric">
-            <span id="metricSources">0</span>
+            <span id="metricSources">–</span>
             <p>Quellen</p>
             <small id="metricSourcesNote" class="metric-note"></small>
           </div>
           <button type="button" class="metric-filter" data-status="candidate" aria-pressed="false" title="Nur Skill-Kandidaten anzeigen">
-            <span id="metricCandidate">0</span>
+            <span id="metricCandidate">–</span>
             <p>Skill-Kandidaten</p>
           </button>
         </div>
@@ -331,8 +340,12 @@
       <section class="lp21-comparison" id="lehrplan21" aria-label="Lehrplan 21 Vergleich">
         <div class="comparison-header">
           <div>
-            <p class="eyebrow">Curriculum Mapping</p>
+            <p class="eyebrow">Abgleich mit dem Lehrplan</p>
             <h2>Lehrplan 21 Vergleich</h2>
+            <p class="comparison-scope">
+              <span id="lp21Scope"></span>
+              <a href="#auswahl">Auswahl ändern ↑</a>
+            </p>
           </div>
           <div class="comparison-controls">
             <div class="view-toggle" role="group" aria-label="Darstellung">
@@ -342,15 +355,6 @@
                 <button type="button" data-lp21-view="radar" aria-pressed="false">Netz</button>
               </span>
             </div>
-            <label>
-              Zyklus
-              <select id="lp21CycleFilter">
-                <option value="all">Alle Zyklen</option>
-                <option value="Zyklus 1">Zyklus 1 (4–8 J.)</option>
-                <option value="Zyklus 2">Zyklus 2 (8–12 J.)</option>
-                <option value="Zyklus 3">Zyklus 3 (12–15 J.)</option>
-              </select>
-            </label>
           </div>
         </div>
 
@@ -403,7 +407,7 @@
               <div id="radarTooltip" class="radar-tooltip" role="status" aria-hidden="true"></div>
             </div>
             <figcaption class="legend">
-              <span><i class="legend-evidence"></i> Future Evidence</span>
+              <span><i class="legend-evidence"></i> Evidenz-Score</span>
               <span><i class="legend-lp21"></i> LP21-Abdeckung</span>
               <span class="signal-legend" hidden>
                 <i class="legend-signal" aria-hidden="true"></i> Arbeitsmarkt-Korridor (Spanne über zwei Quellenarten)
@@ -418,16 +422,16 @@
 
           <section class="lp21-summary" aria-label="Lehrplan 21 Zusammenfassung">
             <div>
-              <span id="lp21Average">0.00</span>
+              <span id="lp21Average">–</span>
               <p>Durchschnittliche LP21-Abdeckung / 3</p>
             </div>
             <div>
-              <span id="lp21GapCount">0</span>
+              <span id="lp21GapCount">–</span>
               <p>Zukunftslücken</p>
             </div>
             <div>
-              <span id="lp21MappingCount">0</span>
-              <p>Mappings im Filter</p>
+              <span id="lp21MappingCount">–</span>
+              <p>Skills im Vergleich</p>
             </div>
             <p id="lp21SummaryNote" class="field-hint" hidden>
               Nicht anwendbar: Der Lehrplan 21 gilt nur für Lernende.
@@ -450,14 +454,14 @@
         <div class="mapping-table-wrap">
           <table class="mapping-table">
             <caption class="visually-hidden">
-              Vergleich der Future-Evidence-Scores mit der Lehrplan-21-Abdeckung je Future Skill.
+              Vergleich der Evidenz-Scores mit der Lehrplan-21-Abdeckung je Future Skill.
             </caption>
             <thead>
               <tr>
                 <th scope="col">Future Skill</th>
-                <th scope="col">Future Evidence</th>
+                <th scope="col">Evidenz-Score</th>
                 <th scope="col">LP21-Abdeckung</th>
-                <th scope="col">Gap</th>
+                <th scope="col">Einschätzung</th>
                 <th scope="col">Lehrplan-21-Bezug</th>
                 <th scope="col">Evidenzpfad</th>
               </tr>

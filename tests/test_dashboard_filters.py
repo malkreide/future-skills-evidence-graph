@@ -165,7 +165,8 @@ class FilterDataShapeTests(unittest.TestCase):
         self.assertIn("claim.context_only", body.group(1))
         self.assertIn("Kontext, zählt nicht im Score", body.group(1))
         # Supporting and contradicting lists both go through it.
-        self.assertEqual(APP_JS.count("meta.textContent = claimMetaText(claim)"), 2)
+        self.assertEqual(len(re.findall(r"append\(claimItem\(claim, sourceMap", APP_JS)), 2)
+        self.assertIn("meta.append(claimMetaText(claim)", APP_JS)
 
 
 class FilterWiringTests(unittest.TestCase):
@@ -178,17 +179,18 @@ class FilterWiringTests(unittest.TestCase):
             "qualityFilter",
             "trendFilter",
             "sortFilter",
+            "lp21CycleFilter",
         ]
         defaults = re.search(r"const FILTER_DEFAULTS = \{(.*?)\};", APP_JS, re.DOTALL).group(1)
         url_map = re.search(r"const URL_PARAM_MAP = \{(.*?)\};", APP_JS, re.DOTALL).group(1)
-        reset = re.search(r"function resetFilters\(\) \{(.*?)\n\}", APP_JS, re.DOTALL).group(1)
+        reset = re.search(r"function resetControls\(\) \{(.*?)\n\}", APP_JS, re.DOTALL).group(1)
         values = re.search(
             r"function currentControlValues\(\) \{(.*?)\n\}", APP_JS, re.DOTALL
         ).group(1)
         for control in controls:
             with self.subTest(control):
                 self.assertIn(control, url_map, "missing from URL_PARAM_MAP")
-                self.assertIn(control, reset, "missing from resetFilters")
+                self.assertIn(control, reset, "missing from resetControls")
                 self.assertIn(control, values, "missing from currentControlValues")
                 key = re.search(rf'(\w+): "{control}"', url_map).group(1)
                 self.assertRegex(defaults, rf"\b{key}:", "missing from FILTER_DEFAULTS")

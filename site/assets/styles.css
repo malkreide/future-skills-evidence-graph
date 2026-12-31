@@ -330,6 +330,7 @@ select {
   font-size: 13px;
   font-weight: 600;
   gap: 8px;
+  min-height: 44px;
 }
 
 .advanced-badge {
@@ -404,11 +405,82 @@ select {
   padding-left: 12px;
 }
 
-.score-info summary {
+/* 44 px high touch targets; block + line-height keeps the native marker. */
+.score-info summary,
+.change-log summary,
+.original-text summary {
   color: var(--green);
   cursor: pointer;
   font-size: 13px;
   font-weight: 600;
+  line-height: 20px;
+  padding: 12px 0;
+}
+
+.original-text summary {
+  padding: 2px 0;
+}
+
+.original-text p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.detail-back {
+  justify-self: start;
+  margin-bottom: 12px;
+  min-height: 44px;
+}
+
+/* Next to the list the button only helps someone who jumped here. */
+@media (min-width: 921px) {
+  .detail:not(.is-opened) .detail-back {
+    display: none;
+  }
+}
+
+.load-error {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--red);
+  border-left-width: 5px;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding: 14px 18px;
+}
+
+.load-error[hidden] {
+  display: none;
+}
+
+.load-error h2 {
+  font-size: 18px;
+  margin: 0 0 4px;
+}
+
+.load-error p {
+  margin: 0;
+}
+
+.load-error .ghost-button {
+  min-height: 44px;
+}
+
+.comparison-scope {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 6px 0 0;
+}
+
+.comparison-scope a {
+  color: var(--green);
+  display: inline-block;
+  font-weight: 600;
+  padding: 3px 0;
 }
 
 .score-info p {
@@ -420,6 +492,8 @@ select {
 
 .score-info a {
   color: var(--green);
+  display: inline-block;
+  padding: 4px 0;
   font-size: 13px;
 }
 
@@ -488,7 +562,7 @@ select {
 }
 
 .toolbar-fields {
-  align-items: end;
+  align-items: start;
   display: grid;
   gap: 14px;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -524,7 +598,7 @@ select {
 }
 
 .toolbar input[type="range"] {
-  min-height: auto;
+  min-height: 24px;
   padding: 0;
 }
 
@@ -1303,17 +1377,14 @@ select {
   box-shadow: inset 3px 0 0 var(--green);
 }
 
-.matrix-skill-link,
-.matrix-skill-name {
-  font-weight: 700;
-}
-
 .matrix-skill-link {
   background: none;
   border: 0;
   color: var(--text);
   cursor: pointer;
   font-size: inherit;
+  font-weight: 700;
+  min-height: 24px;
   padding: 0;
   text-align: left;
 }
@@ -1913,8 +1984,7 @@ select {
     width: auto;
   }
 
-  .matrix-skill-link,
-  .matrix-skill-name {
+  .matrix-skill-link {
     font-size: 13px;
   }
 

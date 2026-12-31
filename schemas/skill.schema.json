@@ -30,7 +30,7 @@
     "definition_de": {
       "type": "string",
       "minLength": 12,
-      "description": "Optional German display definition (see name_de). Claims stay verbatim in their source language; only these editorial fields translate."
+      "description": "Optional German display definition (see name_de). A claim keeps its verbatim statement; its German version is statement_de."
     },
     "age_range": { "type": "string" },
     "audience": { "type": "string", "enum": ["learner", "educator"] },
@@ -47,6 +47,11 @@
     "contradicting_claim_ids": { "type": "array", "items": { "type": "string" } },
     "framework_mapping_ids": { "type": "array", "items": { "type": "string" } },
     "uncertainty": { "type": "string" },
+    "uncertainty_de": {
+      "type": "string",
+      "minLength": 12,
+      "description": "Optional German version of uncertainty for display, reviewed by a person (see definition_de)."
+    },
     "change_log": {
       "type": "array",
       "items": {
