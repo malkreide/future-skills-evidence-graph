@@ -11,6 +11,11 @@
   --amber: #8f5200;
   --red: #a43f3f;
   --focus: #315f9f;
+  /* Ground for green text (labels, active tabs). At 16% the text fell to
+     4.2:1; 10% keeps it above 4.5:1 in both themes. [A11Y-005] */
+  --green-tint: color-mix(in srgb, var(--green) 10%, var(--surface));
+  /* Outline of form fields: WCAG 1.4.11 asks 3:1, --line has 1.3:1. */
+  --field-border: #7d8a86;
   --shadow: 0 16px 40px rgba(24, 45, 38, 0.08);
   /* Chart marks that tell the two series apart (Future Evidence vs. LP21
      coverage in the radar, the matrix and their legends). Kept apart from
@@ -40,6 +45,7 @@
   --amber: #e0a24a;
   --red: #e58a8a;
   --focus: #86aee6;
+  --field-border: #6b7c75;
   --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
   /* The text tokens above sit too light for marks (OKLCH L 0.71 / 0.74, band
      0.48-0.67), the blue too gray (C 0.092 < 0.10), and the pair too close
@@ -417,7 +423,7 @@ select {
 }
 
 .chain-node {
-  background: color-mix(in srgb, var(--green) 12%, var(--surface));
+  background: var(--green-tint);
   border: 1px solid color-mix(in srgb, var(--green) 35%, var(--line));
   border-radius: 999px;
   color: var(--green);
@@ -483,7 +489,7 @@ select {
 .toolbar input,
 .toolbar select {
   background: var(--surface);
-  border: 1px solid var(--line);
+  border: 1px solid var(--field-border);
   border-radius: 6px;
   color: var(--text);
   min-height: 42px;
@@ -821,7 +827,7 @@ select {
 }
 
 .status-success {
-  background: color-mix(in srgb, var(--green) 16%, var(--surface));
+  background: var(--green-tint);
   color: var(--green);
 }
 
@@ -869,7 +875,7 @@ select {
 
 .comparison-header select {
   background: var(--surface);
-  border: 1px solid var(--line);
+  border: 1px solid var(--field-border);
   border-radius: 6px;
   color: var(--text);
   min-height: 42px;
@@ -1182,7 +1188,7 @@ select {
 }
 
 .view-toggle-buttons button[aria-pressed="true"] {
-  background: color-mix(in srgb, var(--green) 12%, var(--surface));
+  background: var(--green-tint);
   box-shadow: inset 0 -2px 0 var(--green);
   color: var(--green);
 }
@@ -1680,7 +1686,7 @@ select {
 }
 
 .pill.active {
-  background: color-mix(in srgb, var(--green) 16%, var(--surface));
+  background: var(--green-tint);
   color: var(--green);
 }
 

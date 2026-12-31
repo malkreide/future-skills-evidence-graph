@@ -57,3 +57,63 @@ class SelectionFocusTests(unittest.TestCase):
     def test_the_detail_heading_can_take_focus(self) -> None:
         self.assertIn("title.tabIndex = -1;", function_body("renderDetail"))
         self.assertIn("heading.focus(", function_body("focusDetail"))
+
+
+def _rgb(value: str) -> list[float]:
+    return [int(value[i : i + 2], 16) / 255 for i in (1, 3, 5)]
+
+
+def contrast(first: list[float], second: list[float]) -> float:
+    def luminance(rgb: list[float]) -> float:
+        r, g, b = (c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb)
+        return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+    high, low = sorted((luminance(first), luminance(second)), reverse=True)
+    return (high + 0.05) / (low + 0.05)
+
+
+def tokens(theme: str) -> dict[str, list[float]]:
+    selector = ":root" if theme == "light" else ':root[data-theme="dark"]'
+    pairs = re.findall(r"--([\w-]+): (#[0-9a-f]{6});", rule(STYLES, selector))
+    return {name: _rgb(value) for name, value in pairs}
+
+
+class ContrastTests(unittest.TestCase):
+    """A11Y-005: text at least 4.5:1, field outlines at least 3:1, both themes."""
+
+    def test_the_formula_matches_the_wcag_reference_values(self) -> None:
+        self.assertAlmostEqual(contrast(_rgb("#000000"), _rgb("#ffffff")), 21.0, places=2)
+        self.assertAlmostEqual(contrast(_rgb("#777777"), _rgb("#ffffff")), 4.48, places=2)
+
+    def test_green_text_on_its_tint(self) -> None:
+        share = re.search(r"--green-tint: color-mix\(in srgb, var\(--green\) (\d+)%", STYLES)
+        self.assertIsNotNone(share)
+        part = int(share.group(1)) / 100
+        for theme in ("light", "dark"):
+            color = tokens(theme)
+            tint = [g * part + s * (1 - part) for g, s in zip(color["green"], color["surface"])]
+            self.assertGreaterEqual(contrast(color["green"], tint), 4.5, theme)
+
+    def test_green_labels_use_the_tint(self) -> None:
+        for css, selector in (
+            (STYLES, ".pill.active"),
+            (STYLES, ".chain-node"),
+            (STYLES, '.view-toggle-buttons button[aria-pressed="true"]'),
+            (ARCH_CSS, ".arch-tab.is-active"),
+        ):
+            self.assertIn("background: var(--green-tint);", rule(css, selector), selector)
+
+    def test_submit_button_text(self) -> None:
+        self.assertIn("  color: var(--surface);", rule(SUBMIT_CSS, ".submit-btn"))
+        for theme in ("light", "dark"):
+            color = tokens(theme)
+            self.assertGreaterEqual(contrast(color["surface"], color["green"]), 4.5, theme)
+
+    def test_form_field_outlines(self) -> None:
+        for theme in ("light", "dark"):
+            color = tokens(theme)
+            for ground in ("surface", "surface-2"):
+                self.assertGreaterEqual(contrast(color["field-border"], color[ground]), 3.0, theme)
+        self.assertIn("var(--field-border)", rule(STYLES, ".toolbar input,\n.toolbar select"))
+        self.assertIn("var(--field-border)", rule(SUBMIT_CSS, ".submit-card input,\n.submit-card textarea"))
+        self.assertIn("var(--field-border)", rule(SUBMIT_CSS, ".dropzone"))
