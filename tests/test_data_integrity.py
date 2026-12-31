@@ -167,6 +167,43 @@ class DataIntegrityTests(unittest.TestCase):
         }
         self.assertEqual(skill_score(contradicted, scores), skill_score(clean, scores))
 
+    def test_labour_market_forecasts_never_enter_a_score(self) -> None:
+        sources = {"src-1": {"id": "src-1", "source_type": "policy_report"}}
+        base = {"status": "reviewed", "evidence_strength": "moderate", "source_ids": ["src-1"]}
+        claims = [
+            {**base, "id": "c-evidence", "evidence_type": "policy_synthesis"},
+            {**base, "id": "c-forecast", "evidence_type": "labor_market_forecast"},
+        ]
+        scores = reviewed_claim_scores(claims, sources)
+        self.assertEqual(set(scores), {"c-evidence"})
+        # Left out by rule, not because something is wrong with it.
+        self.assertEqual(unscoreable_reviewed_claims(claims, sources), {})
+
+        plain = {"supporting_claim_ids": ["c-evidence"]}
+        supported = {"supporting_claim_ids": ["c-evidence", "c-forecast"]}
+        contradicted = {**plain, "contradicting_claim_ids": ["c-forecast"]}
+        self.assertEqual(skill_score(supported, scores), skill_score(plain, scores))
+        self.assertEqual(skill_score(contradicted, scores), skill_score(plain, scores))
+
+    def test_active_skill_resting_only_on_forecasts_fails_validation(self) -> None:
+        import validate_data
+
+        def load(kind):
+            records = load_records(kind)
+            if kind == "skills":
+                for skill in records:
+                    if skill["id"] == "skill-resilience-adaptability":
+                        skill["supporting_claim_ids"] = [
+                            "claim-labor-market-analytical-ai-resilience"
+                        ]
+                        skill["evidence_score"] = 0.0
+            return records
+
+        with mock.patch.object(validate_data, "load_records", load):
+            errors = validate_data.validate_repository()
+        self.assertEqual(len(errors), 1, errors)
+        self.assertIn("skill-resilience-adaptability is active but rests only on context", errors[0])
+
     def test_claim_score_reports_unknown_instead_of_scoring_it_as_weak(self) -> None:
         # Each of these three used to produce a number: a missing source and an
         # unknown evidence_strength scored 0 for their component, an unweighted
@@ -237,6 +274,7 @@ class DataIntegrityTests(unittest.TestCase):
         for key, mutation in (
             ("source_weights", {**method_parameters()["source_weights"], "book": 0.76}),
             ("claim_weights", {**method_parameters()["claim_weights"], "low": 0.36}),
+            ("context_evidence_types", ()),
             ("breadth_saturation", 7),
             ("breadth_floor", 0.71),
             ("contradiction_penalty", 0.11),

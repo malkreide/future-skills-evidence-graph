@@ -632,6 +632,24 @@ um einen Breitenfaktor (voll ab `BREADTH_SATURATION` = 6 unabhängigen
 Claims, Untergrenze `BREADTH_FLOOR` = 0,85) und vermindert um
 `CONTRADICTION_PENALTY` = 0,1 je widersprechendem Claim.
 
+### Kontext ist keine Evidenz
+
+Claims vom Typ `labor_market_forecast` gehen seit 1.3.0 nicht in den Score
+ein, weder als Beleg noch als Gegenbeleg (`CONTEXT_EVIDENCE_TYPES`). Eine
+Arbeitsmarktprognose sagt, was Arbeitgeber erwarten. Sie sagt nichts
+darüber, ob Kinder eine Kompetenz lernen können oder ob Unterricht dazu
+wirkt. Der Layer «Arbeitsmarkt-Signale» hält solche Daten schon immer aus
+dem Score heraus ([Methodik](arbeitsmarkt-signale-methodik.md)); die ältere
+WEF-Prognose von 2025 zählte als Claim trotzdem mit.
+
+Die Claims bleiben mit ihren Skills verknüpft und sichtbar. Das Dashboard
+kennzeichnet sie mit «Kontext, zählt nicht im Score». Ein aktiver Skill,
+der *nur* auf solchen Claims ruht, ist ein Validierungsfehler.
+
+**Grenze:** Die Regel liest den Typ des Claims, nicht seine Quellen.
+Ein Claim eines anderen Typs, der einen Arbeitsmarktbericht nur mitzitiert,
+zählt weiterhin.
+
 ### Legacy: `evidence_strength`
 
 | Stufe | Gewicht | Definition (historisch) |
@@ -731,6 +749,7 @@ unter Regeln gelesen zu werden, die ihre Autorin nie gesehen hat.
 | 1.0.0 | 2026-08-09 | Erstfassung: Anker dokumentiert, „unbekannt ≠ schwach", Versionierung eingeführt. | Keine Score-Änderung; die Formel war zuvor unversioniert dieselbe. |
 | 1.1.0 | 2026-08-09 | `BREADTH_FLOOR` 0,7 → 0,85. | 11 von 16 Scores geändert (+0,01 bis +0,08). Rangfolge in der Gruppe Lernende: Datenkompetenz 8 → 3, Systemdenken 7 → 10. |
 | 1.2.0 | 2026-08-10 | Claim-Komponente liest `appraisal.evidence_certainty`; `very_low` = 0,15 ergänzt, `unverifiable` macht unbewertbar. | Keine Score-Änderung zum Zeitpunkt der Einführung; alle 16 Skills neu gestempelt. |
+| 1.3.0 | 2026-12-31 | Arbeitsmarktprognosen (`labor_market_forecast`) sind Kontext und zählen nicht mehr. | 1 von 16 Scores geändert: Kritisches Denken 0,60 → 0,57. KI-Kompetenz (0,71) und Resilienz (0,65) verlieren je einen Beleg, ihr Wert bleibt gerundet gleich; Resilienz ruht damit auf einem einzigen Claim. Keine Rangänderung. |
 
 Die erste inhaltliche Score-Bewegung entstand nicht durch eine
 Methodenänderung, sondern durch **Daten**: die Begutachtung der 59

@@ -32,7 +32,7 @@ from score_context import (  # noqa: E402
     quality_vs_breadth_note,
     score_contexts,
 )
-from score_evidence import reviewed_claim_scores, score_breakdown, skill_score  # noqa: E402
+from score_evidence import is_context_claim, reviewed_claim_scores, score_breakdown, skill_score  # noqa: E402
 
 
 def _skill(skill_id, claims, *, status="active", audience="learner", score=0.0, contra=()):
@@ -78,13 +78,20 @@ class BreakdownTests(unittest.TestCase):
         # The guarantee that matters in production: what the dashboard prints
         # next to a stored score actually adds up to that stored score.
         sources = {source["id"]: source for source in load_records("sources")}
-        scores = reviewed_claim_scores(load_records("claims"), sources)
+        claims = {claim["id"]: claim for claim in load_records("claims")}
+        scores = reviewed_claim_scores(list(claims.values()), sources)
         active = [skill for skill in load_records("skills") if skill["status"] == "active"]
         self.assertGreater(len(active), 0)
         for skill in active:
             parts = score_breakdown(skill, scores)
             self.assertEqual(parts["evidence_score"], skill["evidence_score"], skill["id"])
-            self.assertEqual(parts["supporting_claims"], len(skill["supporting_claim_ids"]))
+            # Every linked claim counts, except the ones that are context by rule.
+            evidence = [
+                claim_id
+                for claim_id in skill["supporting_claim_ids"]
+                if not is_context_claim(claims[claim_id])
+            ]
+            self.assertEqual(parts["supporting_claims"], len(evidence), skill["id"])
 
     def test_a_skill_without_reviewed_claims_has_no_parts_to_show(self) -> None:
         parts = score_breakdown(_skill("s", []), {})

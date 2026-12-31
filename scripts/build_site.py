@@ -13,7 +13,7 @@ from common import ROOT, load_records, write_json
 from market_signals import signal_layer
 from review_funnel import review_funnel
 from score_context import quality_vs_breadth_note, score_contexts
-from score_evidence import reviewed_claim_scores
+from score_evidence import is_context_claim, reviewed_claim_scores
 from validate_data import validate_repository
 
 # Matches local CSS/JS references in the HTML, e.g. src="./assets/app.js".
@@ -71,6 +71,11 @@ def build_index() -> dict[str, object]:
         context = dict(contexts[skill["id"]])
         context["note"] = quality_vs_breadth_note(context)
         skill["score_context"] = context
+    # The dashboard lists context claims next to the evidence. Without a mark
+    # a reader would count more claims than the score says it rests on.
+    for claim in claims:
+        if is_context_claim(claim):
+            claim["context_only"] = True
     now = datetime.now(UTC).replace(microsecond=0)
     return {
         "generated_at": now.isoformat().replace("+00:00", "Z"),

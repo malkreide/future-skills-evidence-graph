@@ -131,7 +131,7 @@ reproducible evidence path.
 What the numbers *mean* is documented in
 [docs/evidenz-bewertung-anker.md](docs/evidenz-bewertung-anker.md): anchored
 definitions of `low` / `moderate` / `strong`, a rationale for every source-type
-weight, and the rule for changing them. Two properties the scoring enforces:
+weight, and the rule for changing them. Three properties the scoring enforces:
 
 - **Unknown is not weak.** A claim with an unresolvable source, an unweighted
   `source_type`, an `evidence_certainty` of `unverifiable`, or an
@@ -140,6 +140,9 @@ weight, and the rule for changing them. Two properties the scoring enforces:
   number that reads like a bad score. Such a claim leaves the calculation, and
   `validate_data.py` fails on any *reviewed* claim that cannot be scored — so a
   data defect is loud instead of quietly counted as weak evidence.
+- **Context is not evidence.** Claims of type `labor_market_forecast` stay linked
+  to their skills and visible in the dashboard, but never enter a score. An active
+  skill resting only on such claims fails validation.
 - **Every stored score names its method.** `score_evidence.py` carries a
   `METHOD_VERSION` plus a fingerprint derived from the scoring constants
   themselves; changing a weight without bumping the version fails validation and

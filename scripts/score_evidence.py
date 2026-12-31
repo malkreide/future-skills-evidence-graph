@@ -26,6 +26,10 @@ sure are we that this claim holds", the legacy value conflated design,
 quantity and effect direction. scripts/appraisal.py is the successor
 model; a legacy value keeps producing exactly the number it always did.
 
+Context is not evidence. Claims of a type in CONTEXT_EVIDENCE_TYPES
+(labour-market forecasts) stay linked to their skills but never enter a
+score, neither as support nor as contradiction.
+
 Unknown is not the same as weak. A claim whose source is missing, whose
 source type has no weight, whose certainty is 'unverifiable', or whose
 evidence_strength is not one of the anchored levels is *unscoreable*:
@@ -81,6 +85,15 @@ CLAIM_WEIGHTS = {"strong": 1.0, "moderate": 0.7, "low": 0.35}
 # not weak", applied to the one case the old scale could not express.
 CERTAINTY_WEIGHTS = {"strong": 1.0, "moderate": 0.7, "low": 0.35, "very_low": 0.15}
 
+# Evidence types that are context, not evidence. A labour-market forecast
+# says what employers expect to need; it says nothing about whether children
+# can learn the skill or whether teaching it works. The market-signal layer
+# has always kept such data out of the score
+# (docs/arbeitsmarkt-signale-methodik.md); this applies the same rule to
+# claims. They stay attached to their skills and visible, in both the
+# supporting and the contradicting direction, but carry no weight.
+CONTEXT_EVIDENCE_TYPES = ("labor_market_forecast",)
+
 # A skill with this many supporting claims gets the full breadth factor.
 BREADTH_SATURATION = 6
 BREADTH_FLOOR = 0.85
@@ -93,7 +106,7 @@ CLAIM_COMPONENT_WEIGHT = 0.4
 # constant above changes: the stored evidence_score of an active skill
 # records the version that produced it, so two numbers computed under
 # different methods can never sit side by side unmarked.
-METHOD_VERSION = "1.2.0"
+METHOD_VERSION = "1.3.0"
 
 # The fingerprint each declared version must produce. It is derived from
 # the constants themselves, so editing a weight without bumping
@@ -103,6 +116,7 @@ METHOD_FINGERPRINTS = {
     "1.0.0": "7e6e20f1eec2da83",
     "1.1.0": "75279e202834675b",
     "1.2.0": "963ef4091391eaaa",
+    "1.3.0": "4264bf1aae11022f",
 }
 
 
@@ -112,6 +126,7 @@ def method_parameters() -> dict[str, Any]:
         "source_weights": SOURCE_WEIGHTS,
         "claim_weights": CLAIM_WEIGHTS,
         "certainty_weights": CERTAINTY_WEIGHTS,
+        "context_evidence_types": CONTEXT_EVIDENCE_TYPES,
         "breadth_saturation": BREADTH_SATURATION,
         "breadth_floor": BREADTH_FLOOR,
         "contradiction_penalty": CONTRADICTION_PENALTY,
@@ -133,6 +148,11 @@ def fingerprint(parameters: dict[str, Any]) -> str:
 
 def method_fingerprint() -> str:
     return fingerprint(method_parameters())
+
+
+def is_context_claim(claim: dict[str, Any]) -> bool:
+    """Whether a claim is shown as context but never enters a score."""
+    return claim.get("evidence_type") in CONTEXT_EVIDENCE_TYPES
 
 
 def claim_score_problem(
@@ -225,13 +245,14 @@ def reviewed_claim_scores(
 
     Claims that are still candidates or were rejected get no score at
     all, so skill_score skips them for both supporting and contradicting
-    references instead of counting them at full weight. Unscoreable
+    references instead of counting them at full weight. Context claims
+    (CONTEXT_EVIDENCE_TYPES) are left out by rule. Unscoreable
     reviewed claims drop out the same way, and validate_data.py reports
     them via unscoreable_reviewed_claims.
     """
     scores = {}
     for claim in claims:
-        if claim.get("status") != "reviewed":
+        if claim.get("status") != "reviewed" or is_context_claim(claim):
             continue
         score = claim_score(claim, sources)
         if score is not None:

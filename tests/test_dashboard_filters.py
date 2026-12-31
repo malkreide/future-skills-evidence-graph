@@ -150,6 +150,23 @@ class FilterDataShapeTests(unittest.TestCase):
             self.assertIn("supporting_claims", context)
             self.assertIn("claim_quality", context)
 
+    def test_context_claims_are_marked_in_the_index_and_the_claim_list(self) -> None:
+        import build_site
+
+        marked = {
+            claim["id"]: claim["evidence_type"]
+            for claim in build_site.build_index()["claims"]
+            if claim.get("context_only")
+        }
+        self.assertIn("claim-labor-market-analytical-ai-resilience", marked)
+        self.assertEqual(set(marked.values()), {"labor_market_forecast"})
+        body = re.search(r"function claimMetaText\(claim\) \{(.*?)\n\}", APP_JS, re.DOTALL)
+        self.assertIsNotNone(body, "claimMetaText not found in app.js")
+        self.assertIn("claim.context_only", body.group(1))
+        self.assertIn("Kontext, zählt nicht im Score", body.group(1))
+        # Supporting and contradicting lists both go through it.
+        self.assertEqual(APP_JS.count("meta.textContent = claimMetaText(claim)"), 2)
+
 
 class FilterWiringTests(unittest.TestCase):
     def test_every_control_has_a_default_a_url_param_and_a_reset(self) -> None:
