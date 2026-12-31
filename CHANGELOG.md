@@ -118,6 +118,17 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Fixed
 
+- **Dashboard: Welle 1 aus dem UX-Audit vom 31.12.2026.** Jede Aussage im
+  Evidenzpfad nennt und verlinkt ihre Quelle. Die Skill-Liste steht direkt
+  unter der Suche; Kennzahlen, Prüftrichter und Lehrplan-21-Vergleich folgen
+  danach, Kurzerklärung und Vergleichstabelle sind zugeklappt. Der
+  Tastaturfokus bleibt nach der Auswahl eines Skills erhalten. Absende-Knopf,
+  grüne Labels und Feldrahmen erreichen die Kontraste nach WCAG AA. Der
+  geteilte Link enthält alle Filter, und die Lehrenden-Sicht zeigt beim
+  Lehrplan 21 «nicht anwendbar» statt null Lücken. Bericht, Befunde und
+  offener Plan liegen unter `audit/`; `tests/test_ux_findings.py` sichert die
+  Korrekturen ab.
+
 - **Arbeitsmarkt-Signale: keine Scheinkorridore aus nicht rangierbaren
   Quellen.** Eine Quelle mit nur einem Eintrag in ihrer Taxonomie (etwa ein
   einzelner Anteil «1,8 % der Inserate verlangen KI-Skills») erhielt die
