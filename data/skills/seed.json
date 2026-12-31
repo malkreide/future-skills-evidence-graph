@@ -36,6 +36,7 @@
       "map-ai-literacy-digcomp"
     ],
     "uncertainty": "Evidence strongly supports AI literacy as a broad capability, but age-specific progressions still need more empirical validation.",
+    "uncertainty_de": "Die Evidenz st\u00fctzt KI-Kompetenz als breite F\u00e4higkeit stark. Altersspezifische Lernverl\u00e4ufe m\u00fcssen aber noch besser empirisch gepr\u00fcft werden.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -159,6 +160,7 @@
       "map-critical-thinking-digcomp"
     ],
     "uncertainty": "Strong directional support, but measurement varies across subjects and age groups; domain-specificity critiques question how far generic critical thinking transfers.",
+    "uncertainty_de": "Die Richtung ist stark gest\u00fctzt, die Messung unterscheidet sich aber je nach Fach und Altersgruppe. Kritik an der Fachgebundenheit stellt infrage, wie weit sich allgemeines kritisches Denken \u00fcbertragen l\u00e4sst.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -257,6 +259,7 @@
       "map-data-literacy-digcomp"
     ],
     "uncertainty": "Clear framework support; needs more child-centered evidence on effective teaching progressions.",
+    "uncertainty_de": "Klar durch Rahmenwerke gest\u00fctzt. Es braucht mehr auf Kinder bezogene Evidenz zu wirksamen Lernverl\u00e4ufen im Unterricht.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -332,6 +335,7 @@
       "map-media-literacy-digcomp"
     ],
     "uncertainty": "Well-established as a broad capability; AI-specific media literacy needs continuous updating.",
+    "uncertainty_de": "Als breite F\u00e4higkeit gut etabliert. Die KI-bezogene Medienkompetenz muss laufend aktualisiert werden.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -429,6 +433,7 @@
       "map-ethics-unicef"
     ],
     "uncertainty": "Policy evidence is strong; classroom assessment evidence is less mature.",
+    "uncertainty_de": "Die Evidenz aus Strategiepapieren ist stark. Die Evidenz zur Beurteilung im Unterricht ist weniger ausgereift.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -515,6 +520,7 @@
       "map-self-regulation-oecd"
     ],
     "uncertainty": "Well-supported generally; AI-mediated self-regulation remains an emerging subtopic.",
+    "uncertainty_de": "Allgemein gut gest\u00fctzt. Selbstregulation beim Lernen mit KI ist noch ein junges Teilthema.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -599,6 +605,7 @@
       "map-creative-thinking-oecd"
     ],
     "uncertainty": "Good policy and assessment support; domain-specific transfer needs careful interpretation.",
+    "uncertainty_de": "Gut gest\u00fctzt durch Strategiepapiere und Leistungsmessungen. Der Transfer zwischen Fachgebieten ist vorsichtig zu interpretieren.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -671,6 +678,7 @@
       "map-collaboration-unesco-futures"
     ],
     "uncertainty": "Broadly supported, but evidence quality depends on context and assessment method.",
+    "uncertainty_de": "Breit gest\u00fctzt, die Qualit\u00e4t der Evidenz h\u00e4ngt aber vom Kontext und von der Messmethode ab.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -742,6 +750,7 @@
       "map-systems-thinking-oecd"
     ],
     "uncertainty": "Strong conceptual fit for AI and future education; more empirical K-12 evidence should be added.",
+    "uncertainty_de": "Konzeptionell passt der Skill gut zu KI und zur Bildung der Zukunft. Es sollte mehr empirische Evidenz aus Kindergarten und Schule hinzukommen.",
     "change_log": [
       {
         "date": "2026-04-28",
@@ -885,6 +894,7 @@
       "map-resilience-oecd"
     ],
     "uncertainty": "Labor-market signal is clear, but child-development and school intervention evidence should be expanded.",
+    "uncertainty_de": "Das Signal des Arbeitsmarkts ist klar. Die Evidenz aus der Entwicklungspsychologie und aus schulischen Interventionen sollte ausgebaut werden.",
     "change_log": [
       {
         "date": "2026-04-28",

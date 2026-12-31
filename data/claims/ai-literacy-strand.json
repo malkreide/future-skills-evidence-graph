@@ -2,6 +2,7 @@
   {
     "id": "claim-ai-literacy-k12-systematic-review",
     "statement": "A systematic review of K-12 AI literacy concludes that learners can develop AI literacy across conceptual understanding, hands-on use, and ethical awareness, but that integration into curricula and teacher preparation remains limited.",
+    "statement_de": "Eine systematische \u00dcbersichtsarbeit zu KI-Kompetenz von Kindergarten bis Sekundarstufe II kommt zum Schluss, dass Lernende KI-Kompetenz in konzeptuellem Verst\u00e4ndnis, praktischer Anwendung und ethischem Bewusstsein aufbauen k\u00f6nnen. Die Einbindung in Lehrpl\u00e4ne und die Vorbereitung der Lehrpersonen bleiben aber begrenzt.",
     "source_ids": [
       "src-casal-otero-ai-literacy-k12-review-2023"
     ],
@@ -59,6 +60,7 @@
   {
     "id": "claim-middle-school-train-evaluate-ml",
     "statement": "Middle school students who completed a dedicated AI curriculum were able to train and evaluate simple machine learning models and articulate how training data shapes model behavior and societal impact.",
+    "statement_de": "Sch\u00fclerinnen und Sch\u00fcler der Mittelstufe (Middle School), die einen eigenen KI-Lehrgang absolviert hatten, konnten einfache Machine-Learning-Modelle trainieren und beurteilen. Sie konnten auch erkl\u00e4ren, wie Trainingsdaten das Verhalten der Modelle und deren gesellschaftliche Wirkung pr\u00e4gen.",
     "source_ids": [
       "src-lee-developing-middle-school-ai-literacy-2021"
     ],
@@ -115,6 +117,7 @@
   {
     "id": "claim-early-childhood-ai-concepts",
     "statement": "Young children can develop age-appropriate understanding of basic AI concepts when learning is concrete, playful, and embedded in familiar everyday contexts.",
+    "statement_de": "Junge Kinder k\u00f6nnen ein altersgerechtes Verst\u00e4ndnis grundlegender KI-Konzepte entwickeln, wenn das Lernen konkret und spielerisch ist und an vertraute Alltagssituationen ankn\u00fcpft.",
     "source_ids": [
       "src-su-ai-literacy-early-childhood-2023"
     ],
@@ -172,6 +175,7 @@
   {
     "id": "claim-young-children-ai-perceptions",
     "statement": "Hands-on AI activities measurably changed young children's perceptions of intelligent agents, improving their ability to reason about what such systems can and cannot do.",
+    "statement_de": "Praktische KI-Aktivit\u00e4ten ver\u00e4nderten messbar, wie junge Kinder intelligente Agenten wahrnehmen. Sie konnten danach besser beurteilen, was solche Systeme k\u00f6nnen und was nicht.",
     "source_ids": [
       "src-williams-young-children-ai-perceptions-2019"
     ],
@@ -229,6 +233,7 @@
   {
     "id": "claim-family-algorithmic-awareness",
     "statement": "Children build algorithmic awareness - recognizing that everyday smart devices make data-driven decisions - through guided, social exploration, including with family members.",
+    "statement_de": "Kinder entwickeln ein Bewusstsein f\u00fcr Algorithmen, also die Erkenntnis, dass smarte Alltagsger\u00e4te datenbasiert entscheiden, durch begleitetes, gemeinsames Erkunden, auch mit Familienmitgliedern.",
     "source_ids": [
       "src-druga-family-ai-literacy-2022"
     ],
@@ -285,6 +290,7 @@
   {
     "id": "claim-generative-ai-responsible-use",
     "statement": "Using generative AI responsibly requires learners to understand how such systems produce content, to verify outputs, to protect personal data, and to respect age and data-protection limits.",
+    "statement_de": "Um generative KI verantwortungsvoll zu nutzen, m\u00fcssen Lernende verstehen, wie solche Systeme Inhalte erzeugen. Sie m\u00fcssen Ergebnisse \u00fcberpr\u00fcfen, pers\u00f6nliche Daten sch\u00fctzen und Alters- und Datenschutzgrenzen einhalten.",
     "source_ids": [
       "src-unesco-genai-guidance-2023"
     ],
@@ -342,6 +348,7 @@
   {
     "id": "claim-chatgpt-output-verification",
     "statement": "A rapid review of ChatGPT in education finds clear potential to support learning alongside recurring risks of inaccurate or fabricated output, underscoring the need for learners to verify AI-generated content.",
+    "statement_de": "Eine Kurz\u00fcbersicht (Rapid Review) zu ChatGPT in der Bildung findet ein klares Potenzial zur Unterst\u00fctzung des Lernens, aber auch wiederkehrende Risiken durch ungenaue oder erfundene Ausgaben. Das unterstreicht, dass Lernende KI-generierte Inhalte \u00fcberpr\u00fcfen m\u00fcssen.",
     "source_ids": [
       "src-lo-chatgpt-education-review-2023"
     ],

@@ -23,7 +23,9 @@ nicht hierher — sie werden live aus den Daten ermittelt.
   Englische Texte sind für Screenreader ausgezeichnet, Klickziele grösser,
   Fachbegriffe übersetzt, das Änderungsprotokoll ist zugeklappt. Neu sind die
   optionalen Felder `statement_de` (Claim) und `uncertainty_de` (Skill): Das
-  Dashboard zeigt die geprüfte deutsche Fassung und das Original dazu.
+  Dashboard zeigt die geprüfte deutsche Fassung und das Original dazu. Alle 59
+  Aussagen, die einen Skill stützen oder ihm widersprechen, und alle 16
+  Unsicherheitstexte tragen nun eine deutsche Fassung.
 
 - **Die PDF-Anleitung für Bewertende lässt sich aus dem Repository bauen.**
   `scripts/build_rater_guide.py` macht aus `docs/anleitung-bewertungsbogen.md`

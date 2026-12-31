@@ -78,6 +78,7 @@
   {
     "id": "claim-who-owns-the-metaverse-who-is-excluded-who-gets-hurt-young-generation-s",
     "statement": "They stressed child protection, accessibility, and equality, while identifying risks such as cyberbullying, harmful content, addiction, and privacy concerns.",
+    "statement_de": "Sie betonten Kinderschutz, Barrierefreiheit und Gleichstellung und nannten Risiken wie Cybermobbing, sch\u00e4dliche Inhalte, Sucht und Bedenken zur Privatsph\u00e4re.",
     "source_ids": [
       "src-who-owns-the-metaverse-who-is-excluded-who-gets-hurt-young-generation-s"
     ],
@@ -153,6 +154,7 @@
   {
     "id": "claim-the-integration-of-generative-artificial-intelligence-in-secondary-educa",
     "statement": "The review also identifies significant improvements in areas such as student motivation, autonomy, critical thinking, and digital competence.",
+    "statement_de": "Die \u00dcbersichtsarbeit stellt zudem deutliche Verbesserungen fest, etwa bei Motivation, Selbstst\u00e4ndigkeit, kritischem Denken und digitaler Kompetenz der Lernenden.",
     "source_ids": [
       "src-the-integration-of-generative-artificial-intelligence-in-secondary-educa"
     ],
@@ -286,6 +288,7 @@
   {
     "id": "claim-artificial-intelligence-ai-literacy-in-early-childhood-education-an-inte",
     "statement": "This study aimed to evaluate the impact of an eight-week AI literacy program on young children's AI literacy, AI-related creativity, and their perceptions of the AI4KG program.",
+    "statement_de": "Diese Studie wollte untersuchen, wie sich ein achtw\u00f6chiges Programm zur KI-Kompetenz auf die KI-Kompetenz junger Kinder, ihre KI-bezogene Kreativit\u00e4t und ihre Wahrnehmung des Programms AI4KG auswirkt.",
     "source_ids": [
       "src-artificial-intelligence-ai-literacy-in-early-childhood-education-an-inte"
     ],
@@ -361,6 +364,7 @@
   {
     "id": "claim-fostering-ai-literacy-overcoming-concerns-and-nurturing-confidence-among",
     "statement": "However, targeted AI literacy education enhanced preservice teachers' awareness and confidence in teaching AI.",
+    "statement_de": "Gezielte Bildung zu KI-Kompetenz st\u00e4rkte jedoch das Bewusstsein und das Vertrauen angehender Lehrpersonen, KI zu unterrichten.",
     "source_ids": [
       "src-fostering-ai-literacy-overcoming-concerns-and-nurturing-confidence-among"
     ],
@@ -417,6 +421,7 @@
   {
     "id": "claim-developing-a-holistic-ai-literacy-framework-for-children-abstract-s4",
     "statement": "Our findings led to the development of a holistic AI literacy framework for children, which contains three high-level dimensions and eight content areas of AI literacy: AI awareness (AI definition, AI application, and AI history), AI mechanics (AI input, learning procedure, and AI output), and AI impacts (AI implication and responsible practice).",
+    "statement_de": "Aus unseren Ergebnissen entstand ein ganzheitliches Rahmenwerk f\u00fcr die KI-Kompetenz von Kindern. Es umfasst drei \u00fcbergeordnete Dimensionen und acht Inhaltsbereiche: KI-Bewusstsein (Definition, Anwendung und Geschichte von KI), KI-Mechanik (Eingabe, Lernverfahren und Ausgabe) und KI-Auswirkungen (Folgen von KI und verantwortungsvolle Praxis).",
     "source_ids": [
       "src-developing-a-holistic-ai-literacy-framework-for-children"
     ],
@@ -473,6 +478,7 @@
   {
     "id": "claim-development-and-validation-of-an-artificial-intelligence-literacy-assess",
     "statement": "The findings suggest that the AI4KGA can evaluate children's learning outcomes in terms of AI literacy.",
+    "statement_de": "Die Ergebnisse legen nahe, dass das Instrument AI4KGA die Lernergebnisse von Kindern im Bereich KI-Kompetenz erfassen kann.",
     "source_ids": [
       "src-development-and-validation-of-an-artificial-intelligence-literacy-assess"
     ],
@@ -567,6 +573,7 @@
   {
     "id": "claim-towards-an-ai-literate-future-a-systematic-literature-review-exploring-e",
     "statement": "Our findings reveal that AI literacy extends beyond technical proficiency to encompass ethical considerations, societal impacts, and practical applications.",
+    "statement_de": "Unsere Ergebnisse zeigen, dass KI-Kompetenz \u00fcber technisches K\u00f6nnen hinausgeht und auch ethische \u00dcberlegungen, gesellschaftliche Auswirkungen und praktische Anwendungen umfasst.",
     "source_ids": [
       "src-towards-an-ai-literate-future-a-systematic-literature-review-exploring-e"
     ],
@@ -680,6 +687,7 @@
   {
     "id": "claim-investigation-of-digital-competencies-and-artificial-intelligence-litera",
     "statement": "These findings highlight the interconnection between digital skills and AI literacy among future special education teachers.",
+    "statement_de": "Diese Ergebnisse zeigen, dass digitale F\u00e4higkeiten und KI-Kompetenz bei angehenden Lehrpersonen f\u00fcr Sonderp\u00e4dagogik zusammenh\u00e4ngen.",
     "source_ids": [
       "src-investigation-of-digital-competencies-and-artificial-intelligence-litera"
     ],
@@ -755,6 +763,7 @@
   {
     "id": "claim-artificial-intelligence-literacy-education-in-primary-schools-a-review-a",
     "statement": "The review revealed that (1) AI literacy encompasses a fluid conceptual understanding of digital literacy in terms of interacting and collaborating with AI, computational thinking, critical data literacy, and AI ethics; (2) constructionism, the constructivist theoretical framework, and the ARCS (Attention, Relevance, Confidence, and Satisfaction) model of instructional design were the dominant means of constructing the research design of the selected studies; (3) constructivist methodologies, project-based learning, programming, and human-agent interaction were commonly used by the selected studies, and AI learning tools, particularly intelligent agents, were often adopted in AI literacy teaching and learning research; (4) mixed-research methods were the most common, with surveys, interviews, and artifacts being employed to evaluate students' learning outcomes; and (5) there were positive academic, affective, and behavioral educational outcomes, as well as course satisfaction.",
+    "statement_de": "Die \u00dcbersichtsarbeit ergab: (1) KI-Kompetenz beruht auf einem offenen Verst\u00e4ndnis digitaler Kompetenz und umfasst Interaktion und Zusammenarbeit mit KI, Computational Thinking, kritische Datenkompetenz und KI-Ethik. (2) Das Forschungsdesign der ausgew\u00e4hlten Studien st\u00fctzte sich vorwiegend auf den Konstruktionismus, den konstruktivistischen Theorierahmen und das Modell ARCS (Aufmerksamkeit, Relevanz, Zuversicht, Zufriedenheit) der Unterrichtsgestaltung. (3) H\u00e4ufig eingesetzt wurden konstruktivistische Methoden, projektbasiertes Lernen, Programmieren und die Interaktion zwischen Mensch und Agent. KI-Lernwerkzeuge, vor allem intelligente Agenten, kamen in Unterricht und Forschung oft vor. (4) Am h\u00e4ufigsten waren gemischte Forschungsmethoden, wobei Umfragen, Interviews und Arbeitsprodukte die Lernergebnisse erfassten. (5) Es zeigten sich positive fachliche, affektive und verhaltensbezogene Ergebnisse sowie Zufriedenheit mit den Kursen.",
     "source_ids": [
       "src-artificial-intelligence-literacy-education-in-primary-schools-a-review"
     ],
@@ -811,6 +820,7 @@
   {
     "id": "claim-kindergarten-parents-apos-perceptions-of-the-use-of-ai-technologies-and",
     "statement": "We found that the four main challenges that parents reported their children encountered when learning about AI literacy are limited comprehension ability, time constraints, the difficulty of the AI learning content, and uncertainty regarding the appropriateness of AI learning content for children.",
+    "statement_de": "Eltern berichteten von vier Hauptschwierigkeiten, auf die ihre Kinder beim Erwerb von KI-Kompetenz stiessen: begrenztes Verst\u00e4ndnis, Zeitmangel, der Schwierigkeitsgrad der KI-Lerninhalte und Unsicherheit, ob die Inhalte f\u00fcr Kinder geeignet sind.",
     "source_ids": [
       "src-kindergarten-parents-apos-perceptions-of-the-use-of-ai-technologies-and"
     ],
@@ -886,6 +896,7 @@
   {
     "id": "claim-a-scoping-review-of-empirical-research-on-ai-literacy-assessments-abstra",
     "statement": "The results showed that (1) most research focused on assessing primary and secondary school students' AI literacy; (2) most studies used questionnaires, followed by surveys; (3) most studies used computer-based tests, followed by paper-based tests; (4) most studies assessed participants' AI knowledge, followed by AI ethics; and (5) only a few studies reported evidence of the reliability and effectiveness of their assessments.",
+    "statement_de": "Die Ergebnisse zeigten: (1) Die meisten Studien erfassten die KI-Kompetenz von Lernenden der Primar- und Sekundarstufe. (2) Die meisten Studien nutzten Fragebogen, gefolgt von Umfragen. (3) Die meisten Studien nutzten computerbasierte Tests, gefolgt von Tests auf Papier. (4) Die meisten Studien erfassten das KI-Wissen, gefolgt von KI-Ethik. (5) Nur wenige Studien belegten die Zuverl\u00e4ssigkeit und Wirksamkeit ihrer Messinstrumente.",
     "source_ids": [
       "src-a-scoping-review-of-empirical-research-on-ai-literacy-assessments"
     ],
@@ -980,6 +991,7 @@
   {
     "id": "claim-who-owns-the-metaverse-who-is-excluded-who-gets-hurt-young-generation-s-2",
     "statement": "Findings reveal a strong ethical orientation among youth and their readiness to engage in designing inclusive, safe, and equitable digital futures, expanding IS research beyond organizational contexts.",
+    "statement_de": "Die Ergebnisse zeigen eine starke ethische Orientierung bei Jugendlichen und ihre Bereitschaft, inklusive, sichere und gerechte digitale Zuk\u00fcnfte mitzugestalten. Damit reicht die Forschung zu Informationssystemen \u00fcber organisationale Kontexte hinaus.",
     "source_ids": [
       "src-who-owns-the-metaverse-who-is-excluded-who-gets-hurt-young-generation-s"
     ],
@@ -1226,6 +1238,7 @@
   {
     "id": "claim-the-role-of-ai-literacy-and-media-education-interventions-in-deconstruct",
     "statement": "Findings indicate that even a short onetime intervention can produce measurable improvements in students\u2019 critical thinking, awareness of AI generated content, and ability to assess digital authenticity.",
+    "statement_de": "Die Ergebnisse deuten darauf hin, dass schon eine kurze, einmalige Intervention messbare Verbesserungen bewirken kann: beim kritischen Denken der Lernenden, beim Bewusstsein f\u00fcr KI-generierte Inhalte und bei der F\u00e4higkeit, digitale Echtheit zu beurteilen.",
     "source_ids": [
       "src-the-role-of-ai-literacy-and-media-education-interventions-in-deconstruct"
     ],
@@ -1453,6 +1466,7 @@
   {
     "id": "claim-survey-on-digital-literacy-ai-in-education-and-tech-driven-pedagogy-skil",
     "statement": "Significant findings summarize the fact that the secondary school educators have moderate levels of digital literacy to use in their classes and provide a techno-savvy and student-friendly digital environment.",
+    "statement_de": "Die wesentlichen Ergebnisse zeigen, dass Lehrpersonen der Sekundarstufe \u00fcber mittlere digitale Kompetenzen verf\u00fcgen, um sie im Unterricht einzusetzen und eine technisch versierte, lernendenfreundliche digitale Umgebung zu bieten.",
     "source_ids": [
       "src-survey-on-digital-literacy-ai-in-education-and-tech-driven-pedagogy-skil"
     ],
@@ -1528,6 +1542,7 @@
   {
     "id": "claim-assessing-the-state-of-media-literacy-policy-in-u-s-k-12-schools-abstrac",
     "statement": "Findings reveal that not only is there an overall dearth of K-12 media literacy policy, but definitions and corresponding resources remain sparse and varied.",
+    "statement_de": "Die Ergebnisse zeigen, dass es insgesamt an Vorgaben zur Medienkompetenz f\u00fcr die Schulen von Kindergarten bis Sekundarstufe II mangelt. Auch Definitionen und entsprechende Ressourcen bleiben sp\u00e4rlich und uneinheitlich.",
     "source_ids": [
       "src-assessing-the-state-of-media-literacy-policy-in-u-s-k-12-schools"
     ],
@@ -1603,6 +1618,7 @@
   {
     "id": "claim-children-s-mental-models-of-ai-reasoning-implications-for-ai-literacy-ed",
     "statement": "As artificial intelligence (AI) advances in reasoning capabilities, most recently with the emergence of Large Reasoning Models (LRMs), understanding how children conceptualize AI\u2019s reasoning processes becomes critical for fostering AI literacy.",
+    "statement_de": "Die F\u00e4higkeiten der k\u00fcnstlichen Intelligenz (KI) zum Schlussfolgern nehmen zu, zuletzt mit dem Aufkommen von Large Reasoning Models (LRMs). Um KI-Kompetenz zu f\u00f6rdern, wird es deshalb entscheidend, zu verstehen, wie sich Kinder die Denkprozesse von KI vorstellen.",
     "source_ids": [
       "src-children-s-mental-models-of-ai-reasoning-implications-for-ai-literacy-ed"
     ],
@@ -1659,6 +1675,7 @@
   {
     "id": "claim-professional-development-for-teachers-in-ai-literacy-education-teaching",
     "statement": "The findings suggest that the integration of using robots to teach machine learning and guided by a transdisciplinary pedagogical design AEER motivated teachers to teach AI literacy in senior primary and junior secondary schools.",
+    "statement_de": "Die Ergebnisse legen nahe, dass der Einsatz von Robotern zur Vermittlung von maschinellem Lernen, angeleitet durch das f\u00e4cher\u00fcbergreifende didaktische Konzept AEER, Lehrpersonen motivierte, KI-Kompetenz in der oberen Primarstufe und der unteren Sekundarstufe zu unterrichten.",
     "source_ids": [
       "src-professional-development-for-teachers-in-ai-literacy-education-teaching"
     ],
@@ -1715,6 +1732,7 @@
   {
     "id": "claim-artificial-intelligence-ai-literacy-education-in-secondary-schools-a-rev",
     "statement": "ABSTRACT Artificial intelligence (AI) literacy has emerged to equip students with digital skills for effective evaluation, communication, collaboration, and ethical use of AI in online, home, and workplace settings.",
+    "statement_de": "KI-Kompetenz ist entstanden, um Lernenden digitale F\u00e4higkeiten zu vermitteln, mit denen sie KI online, zu Hause und am Arbeitsplatz wirksam beurteilen, zur Kommunikation und Zusammenarbeit einsetzen und ethisch nutzen k\u00f6nnen.",
     "source_ids": [
       "src-artificial-intelligence-ai-literacy-education-in-secondary-schools-a-rev"
     ],
@@ -7851,6 +7869,7 @@
   {
     "id": "claim-an-epistemic-network-analysis-ena-of-secondary-school-students-metacogni",
     "statement": "These findings enhance our understanding of the dynamics of secondary school students\u2019 metacognition in AI education and provide evidence-based insights into gender- and experience-related differences, guiding the development of tailored pedagogical strategies in AI education.",
+    "statement_de": "Diese Ergebnisse vertiefen unser Verst\u00e4ndnis der Dynamik der Metakognition von Lernenden der Sekundarstufe in der KI-Bildung. Sie liefern evidenzbasierte Einsichten in Unterschiede nach Geschlecht und Erfahrung und helfen, passende didaktische Strategien f\u00fcr die KI-Bildung zu entwickeln.",
     "source_ids": [
       "src-an-epistemic-network-analysis-ena-of-secondary-school-students-metacogni"
     ],
@@ -8439,6 +8458,7 @@
   {
     "id": "claim-effect-of-generative-ai-tools-on-critical-thinking-and-sustainable-learn",
     "statement": "The study finds that generative AI tools, when used with purposeful metacognitive scaffolding, support, and do not replace critical thinking and sustainable learning.",
+    "statement_de": "Die Studie stellt fest, dass generative KI-Werkzeuge kritisches Denken und nachhaltiges Lernen unterst\u00fctzen und nicht ersetzen, wenn sie mit gezielter metakognitiver Begleitung eingesetzt werden.",
     "source_ids": [
       "src-effect-of-generative-ai-tools-on-critical-thinking-and-sustainable-learn"
     ],
@@ -9977,6 +9997,7 @@
   {
     "id": "claim-prompt-engineering-as-a-21st-century-literacy-a-k-12-curriculum-design-a",
     "statement": "The paper also addresses the significant ethical considerations inherent in PE education, including algorithmic bias, data privacy, and student agency, and outlines essential competencies and professional development models for empowering educators.",
+    "statement_de": "Der Artikel behandelt auch die wesentlichen ethischen Fragen des Unterrichts in Prompt Engineering, darunter algorithmische Verzerrung, Datenschutz und die Selbstbestimmung der Lernenden. Er skizziert zudem zentrale Kompetenzen und Weiterbildungsmodelle zur St\u00e4rkung von Lehrpersonen.",
     "source_ids": [
       "src-prompt-engineering-as-a-21st-century-literacy-a-k-12-curriculum-design-a"
     ],
@@ -11534,6 +11555,7 @@
   {
     "id": "claim-insights-from-educators-integrating-ai-literacy-into-media-literacy-educ",
     "statement": "Through in-depth interviews with junior high school teachers in Hong Kong who participated in a media and artificial intelligence literacy program intervention, this research highlights the importance of prioritizing values and ethics education over technical proficiency when incorporating artificial intelligence (AI) into media literacy training.",
+    "statement_de": "Die Studie st\u00fctzt sich auf vertiefte Interviews mit Lehrpersonen der unteren Sekundarstufe in Hongkong, die an einem Programm zu Medien- und KI-Kompetenz teilnahmen. Sie hebt hervor, wie wichtig es ist, Werte und Ethik st\u00e4rker zu gewichten als technisches K\u00f6nnen, wenn KI in die Medienbildung einbezogen wird.",
     "source_ids": [
       "src-insights-from-educators-integrating-ai-literacy-into-media-literacy-educ"
     ],
@@ -20710,6 +20732,7 @@
   {
     "id": "claim-chatbots-as-pedagogical-co-support-exploring-teachers-practices-and-perc-2",
     "statement": "The study further found that AI literacy and technical competence, digital literacy and ICT integration, ethical awareness, pedagogical creativity, and lifelong learning are central competencies for effective GenAI integration.",
+    "statement_de": "Die Studie stellte zudem fest, dass folgende Kompetenzen f\u00fcr die wirksame Einbindung generativer KI zentral sind: KI-Kompetenz und technische Kompetenz, digitale Kompetenz und ICT-Integration, ethisches Bewusstsein, p\u00e4dagogische Kreativit\u00e4t und lebenslanges Lernen.",
     "source_ids": [
       "src-chatbots-as-pedagogical-co-support-exploring-teachers-practices-and-perc"
     ],
@@ -22875,6 +22898,7 @@
   {
     "id": "claim-rethinking-ai-literacy-how-high-school-students-navigate-chatgpt-in-engl",
     "statement": "Findings indicate positive attitudes toward ChatGPT, with high scorers demonstrating robust engagement, adaptability, and ethical awareness in using the tool for English learning.",
+    "statement_de": "Die Ergebnisse deuten auf eine positive Haltung gegen\u00fcber ChatGPT hin. Lernende mit hohen Werten zeigen beim Einsatz des Werkzeugs zum Englischlernen starkes Engagement, Anpassungsf\u00e4higkeit und ethisches Bewusstsein.",
     "source_ids": [
       "src-rethinking-ai-literacy-how-high-school-students-navigate-chatgpt-in-engl"
     ],
@@ -25211,6 +25235,7 @@
   {
     "id": "claim-interactive-tools-for-middle-school-students-ai-literacy-abstract-s4",
     "statement": "A mixed method study with seven students (ages 10\u201314) revealed their early intuitions about AI systems and shifts in views on bias and ethics, providing preliminary evidence that interactive tools can make these concepts tangible for middle school students.",
+    "statement_de": "Eine Studie mit gemischten Methoden und sieben Lernenden (10\u201314 Jahre) zeigte deren erste Vorstellungen von KI-Systemen und ver\u00e4nderte Ansichten zu Verzerrung und Ethik. Das ist ein vorl\u00e4ufiger Hinweis, dass interaktive Werkzeuge diese Konzepte f\u00fcr Lernende der Mittelstufe (Middle School) greifbar machen k\u00f6nnen.",
     "source_ids": [
       "src-interactive-tools-for-middle-school-students-ai-literacy"
     ],
@@ -26407,6 +26432,7 @@
   {
     "id": "claim-research-on-digital-literacy-cultivation-strategies-for-primary-and-seco",
     "statement": "This study is based on the theory of critical digital literacy and combined with the local practice in China -the Education Community Model in Zhejiang Province, to analyze the advantages and disadvantages of policies under this model for cultivating digital literacy among primary and secondary school students in the era of generative AI.",
+    "statement_de": "Diese Studie st\u00fctzt sich auf die Theorie der kritischen digitalen Kompetenz und auf die lokale Praxis in China, das Modell der Bildungsgemeinschaft in der Provinz Zhejiang. Sie analysiert Vor- und Nachteile der Massnahmen dieses Modells zur F\u00f6rderung digitaler Kompetenz bei Lernenden der Primar- und Sekundarstufe im Zeitalter generativer KI.",
     "source_ids": [
       "src-research-on-digital-literacy-cultivation-strategies-for-primary-and-seco"
     ],

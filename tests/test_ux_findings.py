@@ -279,3 +279,18 @@ class PlainLanguageTests(unittest.TestCase):
         self.assertIn("details.append(summary, quoted(original", body)
         self.assertIn("translated(claim.statement_de, claim.statement)", function_body("claimItem"))
         self.assertIn("translated(skill.uncertainty_de, skill.uncertainty", function_body("renderDetail"))
+
+    def test_german_versions_match_their_original(self) -> None:
+        # A translation that drops or changes a figure changes the evidence.
+        pairs = []
+        for kind, field in (("claims", "statement"), ("skills", "uncertainty")):
+            for path in (SITE.parent / "data" / kind).glob("*.json"):
+                for record in json.loads(path.read_text(encoding="utf-8")):
+                    if f"{field}_de" in record:
+                        self.assertIn(record["status"], ("reviewed", "active"), record["id"])
+                        pairs.append((record["id"], record[field], record[f"{field}_de"]))
+        self.assertTrue(pairs)
+        for record_id, original, german in pairs:
+            figures = [sorted(re.findall(r"\d+", text.replace("K-12", ""))) for text in (original, german)]
+            self.assertEqual(*figures, record_id)
+            self.assertNotIn("ß", german, record_id)

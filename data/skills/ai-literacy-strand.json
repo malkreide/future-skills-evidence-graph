@@ -31,6 +31,7 @@
       "map-lp21-ai-foundational-concepts"
     ],
     "uncertainty": "Strong and broad evidence that AI/ML concepts are learnable across ages 6-18; age-specific progressions and durable transfer still need more longitudinal study.",
+    "uncertainty_de": "Starke und breite Evidenz, dass KI- und Machine-Learning-Konzepte zwischen 6 und 18 Jahren erlernbar sind. Zu altersgerechten Lernverl\u00e4ufen und dauerhaftem Transfer braucht es noch mehr Langzeitstudien.",
     "change_log": [
       {
         "date": "2026-06-22",
@@ -145,6 +146,7 @@
       "map-lp21-ai-everyday-recognition"
     ],
     "uncertainty": "Good empirical support that children can recognize and question everyday AI; evidence concentrates on informal and early-years settings and should be extended across secondary schooling.",
+    "uncertainty_de": "Gut empirisch gest\u00fctzt ist, dass Kinder KI im Alltag erkennen und hinterfragen k\u00f6nnen. Die Evidenz stammt vor allem aus ausserschulischen und fr\u00fchkindlichen Settings und sollte auf die ganze Sekundarstufe ausgeweitet werden.",
     "change_log": [
       {
         "date": "2026-06-22",
@@ -229,6 +231,7 @@
       "map-lp21-generative-ai-literacy"
     ],
     "uncertainty": "Policy guidance is clear and recent, but classroom evidence on teaching generative AI use to ages 13-18 is still early and fast-moving.",
+    "uncertainty_de": "Die Empfehlungen von Politik und Fachorganisationen sind klar und aktuell. Die Evidenz aus dem Unterricht zum Umgang mit generativer KI bei 13- bis 18-J\u00e4hrigen ist aber noch jung und ver\u00e4ndert sich rasch.",
     "change_log": [
       {
         "date": "2026-06-22",

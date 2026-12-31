@@ -26,6 +26,7 @@
       "map-lp21-early-childhood-ai-literacy"
     ],
     "uncertainty": "Early but growing evidence that pre-primary children can learn basic AI concepts and that their AI literacy can be assessed; samples are small and single-setting (mostly Hong Kong kindergartens), so durability and generalisation need more study.",
+    "uncertainty_de": "Fr\u00fche, aber wachsende Evidenz, dass Kinder im Vorschulalter grundlegende KI-Konzepte lernen k\u00f6nnen und dass sich ihre KI-Kompetenz erfassen l\u00e4sst. Die Stichproben sind klein und stammen aus einzelnen Settings (meist Kinderg\u00e4rten in Hongkong). Dauerhaftigkeit und \u00dcbertragbarkeit m\u00fcssen weiter untersucht werden.",
     "change_log": [
       {
         "date": "2026-06-23",
