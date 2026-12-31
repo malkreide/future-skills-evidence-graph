@@ -906,6 +906,15 @@ const LABELS_DE = {
   web_resource: "Web-Ressource",
 };
 
+// Context claims (labour-market forecasts) are listed but carry no weight;
+// build_site.py marks them from the rule in score_evidence.py.
+function claimMetaText(claim) {
+  const strength = claim.context_only
+    ? "Kontext, zählt nicht im Score"
+    : labelDe(claim.evidence_strength);
+  return `${strength} - ${labelDe(claim.evidence_type)} - ${claim.text_anchor}`;
+}
+
 function labelDe(value) {
   return LABELS_DE[value] || value;
 }
@@ -1832,7 +1841,7 @@ function renderDetail() {
     const statement = document.createElement("p");
     statement.textContent = claim.statement;
     const meta = document.createElement("small");
-    meta.textContent = `${labelDe(claim.evidence_strength)} - ${labelDe(claim.evidence_type)} - ${claim.text_anchor}`;
+    meta.textContent = claimMetaText(claim);
     claimEl.append(statement, meta);
     evidencePanel.append(claimEl);
   }
@@ -1846,7 +1855,7 @@ function renderDetail() {
       const statement = document.createElement("p");
       statement.textContent = claim.statement;
       const meta = document.createElement("small");
-      meta.textContent = `${labelDe(claim.evidence_strength)} - ${labelDe(claim.evidence_type)} - ${claim.text_anchor}`;
+      meta.textContent = claimMetaText(claim);
       claimEl.append(statement, meta);
       evidencePanel.append(claimEl);
     }

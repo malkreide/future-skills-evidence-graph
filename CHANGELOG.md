@@ -57,6 +57,15 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Changed
 
+- **Arbeitsmarktprognosen zählen nicht mehr im Evidenz-Score
+  (`METHOD_VERSION` 1.3.0).** Eine WEF-Prognose von 2025 galt als Beleg für
+  drei Skills, obwohl Arbeitsmarktdaten laut Methodik Kontext sind. Claims
+  vom Typ `labor_market_forecast` bleiben verknüpft und sichtbar, tragen aber
+  kein Gewicht; das Dashboard kennzeichnet sie. Wirkung: Kritisches Denken
+  0,60 → 0,57. KI-Kompetenz und Resilienz verlieren je einen Beleg bei
+  gleichem gerundetem Wert. `validate_data.py` weist aktive Skills ab, die
+  nur auf solchen Claims ruhen.
+
 - **Der Bewertungsbogen zeigt, wie die gespeicherte Sicherheit entsteht
   (`APPRAISAL_VERSION` 1.5.0).** Jede gespeicherte `evidence_certainty`,
   59 im Katalog und 50 im Eval-Set, ist genau der Wert, den

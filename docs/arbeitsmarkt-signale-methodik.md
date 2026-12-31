@@ -7,7 +7,9 @@ in den Beruf; der Layer macht sichtbar, ob der Arbeitsmarkt die Skills des
 Katalogs ähnlich priorisiert. Er ist **Kontext, keine Evidenz**: Nichts davon
 fliesst in einen Evidenz-Score, in die LP21-Abdeckung oder in einen Filter.
 Ein Test (`tests/test_market_signals.py`, `BuildTests`) prüft, dass die
-Skills im Index mit und ohne Signale identisch sind.
+Skills im Index mit und ohne Signale identisch sind. Dieselbe Regel gilt
+seit Scoring-Methode 1.3.0 für Claims vom Typ `labor_market_forecast`
+([Bewertungsanker](evidenz-bewertung-anker.md#kontext-ist-keine-evidenz)).
 
 Der Layer ist im Netzdiagramm **standardmässig aus** und wird über die
 Schaltfläche «Arbeitsmarkt-Signale» zugeschaltet (URL-Parameter `signale=1`).

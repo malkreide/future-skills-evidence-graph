@@ -21,6 +21,7 @@ from common import (
 from score_evidence import (
     METHOD_FINGERPRINTS,
     METHOD_VERSION,
+    is_context_claim,
     method_fingerprint,
     reviewed_claim_scores,
     skill_score,
@@ -154,6 +155,7 @@ def validate_repository() -> list[str]:
                 errors.append(f"claims:{claim_id} contradicts missing skill {skill_id}")
 
     sources_by_id = {source["id"]: source for source in sources}
+    claims_by_id = {claim["id"]: claim for claim in claims}
 
     # A weight edited without a METHOD_VERSION bump would silently redefine
     # every stored score, so the declared version has to match the constants
@@ -185,6 +187,22 @@ def validate_repository() -> list[str]:
                 f"skills:{skill_id} is active with evidence_score_method "
                 f"{skill.get('evidence_score_method')!r}, expected {METHOD_VERSION!r} "
                 f"(run scripts/score_evidence.py --write)"
+            )
+        # Context claims carry no weight, so an active skill resting only on
+        # them would show a score of 0.0 as if its evidence had been weighed.
+        supporting = [
+            claims_by_id[claim_id]
+            for claim_id in skill.get("supporting_claim_ids", [])
+            if claim_id in claims_by_id
+        ]
+        if (
+            skill.get("status") == "active"
+            and supporting
+            and all(is_context_claim(claim) for claim in supporting)
+        ):
+            errors.append(
+                f"skills:{skill_id} is active but rests only on context claims "
+                f"(labour-market forecasts), which never enter a score"
             )
         for claim_id in skill.get("supporting_claim_ids", []):
             if claim_id not in claim_ids:
