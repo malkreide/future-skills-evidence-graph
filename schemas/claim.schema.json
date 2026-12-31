@@ -26,6 +26,11 @@
       "type": "string",
       "minLength": 8
     },
+    "statement_de": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Optional German version for display, reviewed by a person. statement stays the verbatim evidence and remains visible next to it."
+    },
     "source_ids": {
       "type": "array",
       "items": {

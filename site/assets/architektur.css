@@ -244,6 +244,16 @@
 }
 
 @media (max-width: 920px) {
+  /* Shrunk to a phone's width the blocks were 20 px high. Draw them at a size a
+     finger can hit and let the canvas scroll sideways instead. */
+  .arch-canvas {
+    overflow-x: auto;
+  }
+
+  .arch-canvas svg {
+    min-width: 760px;
+  }
+
   .arch-workspace {
     grid-template-columns: 1fr;
   }

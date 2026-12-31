@@ -29,18 +29,22 @@ USE-007 und USE-010 sind low, aber klein und verfälschen Aussagen. USE-008 komm
 
 ## Welle 2 — medium
 
-- [ ] **USE-009** Ladefehler ist versteckt und für Entwickler formuliert (medium, S) — [Finding](findings/2026-12-31-USE-009.md)
+- [x] **USE-009** Ladefehler ist versteckt und für Entwickler formuliert (medium, S) — [Finding](findings/2026-12-31-USE-009.md)
       Erster Schritt: Meldung oben auf der Seite anzeigen («Der Katalog konnte nicht geladen werden. Bitte Seite neu laden.») mit Knopf «Erneut versuchen». Trichter und Kacheln in einen Fehlerzustand setzen, den Entwicklerhinweis nur in die Konsole schreiben.
-- [ ] **USE-003** Zurück-Taste verlässt die Seite (medium, S) — [Finding](findings/2026-12-31-USE-003.md)
+- [x] **USE-003** Zurück-Taste verlässt die Seite (medium, S) — [Finding](findings/2026-12-31-USE-003.md)
       Erster Schritt: Skill-Auswahl mit `history.pushState` speichern und `popstate` behandeln. Filter bei `replaceState` belassen. Im Detail zusätzlich «Zurück zur Übersicht» anbieten.
-- [ ] **A11Y-007** Englische Texte ohne Sprachauszeichnung (medium, S) — [Finding](findings/2026-12-31-A11Y-007.md)
+- [x] **A11Y-007** Englische Texte ohne Sprachauszeichnung (medium, S) — [Finding](findings/2026-12-31-A11Y-007.md)
       Erster Schritt: `lang = "en"` auf den betroffenen Elementen setzen. Mit deutscher Fassung (USE-002) nur noch auf dem Original.
-- [ ] **A11Y-010** Kleine Klickziele am Handy (medium, S) — [Finding](findings/2026-12-31-A11Y-010.md)
+- [x] **A11Y-010** Kleine Klickziele am Handy (medium, S) — [Finding](findings/2026-12-31-A11Y-010.md)
       Erster Schritt: `min-height: 44px` für die beiden Aufklapper, 24 px für Matrix-Links und Regler. Architektur-Diagramm auf schmalen Bildschirmen grösser zeichnen und scrollbar machen.
-- [ ] **USE-004** Zwei Filter für denselben Zyklus mit verschiedenen Ergebnissen (medium, M) — [Finding](findings/2026-12-31-USE-004.md)
+- [x] **USE-004** Zwei Filter für denselben Zyklus mit verschiedenen Ergebnissen (medium, M) — [Finding](findings/2026-12-31-USE-004.md)
       Erster Schritt: Einen einzigen Zyklus-Filter führen, der auf Liste und Vergleich wirkt. Falls beide Sichten bleiben, den Unterschied benennen: «Altersband» gegenüber «im Lehrplan 21 zugeordnet».
 - [ ] **USE-002** Belege und Fachbegriffe bleiben für Laien unverständlich (medium, L) — [Finding](findings/2026-12-31-USE-002.md)
       Erster Schritt: Sofort: Trendwerte und Tabellenköpfe übersetzen, Änderungsprotokoll zuklappen (Aufwand S).
+
+Stand USE-002: Begriffe übersetzt, Protokoll zugeklappt, Anzeige für `statement_de` und
+`uncertainty_de` vorbereitet. Offen bleiben die deutschen Fassungen selbst (59 Aussagen inkl.
+Gegenbeleg, 16 Unsicherheitstexte), bis ein Mensch die Entwürfe geprüft hat.
 
 ⚠ A11Y-007 vor USE-002 umsetzen: Die Sprachauszeichnung hilft sofort, die Übersetzung braucht menschliche Prüfung.
 

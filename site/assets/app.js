@@ -1,6 +1,9 @@
 const DATA_INDEX_PATHS = ["./data/index.json", "../data/index.json"];
 
 const state = {
+  // False until the catalogue is there: nothing may render "0" or "no results"
+  // for data that never arrived.
+  loaded: false,
   sources: [],
   claims: [],
   skills: [],
@@ -20,7 +23,6 @@ const els = {
   searchInput: document.querySelector("#searchInput"),
   statusFilter: document.querySelector("#statusFilter"),
   audienceFilter: document.querySelector("#audienceFilter"),
-  ageFilter: document.querySelector("#ageFilter"),
   scoreFilter: document.querySelector("#scoreFilter"),
   sortFilter: document.querySelector("#sortFilter"),
   lp21CoverageFilter: document.querySelector("#lp21CoverageFilter"),
@@ -54,6 +56,9 @@ const els = {
   lp21Average: document.querySelector("#lp21Average"),
   lp21GapCount: document.querySelector("#lp21GapCount"),
   lp21MappingCount: document.querySelector("#lp21MappingCount"),
+  lp21Scope: document.querySelector("#lp21Scope"),
+  loadError: document.querySelector("#loadError"),
+  retryLoad: document.querySelector("#retryLoad"),
   lp21SummaryNote: document.querySelector("#lp21SummaryNote"),
   resetFilters: document.querySelector("#resetFilters"),
   filterSummary: document.querySelector("#filterSummary"),
@@ -74,7 +79,6 @@ const FILTER_DEFAULTS = {
   search: "",
   status: "all",
   audience: "all",
-  age: "all",
   score: "0",
   sort: "score",
   coverage: "all",
@@ -88,9 +92,12 @@ const FILTER_DEFAULTS = {
 // user cannot see is a trap, so these keys drive the badge on the summary.
 const ADVANCED_FILTER_KEYS = ["coverage", "claims", "quality", "trend"];
 
-// Lehrplan-21-Zyklen als Altersspannen (Kindergarten–Sek I). Ein Skill zählt zu
-// einem Zyklus, wenn seine age_range-Spanne die Zyklus-Spanne überlappt.
-const LP21_CYCLE_AGES = { z1: [4, 8], z2: [8, 12], z3: [12, 15] };
+// Lehrplan-21-Zyklen als Altersspannen (Kindergarten–Sek I), nur für Skills ohne
+// Lehrplan-Zuordnung, siehe skillMatchesCycle.
+const LP21_CYCLE_AGES = { "Zyklus 1": [4, 8], "Zyklus 2": [8, 12], "Zyklus 3": [12, 15] };
+
+// Links shared before the two cycle filters became one carried ?age=z1.
+const LEGACY_AGE_PARAM = { z1: "Zyklus 1", z2: "Zyklus 2", z3: "Zyklus 3" };
 
 // Maps URL query parameters to their controls so filter state is shareable and
 // survives a page reload.
@@ -98,7 +105,6 @@ const URL_PARAM_MAP = {
   q: "searchInput",
   status: "statusFilter",
   audience: "audienceFilter",
-  age: "ageFilter",
   score: "scoreFilter",
   sort: "sortFilter",
   coverage: "lp21CoverageFilter",
@@ -130,7 +136,8 @@ async function loadData() {
       // a local repository checkout serves it one level up.
     }
   }
-  throw new Error("data/index.json fehlt. Erst `python scripts/build_site.py` ausführen und `public/` serven.");
+  // For the console only; the page itself shows #loadError.
+  throw new Error("data/index.json fehlt. Lokal erst `python scripts/build_site.py` ausführen und `public/` serven.");
 }
 
 function byId(records) {
@@ -150,9 +157,17 @@ function parseAgeRange(value) {
   return match ? [Number(match[1]), Number(match[2])] : null;
 }
 
-// True when the skill's age band overlaps the selected Lehrplan-21 cycle.
+// One rule for the list and the Lehrplan-21 comparison, so the same cycle gives
+// the same skills in both: the reviewed curriculum mapping decides. Only a skill
+// without one (a candidate) falls back to its age band.
+function skillMatchesCycle(skill, cycle) {
+  if (cycle === "all") return true;
+  const mappings = lp21Mappings().filter((mapping) => mapping.skill_id === skill.id);
+  if (mappings.length) return mappings.some((mapping) => (mapping.cycles || []).includes(cycle));
+  return ageMatchesCycle(skill.age_range, cycle);
+}
+
 function ageMatchesCycle(ageRange, cycleKey) {
-  if (cycleKey === "all") return true;
   const span = LP21_CYCLE_AGES[cycleKey];
   const range = parseAgeRange(ageRange);
   if (!span || !range) return false;
@@ -223,7 +238,6 @@ function currentControlValues() {
     search: els.searchInput.value.trim(),
     status: els.statusFilter.value,
     audience: currentAudience(),
-    age: els.ageFilter.value,
     score: els.scoreFilter.value,
     sort: els.sortFilter ? els.sortFilter.value : FILTER_DEFAULTS.sort,
     coverage: els.lp21CoverageFilter ? els.lp21CoverageFilter.value : FILTER_DEFAULTS.coverage,
@@ -261,11 +275,10 @@ function updateAdvancedBadge() {
   }
 }
 
-function resetFilters() {
+function resetControls() {
   els.searchInput.value = FILTER_DEFAULTS.search;
   els.statusFilter.value = FILTER_DEFAULTS.status;
   els.audienceFilter.value = FILTER_DEFAULTS.audience;
-  els.ageFilter.value = FILTER_DEFAULTS.age;
   els.scoreFilter.value = FILTER_DEFAULTS.score;
   if (els.sortFilter) els.sortFilter.value = FILTER_DEFAULTS.sort;
   if (els.lp21CoverageFilter) els.lp21CoverageFilter.value = FILTER_DEFAULTS.coverage;
@@ -273,6 +286,10 @@ function resetFilters() {
   if (els.qualityFilter) els.qualityFilter.value = FILTER_DEFAULTS.quality;
   if (els.trendFilter) els.trendFilter.value = FILTER_DEFAULTS.trend;
   if (els.lp21CycleFilter) els.lp21CycleFilter.value = FILTER_DEFAULTS.cycle;
+}
+
+function resetFilters() {
+  resetControls();
   render();
 }
 
@@ -290,6 +307,8 @@ function applyStateFromUrl() {
       control.value = value;
     }
   }
+  const legacyCycle = LEGACY_AGE_PARAM[params.get("age")];
+  if (legacyCycle && !params.has("cycle") && els.lp21CycleFilter) els.lp21CycleFilter.value = legacyCycle;
   const skill = params.get("skill");
   if (skill) state.selectedSkillId = skill;
   // The view is presentation, not a filter: it survives a shared link but is
@@ -299,7 +318,9 @@ function applyStateFromUrl() {
   state.signalLayer = params.get("signale") === "1";
 }
 
-function syncStateToUrl() {
+// Filters replace the current history entry, opening a skill adds one (push), so
+// the back button returns to the previous skill instead of leaving the page.
+function syncStateToUrl({ push = null } = {}) {
   const values = currentControlValues();
   const params = new URLSearchParams();
   // Written from the same map applyStateFromUrl reads, so a new filter cannot
@@ -313,7 +334,40 @@ function syncStateToUrl() {
   if (state.signalLayer) params.set("signale", "1");
   const query = params.toString();
   const next = query ? `${location.pathname}?${query}` : location.pathname;
-  window.history.replaceState(null, "", next);
+  if (push) window.history.pushState(push, "", next);
+  else window.history.replaceState(window.history.state, "", next);
+  syncedSearch = location.search;
+}
+
+let syncedSearch = null;
+
+// Remembers on the entry being left where the reader was: the scroll position
+// and the control that opened the skill, so "back" can restore both.
+function rememberPosition(opener) {
+  window.history.replaceState({ ...window.history.state, scrollY: window.scrollY, opener }, "");
+}
+
+function handlePopState(event) {
+  // Jumping to an anchor also lands here, without a change of state.
+  if (!state.loaded || location.search === syncedSearch) return;
+  const entry = event.state || {};
+  resetControls();
+  state.selectedSkillId = null;
+  state.lp21View = LP21_VIEWS[0];
+  applyStateFromUrl();
+  setLp21View(state.lp21View);
+  setSignalLayer(state.signalLayer);
+  render();
+  const opener = entry.opener && [...document.querySelectorAll(`${entry.opener.scope} [data-skill-id]`)]
+    .find((control) => control.dataset.skillId === entry.opener.id);
+  const target = opener || els.skillList.querySelector(".skill-card.is-selected");
+  if (target) target.focus({ preventScroll: true });
+  if (Number.isFinite(entry.scrollY)) {
+    // Again after the browser's own scroll restoration, which measured the
+    // page before the re-render.
+    window.scrollTo({ top: entry.scrollY, behavior: "instant" });
+    requestAnimationFrame(() => window.scrollTo({ top: entry.scrollY, behavior: "instant" }));
+  }
 }
 
 // First entry is the default view of the Lehrplan-21 comparison.
@@ -321,10 +375,6 @@ const LP21_VIEWS = ["matrix", "radar"];
 
 function lp21Mappings() {
   return state.frameworks.filter((mapping) => mapping.framework_group === "Lehrplan 21");
-}
-
-function cycleMatches(mapping) {
-  return state.selectedCycle === "all" || (mapping.cycles || []).includes(state.selectedCycle);
 }
 
 function gapClass(label) {
@@ -368,6 +418,12 @@ function currentAudience() {
   return els.audienceFilter ? els.audienceFilter.value : "all";
 }
 
+// The cycles describe learners; they never apply when viewing educators.
+function selectedCycle() {
+  if (currentAudience() === "educator" || !els.lp21CycleFilter) return "all";
+  return els.lp21CycleFilter.value;
+}
+
 function skillAudience(skill) {
   return skill.audience || "learner";
 }
@@ -404,7 +460,7 @@ function buildSearchIndex() {
     for (const claimId of claimIds) {
       const claim = claimMap.get(claimId);
       if (!claim) continue;
-      parts.push(claim.statement || "");
+      parts.push(claim.statement || "", claim.statement_de || "");
       for (const sourceId of claim.source_ids || []) {
         const source = sourceMap.get(sourceId);
         if (!source) continue;
@@ -420,8 +476,7 @@ function filteredSkills() {
   const query = normalize(els.searchInput.value);
   const status = els.statusFilter.value;
   const audience = currentAudience();
-  // The age bands describe learners; they never apply when viewing educators.
-  const age = audience === "educator" ? "all" : els.ageFilter.value;
+  const cycle = selectedCycle();
   const score = Number(els.scoreFilter.value);
   if (query && !searchIndex) searchIndex = buildSearchIndex();
 
@@ -433,7 +488,7 @@ function filteredSkills() {
       return haystack.includes(query);
     })
     .filter((skill) => status === "all" || skill.status === status)
-    .filter((skill) => ageMatchesCycle(skill.age_range, age))
+    .filter((skill) => skillMatchesCycle(skill, cycle))
     .filter((skill) => Number(skill.evidence_score || 0) >= score)
     .filter((skill) => skillMatchesAdvanced(skill))
     .sort(skillComparator(els.sortFilter ? els.sortFilter.value : "score"));
@@ -743,10 +798,12 @@ function updateFilterSummary(shown) {
 // just activated no longer exists and focus would drop to <body>. Every
 // selection therefore says where focus goes next: "card" (the rebuilt card) or
 // "detail" (the detail heading, which also announces the new skill).
-function selectSkill(id, { focus = "card" } = {}) {
+function selectSkill(id, { focus = "card", from = null } = {}) {
+  const push = from && id !== state.selectedSkillId ? { opened: true } : null;
+  if (push) rememberPosition({ scope: from, id });
   state.selectedSkillId = id;
   if (focus === "card") focusSelectedCard = true;
-  render();
+  render({ push });
   if (focus === "detail") focusDetail();
 }
 
@@ -761,11 +818,24 @@ function focusDetail() {
 // has a visible effect. Next to the list it is already in view.
 function selectFromCard(id) {
   const stacked = window.matchMedia("(max-width: 920px)").matches;
-  selectSkill(id, { focus: stacked ? "detail" : "card" });
+  selectSkill(id, { focus: stacked ? "detail" : "card", from: "#skillList" });
+}
+
+// Back to where the skill was opened, or to the list when it was not opened
+// here (first visit, shared link).
+function leaveDetail() {
+  if (window.history.state && window.history.state.opened) {
+    window.history.back();
+    return;
+  }
+  const card = els.skillList.querySelector(".skill-card.is-selected");
+  if (!card) return;
+  card.focus({ preventScroll: true });
+  card.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "center" });
 }
 
 // Arrow / Home / End move the selection through the visible skill cards, so the
-// list is operable without a pointer.
+// list is operable without a pointer. They browse, so they add no history.
 function handleSkillListKeydown(event) {
   const keys = ["ArrowDown", "ArrowUp", "Home", "End"];
   if (!keys.includes(event.key)) return;
@@ -903,22 +973,46 @@ const LABELS_DE = {
   strong: "starke Evidenz",
   high: "starke Evidenz",
   // evidence_type (claims)
-  framework_synthesis: "Framework-Synthese",
-  policy_synthesis: "Policy-Synthese",
+  framework_synthesis: "Synthese von Rahmenwerken",
+  policy_synthesis: "Synthese von Strategiepapieren",
   empirical_study: "Empirische Studie",
   systematic_review: "Systematisches Review",
   conceptual_review: "Konzeptionelle Übersicht",
   labor_market_forecast: "Arbeitsmarkt-Prognose",
   expert_consensus: "Experten-Konsens",
   // source_type (sources)
-  framework: "Framework",
-  policy_report: "Policy-Bericht",
+  framework: "Rahmenwerk",
+  policy_report: "Strategiebericht",
   peer_reviewed_article: "Begutachteter Artikel",
-  working_paper: "Working Paper",
+  working_paper: "Arbeitspapier",
   book: "Buch",
   dataset: "Datensatz",
   web_resource: "Web-Ressource",
 };
+
+// Same words as the options of #trendFilter; a test keeps the two together.
+const TREND_DE = {
+  emerging: "aufkommend",
+  growing: "wachsend",
+  stable: "stabil",
+  declining: "rückläufig",
+};
+
+// Quoted evidence stays in its source language, nearly always English, while
+// the page is marked as German. Without lang a screen reader pronounces it as
+// German. The records carry no language field, so German text is recognised by
+// its function words.
+const GERMAN_WORDS = /[äöüß]|\b(der|die|das|und|für|von|mit|ist|im|zu|bei|eine?)\b/i;
+
+function setQuoted(element, text) {
+  element.textContent = text;
+  if (text && !GERMAN_WORDS.test(text)) element.lang = "en";
+  return element;
+}
+
+function quoted(text, tag = "span") {
+  return setQuoted(document.createElement(tag), text);
+}
 
 // Context claims (labour-market forecasts) are listed but carry no weight;
 // build_site.py marks them from the rule in score_evidence.py.
@@ -926,7 +1020,42 @@ function claimMetaText(claim) {
   const strength = claim.context_only
     ? "Kontext, zählt nicht im Score"
     : labelDe(claim.evidence_strength);
-  return `${strength} - ${labelDe(claim.evidence_type)} - ${claim.text_anchor}`;
+  return `${strength} - ${labelDe(claim.evidence_type)} - `;
+}
+
+// Extracted claims carry an anchor that repeats the whole sentence. It stands
+// right above, so only the place is named.
+function claimAnchor(claim) {
+  const anchor = String(claim.text_anchor || "");
+  if (anchor.includes(claim.statement)) {
+    const sentence = anchor.match(/^abstract, sentence (\d+):/);
+    if (sentence) return `Abstract, Satz ${sentence[1]}`;
+    if (anchor.startsWith("report excerpt:")) return "Auszug aus dem Bericht";
+  }
+  return quoted(anchor);
+}
+
+// The source sentence is the evidence. A German version (statement_de, reviewed
+// by a person) goes first for reading, the original stays one click away.
+function claimItem(claim, sourceMap, className = "") {
+  const item = document.createElement("div");
+  item.className = `claim ${className}`.trim();
+  const meta = document.createElement("small");
+  meta.append(claimMetaText(claim), claimAnchor(claim));
+  item.append(...translated(claim.statement_de, claim.statement), meta, claimSources(claim, sourceMap));
+  return item;
+}
+
+function translated(german, original) {
+  if (!german) return [quoted(original, "p")];
+  const text = document.createElement("p");
+  text.textContent = german;
+  const details = document.createElement("details");
+  details.className = "original-text";
+  const summary = document.createElement("summary");
+  summary.textContent = "Originaltext anzeigen";
+  details.append(summary, quoted(original, "p"));
+  return [text, details];
 }
 
 function labelDe(value) {
@@ -980,7 +1109,7 @@ function sourceLink(source) {
   setSafeHref(link, source.url);
   link.target = "_blank";
   link.rel = "noreferrer";
-  link.textContent = source.title;
+  setQuoted(link, source.title);
   const meta = document.createElement("small");
   meta.textContent = `${source.publisher} - ${source.year ?? "Jahr unbekannt"} - ${labelDe(source.source_type)}`;
   wrapper.append(link, meta);
@@ -1001,7 +1130,7 @@ function claimSources(claim, sourceMap) {
     setSafeHref(link, source.url);
     link.target = "_blank";
     link.rel = "noreferrer";
-    link.textContent = source.title;
+    setQuoted(link, source.title);
     item.append("Quelle: ", link, ` (${source.publisher}, ${source.year ?? "Jahr unbekannt"})`);
     list.append(item);
   }
@@ -1009,7 +1138,7 @@ function claimSources(claim, sourceMap) {
 }
 
 function renderLp21Comparison() {
-  if (!els.lp21TableBody || !els.lp21Radar) return;
+  if (!state.loaded || !els.lp21TableBody || !els.lp21Radar) return;
 
   const skillMap = byId(state.skills);
   if (els.lp21SummaryNote) els.lp21SummaryNote.hidden = currentAudience() !== "educator";
@@ -1020,6 +1149,7 @@ function renderLp21Comparison() {
   if (currentAudience() === "educator") {
     // Not applicable, which is not the same as zero gaps.
     for (const tile of [els.lp21Average, els.lp21GapCount, els.lp21MappingCount]) tile.textContent = "–";
+    if (els.lp21Scope) els.lp21Scope.textContent = "Perspektive Lehrende: kein Vergleich möglich.";
     els.lp21TableBody.replaceChildren();
     const row = document.createElement("tr");
     const cell = document.createElement("td");
@@ -1033,10 +1163,18 @@ function renderLp21Comparison() {
     return;
   }
 
+  // The same selection as the list above, so no filter means two things.
+  const selection = new Set(filteredSkills().map((skill) => skill.id));
   const mappings = lp21Mappings()
-    .filter(cycleMatches)
-    .filter((mapping) => skillMap.has(mapping.skill_id))
+    .filter((mapping) => selection.has(mapping.skill_id))
     .sort((a, b) => Number(a.coverage_score || 0) - Number(b.coverage_score || 0));
+
+  if (els.lp21Scope) {
+    const outside = [...selection].filter((id) => !mappings.some((mapping) => mapping.skill_id === id)).length;
+    els.lp21Scope.textContent =
+      `Zeigt die Auswahl von oben: ${mappings.length} von ${selection.size} Skills` +
+      (outside ? `, ${outside} ohne Lehrplan-21-Bezug.` : ".");
+  }
 
   const average = mappings.length
     ? mappings.reduce((sum, mapping) => sum + Number(mapping.coverage_score || 0), 0) / mappings.length
@@ -1054,7 +1192,7 @@ function renderLp21Comparison() {
     const row = document.createElement("tr");
     const cell = document.createElement("td");
     cell.colSpan = 6;
-    cell.textContent = "Keine Lehrplan-21-Mappings für diesen Filter.";
+    cell.textContent = "Keine Skills mit Lehrplan-21-Bezug in dieser Auswahl.";
     row.append(cell);
     els.lp21TableBody.append(row);
     renderLp21Matrix([], skillMap, cell.textContent);
@@ -1232,9 +1370,6 @@ function renderLp21Matrix(mappings, skillMap, emptyText = "") {
       .filter(Boolean)
       .map(claimCount)
   );
-  // A skill the list filters hide cannot be opened in the detail pane, so only
-  // the visible ones become links.
-  const listed = new Set(filteredSkills().map((skill) => skill.id));
 
   for (const mapping of mappings) {
     const skill = skillMap.get(mapping.skill_id);
@@ -1244,17 +1379,11 @@ function renderLp21Matrix(mappings, skillMap, emptyText = "") {
 
     const nameCell = document.createElement("th");
     nameCell.scope = "row";
-    let name;
-    if (listed.has(skill.id)) {
-      name = document.createElement("button");
-      name.type = "button";
-      name.className = "matrix-skill-link";
-      name.addEventListener("click", () => openSkillDetail(skill.id));
-    } else {
-      name = document.createElement("span");
-      name.className = "matrix-skill-name";
-      name.title = "Durch die Filter oben ausgeblendet";
-    }
+    const name = document.createElement("button");
+    name.type = "button";
+    name.className = "matrix-skill-link";
+    name.dataset.skillId = skill.id;
+    name.addEventListener("click", () => openSkillDetail(skill.id));
     name.textContent = skillName(skill);
     const age = document.createElement("small");
     age.textContent = `Alter ${skill.age_range}`;
@@ -1327,7 +1456,7 @@ function renderLp21Matrix(mappings, skillMap, emptyText = "") {
 }
 
 function openSkillDetail(id) {
-  selectSkill(id, { focus: "detail" });
+  selectSkill(id, { focus: "detail", from: "#lp21MatrixBody" });
 }
 
 function setLp21View(view) {
@@ -1341,15 +1470,15 @@ function setLp21View(view) {
 
 function describeRadar(mappings, skillMap) {
   if (!mappings.length) {
-    return "Netzdiagramm ohne Daten: keine Lehrplan-21-Mappings für den aktuellen Filter.";
+    return "Netzdiagramm ohne Daten: keine Skills mit Lehrplan-21-Bezug in dieser Auswahl.";
   }
   const average =
     mappings.reduce((sum, mapping) => sum + Number(mapping.coverage_score || 0), 0) / mappings.length;
   const names = mappings
-    .map((mapping) => (skillMap.get(mapping.skill_id) || {}).name)
+    .map((mapping) => skillName(skillMap.get(mapping.skill_id) || {}))
     .filter(Boolean)
     .join(", ");
-  return `Netzdiagramm: Future Evidence gegen LP21-Abdeckung für ${mappings.length} Future Skills (${names}). Durchschnittliche LP21-Abdeckung ${average.toFixed(1)} von 3. Detaildaten in der Tabelle darunter.${describeSignalLayer(mappings)}`;
+  return `Netzdiagramm: Evidenz-Score gegen LP21-Abdeckung für ${mappings.length} Future Skills (${names}). Durchschnittliche LP21-Abdeckung ${average.toFixed(1)} von 3. Detaildaten in der Tabelle darunter.${describeSignalLayer(mappings)}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -1519,14 +1648,18 @@ function drawRadar(mappings, skillMap) {
 
   hideRadarTooltip();
 
-  if (!mappings.length) {
+  // Two axes make a line, one a dot: neither can be read as a web.
+  if (mappings.length < 3) {
     radarState = null;
     context.setTransform(dpr, 0, 0, dpr, 0, 0);
     context.clearRect(0, 0, width, height);
     context.fillStyle = colors.muted;
     context.font = "14px sans-serif";
     context.textAlign = "center";
-    context.fillText("Keine Daten für diesen Zyklus", width / 2, height / 2);
+    const lines = mappings.length
+      ? ["Das Netz braucht mindestens drei Skills.", "Die Matrix zeigt auch kleine Auswahlen."]
+      : ["Keine Daten für diese Auswahl"];
+    lines.forEach((line, i) => context.fillText(line, width / 2, height / 2 + i * 20));
     return;
   }
 
@@ -1750,7 +1883,7 @@ function showRadarTooltip(axis) {
     `<strong>${escapeHtml(skillName(axis.skill))}</strong>` +
     `<span class="rt-sub">${escapeHtml(axis.skill.short_label)} · Alter ${escapeHtml(axis.skill.age_range)}</span>` +
     "<dl>" +
-    `<div><dt>Future Evidence</dt><dd class="rt-evidence">${axis.evidenceScore.toFixed(2)} / 1</dd></div>` +
+    `<div><dt>Evidenz-Score</dt><dd class="rt-evidence">${axis.evidenceScore.toFixed(2)} / 1</dd></div>` +
     `<div><dt>LP21-Abdeckung</dt><dd class="rt-coverage">${axis.coverageScore.toFixed(1)} / 3</dd></div>` +
     `<div><dt>Einschätzung</dt><dd>${escapeHtml(coverageLabelText(axis.mapping.coverage_label))}</dd></div>` +
     `<div><dt>Zyklen</dt><dd>${escapeHtml(cycles)}</dd></div>` +
@@ -1817,7 +1950,7 @@ function renderDetail() {
   title.tabIndex = -1; // focus target after a selection, see selectSkill
   const definition = document.createElement("p");
   definition.className = "definition";
-  definition.textContent = skillDefinition(skill);
+  setQuoted(definition, skillDefinition(skill));
   const tags = document.createElement("div");
   tags.className = "tag-row";
   // The English fields are the canonical reviewed text; when a German
@@ -1826,13 +1959,13 @@ function renderDetail() {
   if (skill.definition_de) {
     original = document.createElement("p");
     original.className = "definition-original";
-    original.textContent = `Original (EN): ${skill.name} — ${skill.definition}`;
+    original.append("Original (EN): ", quoted(`${skill.name} — ${skill.definition}`));
   }
   tags.append(
     pill(statusLabel(skill.status), skill.status),
     pill(`Evidenz ${scoreLabel(skill.evidence_score)}`, "score"),
     pill(`Alter ${skill.age_range}`),
-    pill(`Trend ${skill.trend}`)
+    pill(`Trend ${TREND_DE[skill.trend] || skill.trend}`)
   );
   // The score is meaningless to a lay reader without its derivation; explain
   // it where it is shown instead of only in the docs.
@@ -1853,7 +1986,13 @@ function renderDetail() {
   scoreLink.textContent = "Ausführliche Erklärung für Laien →";
   scoreInfo.append(scoreSummary, scoreText, scoreLink);
   const contextBlock = scoreContextBlock(skill);
+  const back = document.createElement("button");
+  back.type = "button";
+  back.className = "ghost-button detail-back";
+  back.textContent = "← Zurück zur Übersicht";
+  back.addEventListener("click", leaveDetail);
   header.append(
+    back,
     title,
     definition,
     ...(original ? [original] : []),
@@ -1868,29 +2007,13 @@ function renderDetail() {
   const evidencePanel = document.createElement("section");
   evidencePanel.className = "panel";
   evidencePanel.innerHTML = "<h3>Evidenzpfad</h3>";
-  for (const claim of claims) {
-    const claimEl = document.createElement("div");
-    claimEl.className = "claim";
-    const statement = document.createElement("p");
-    statement.textContent = claim.statement;
-    const meta = document.createElement("small");
-    meta.textContent = claimMetaText(claim);
-    claimEl.append(statement, meta, claimSources(claim, sourceMap));
-    evidencePanel.append(claimEl);
-  }
+  for (const claim of claims) evidencePanel.append(claimItem(claim, sourceMap));
   if (contradictingClaims.length) {
     const heading = document.createElement("h3");
     heading.textContent = "Gegenbelege";
     evidencePanel.append(heading);
     for (const claim of contradictingClaims) {
-      const claimEl = document.createElement("div");
-      claimEl.className = "claim claim-contradicting";
-      const statement = document.createElement("p");
-      statement.textContent = claim.statement;
-      const meta = document.createElement("small");
-      meta.textContent = claimMetaText(claim);
-      claimEl.append(statement, meta, claimSources(claim, sourceMap));
-      evidencePanel.append(claimEl);
+      evidencePanel.append(claimItem(claim, sourceMap, "claim-contradicting"));
     }
   }
 
@@ -1898,13 +2021,13 @@ function renderDetail() {
   const uncertainty = document.createElement("section");
   uncertainty.className = "panel";
   uncertainty.innerHTML = "<h3>Unsicherheit</h3>";
-  const uncertaintyText = document.createElement("p");
-  uncertaintyText.textContent = skill.uncertainty || "Keine Unsicherheit dokumentiert.";
-  uncertainty.append(uncertaintyText);
+  uncertainty.append(
+    ...translated(skill.uncertainty_de, skill.uncertainty || "Für diesen Skill ist keine Unsicherheit dokumentiert.")
+  );
 
   const mappingPanel = document.createElement("section");
   mappingPanel.className = "panel";
-  mappingPanel.innerHTML = "<h3>Framework-Mappings</h3>";
+  mappingPanel.innerHTML = "<h3>Bezug zu Rahmenwerken</h3>";
   for (const mapping of mappings) {
     const item = document.createElement("div");
     item.className = "source";
@@ -1914,9 +2037,8 @@ function renderDetail() {
     name.rel = "noreferrer";
     name.textContent = mapping.framework;
     const meta = document.createElement("small");
-    meta.textContent = `${mappingStrengthDe(mapping.mapping_strength)} - ${mapping.competency}${
-      mapping.coverage_score ? ` - LP21 ${Number(mapping.coverage_score).toFixed(1)} / 3` : ""
-    }`;
+    meta.append(`${mappingStrengthDe(mapping.mapping_strength)} - `, quoted(mapping.competency));
+    if (mapping.coverage_score) meta.append(` - LP21 ${Number(mapping.coverage_score).toFixed(1)} / 3`);
     item.append(name, meta);
     mappingPanel.append(item);
   }
@@ -1930,16 +2052,23 @@ function renderDetail() {
 
   const changePanel = document.createElement("section");
   changePanel.className = "panel";
-  changePanel.innerHTML = "<h3>Änderungen</h3>";
-  for (const change of skill.change_log || []) {
+  // A technical log, written by scripts: available, but not in the way.
+  const changes = skill.change_log || [];
+  const changeDetails = document.createElement("details");
+  changeDetails.className = "change-log";
+  const changeSummary = document.createElement("summary");
+  changeSummary.textContent = `Änderungsprotokoll (${changes.length}, technisch, auf Englisch)`;
+  changeDetails.append(changeSummary);
+  changePanel.append(changeDetails);
+  for (const change of changes) {
     const item = document.createElement("div");
     item.className = "change";
     const text = document.createElement("p");
-    text.textContent = change.change;
+    setQuoted(text, change.change);
     const meta = document.createElement("small");
-    meta.textContent = `${change.date} - ${change.reason}`;
+    meta.append(`${change.date} - `, quoted(change.reason));
     item.append(text, meta);
-    changePanel.append(item);
+    changeDetails.append(item);
   }
 
   side.append(uncertainty, mappingPanel, sourcePanel, changePanel);
@@ -1947,7 +2076,8 @@ function renderDetail() {
   els.detailPane.append(header, grid);
 }
 
-function render() {
+function render({ push = null } = {}) {
+  if (!state.loaded) return;
   const score = scoreLabel(els.scoreFilter.value);
   els.scoreValue.textContent = score;
   els.scoreFilter.setAttribute("aria-valuetext", `Mindestens ${score} Evidenz`);
@@ -1958,14 +2088,11 @@ function render() {
   }
   if (els.lp21CoverageFilter) {
     // Lehrplan 21 covers learners only, so the control cannot narrow anything
-    // in the educator view -- same reasoning as the age bands below.
+    // in the educator view -- same reasoning as the cycles below.
     els.lp21CoverageFilter.disabled = currentAudience() === "educator";
   }
-  state.selectedCycle = els.lp21CycleFilter ? els.lp21CycleFilter.value : "all";
-  if (els.ageFilter) {
-    // Age bands describe learners, so the control is inert for the educator view.
-    els.ageFilter.disabled = currentAudience() === "educator";
-  }
+  state.selectedCycle = selectedCycle();
+  if (els.lp21CycleFilter) els.lp21CycleFilter.disabled = currentAudience() === "educator";
   updateFilterControls();
   renderMetrics();
   renderFunnel();
@@ -1974,7 +2101,8 @@ function render() {
   renderSkillList();
   renderLp21Comparison();
   renderDetail();
-  syncStateToUrl();
+  syncStateToUrl({ push });
+  els.detailPane.classList.toggle("is-opened", Boolean(window.history.state && window.history.state.opened));
 }
 
 function debounce(fn, delay) {
@@ -1992,7 +2120,6 @@ els.searchInput.addEventListener("input", debouncedRender);
 for (const control of [
   els.statusFilter,
   els.audienceFilter,
-  els.ageFilter,
   els.scoreFilter,
   els.sortFilter,
   els.lp21CoverageFilter,
@@ -2001,7 +2128,7 @@ for (const control of [
   els.trendFilter,
   els.lp21CycleFilter,
 ]) {
-  if (control) control.addEventListener("input", render);
+  if (control) control.addEventListener("input", () => render());
 }
 
 if (els.resetFilters) els.resetFilters.addEventListener("click", resetFilters);
@@ -2051,23 +2178,63 @@ if (els.lp21Radar) {
   els.lp21Radar.addEventListener("click", handleRadarMove);
 }
 
+window.addEventListener("popstate", handlePopState);
 window.addEventListener("resize", () => renderLp21Comparison());
 
 applyStateFromUrl();
 setLp21View(state.lp21View);
 setSignalLayer(state.signalLayer);
 
-loadData()
-  .then((payload) => {
-    state.sources = payload.sources || [];
-    state.claims = payload.claims || [];
-    state.skills = payload.skills || [];
-    state.frameworks = payload.frameworks || [];
-    state.reviewFunnel = payload.review_funnel || null;
-    state.marketSignals = payload.market_signals || null;
-    invalidateSearchIndex();
-    render();
-  })
-  .catch((error) => {
-    els.detailPane.innerHTML = `<div class="empty-state"><h2>Daten konnten nicht geladen werden</h2><p>${escapeHtml(error.message)}</p></div>`;
+function showLoadError(failed) {
+  if (els.loadError) els.loadError.hidden = !failed;
+  if (!failed) return;
+  // Every place that would otherwise keep saying "loading" says what is true.
+  const missing = "Keine Angaben, weil der Katalog nicht geladen werden konnte.";
+  for (const target of [els.reviewFunnel, els.skillList]) {
+    const note = document.createElement("p");
+    note.className = "field-hint";
+    note.textContent = missing;
+    if (target) target.replaceChildren(note);
+  }
+  els.detailPane.innerHTML = `<div class="empty-state"><h2>Kein Skill geladen</h2><p>${missing}</p></div>`;
+  if (els.lp21Scope) els.lp21Scope.textContent = missing;
+  if (els.lp21Radar) els.lp21Radar.setAttribute("aria-label", missing);
+}
+
+function start() {
+  if (els.retryLoad) els.retryLoad.disabled = true;
+  return loadData()
+    .then((payload) => {
+      state.sources = payload.sources || [];
+      state.claims = payload.claims || [];
+      state.skills = payload.skills || [];
+      state.frameworks = payload.frameworks || [];
+      state.reviewFunnel = payload.review_funnel || null;
+      state.marketSignals = payload.market_signals || null;
+      state.loaded = true;
+      invalidateSearchIndex();
+      showLoadError(false);
+      render();
+      return true;
+    })
+    .catch((error) => {
+      console.error(error);
+      state.loaded = false;
+      showLoadError(true);
+      return false;
+    })
+    .finally(() => {
+      if (els.retryLoad) els.retryLoad.disabled = false;
+    });
+}
+
+if (els.retryLoad) {
+  els.retryLoad.addEventListener("click", async () => {
+    const loaded = await start();
+    // The button is gone after success and was disabled meanwhile; either way
+    // focus must not be lost.
+    (loaded ? els.searchInput : els.retryLoad).focus();
   });
+}
+
+start();

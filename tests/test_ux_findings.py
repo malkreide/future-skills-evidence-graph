@@ -3,11 +3,12 @@
 Each class names the check it guards (audit/findings/2026-12-31-<ID>.md).
 Markup order, wiring and colour values are pinned here; focus, scrolling and
 the rendered result are exercised in a browser by
-audit/evidence/2026-12-31-wave1-verify.mjs.
+audit/evidence/2026-12-31-wave1-verify.mjs and -wave2-verify.mjs.
 """
 
 from __future__ import annotations
 
+import json
 import re
 import unittest
 from pathlib import Path
@@ -36,7 +37,8 @@ class EvidencePathTests(unittest.TestCase):
     """USE-006: every claim names and links its own source."""
 
     def test_supporting_and_contradicting_claims_show_their_sources(self) -> None:
-        self.assertEqual(function_body("renderDetail").count("claimSources(claim, sourceMap)"), 2)
+        self.assertEqual(function_body("renderDetail").count("claimItem(claim, sourceMap"), 2)
+        self.assertIn("claimSources(claim, sourceMap)", function_body("claimItem"))
 
     def test_claim_sources_link_the_records_named_by_the_claim(self) -> None:
         body = function_body("claimSources")
@@ -48,11 +50,11 @@ class SelectionFocusTests(unittest.TestCase):
     """A11Y-001: selecting a skill never drops focus to <body>."""
 
     def test_a_selection_moves_focus_by_default(self) -> None:
-        self.assertIn('{ focus = "card" } = {}', APP_JS)
+        self.assertIn('{ focus = "card", from = null } = {}', APP_JS)
         self.assertIn('if (focus === "card") focusSelectedCard = true;', function_body("selectSkill"))
 
     def test_the_matrix_hands_focus_to_the_detail(self) -> None:
-        self.assertIn('selectSkill(id, { focus: "detail" })', function_body("openSkillDetail"))
+        self.assertIn('selectSkill(id, { focus: "detail", from:', function_body("openSkillDetail"))
 
     def test_the_detail_heading_can_take_focus(self) -> None:
         self.assertIn("title.tabIndex = -1;", function_body("renderDetail"))
@@ -159,3 +161,121 @@ class ResultNextToSearchTests(unittest.TestCase):
 
     def test_search_field_spans_columns_instead_of_outgrowing_one(self) -> None:
         self.assertNotRegex(STYLES, r"\.toolbar-fields label:first-child \{[^}]*min-width")
+
+
+class LoadErrorTests(unittest.TestCase):
+    """USE-009: a failed load is said on top, in plain words, with a way out."""
+
+    def test_the_message_comes_first_and_offers_a_retry(self) -> None:
+        self.assertLess(INDEX_HTML.index('id="loadError"'), INDEX_HTML.index('class="intro"'))
+        self.assertIn('id="retryLoad"', INDEX_HTML)
+        self.assertIn('role="alert"', INDEX_HTML)
+
+    def test_the_developer_hint_stays_in_the_console(self) -> None:
+        self.assertIn("console.error(error);", function_body("start"))
+        self.assertNotIn("error.message", APP_JS)
+
+    def test_nothing_renders_zeros_without_data(self) -> None:
+        self.assertIn("if (!state.loaded) return;", function_body("render"))
+        self.assertIn("if (!state.loaded ||", function_body("renderLp21Comparison"))
+        for tile in ("metricSkills", "metricClaims", "metricSources", "metricCandidate", "lp21GapCount"):
+            self.assertIn(f'<span id="{tile}">–</span>', INDEX_HTML)
+
+
+class BackButtonTests(unittest.TestCase):
+    """USE-003: opening a skill adds a history entry, filters do not."""
+
+    def test_a_chosen_skill_is_pushed_and_popstate_is_handled(self) -> None:
+        self.assertIn("if (push) window.history.pushState(push", function_body("syncStateToUrl"))
+        self.assertIn('window.addEventListener("popstate", handlePopState);', APP_JS)
+        self.assertIn('from: "#skillList"', function_body("selectFromCard"))
+        self.assertIn('from: "#lp21MatrixBody"', function_body("openSkillDetail"))
+
+    def test_arrow_keys_do_not_fill_the_history(self) -> None:
+        self.assertIn("selectSkill(cards[next].dataset.skillId);", function_body("handleSkillListKeydown"))
+
+    def test_going_back_drops_filters_the_entry_did_not_have(self) -> None:
+        body = function_body("handlePopState")
+        self.assertLess(body.index("resetControls();"), body.index("applyStateFromUrl();"))
+
+
+class QuotedLanguageTests(unittest.TestCase):
+    """A11Y-007: English evidence on the German page is marked as English."""
+
+    def test_quoted_fields_go_through_the_language_mark(self) -> None:
+        self.assertIn('element.lang = "en"', function_body("setQuoted"))
+        detail = function_body("renderDetail")
+        for field in ("skill.definition}`", "mapping.competency)", "change.reason)"):
+            self.assertRegex(detail, rf"quoted\([^\n]*{re.escape(field)}")
+        self.assertIn("setQuoted(text, change.change)", detail)
+        self.assertEqual(APP_JS.count("setQuoted(link, source.title)"), 2)
+        self.assertEqual(function_body("translated").count('quoted(original, "p")'), 2)
+
+    def test_the_rule_tells_the_curriculum_texts_from_the_english_ones(self) -> None:
+        source = re.search(r"const GERMAN_WORDS = /(.*)/i;", APP_JS).group(1)
+        german = re.compile(source, re.IGNORECASE)
+        for path in (SITE.parent / "data" / "skills").glob("*.json"):
+            for skill in json.loads(path.read_text(encoding="utf-8")):
+                self.assertIsNone(german.search(skill["definition"]), skill["id"])
+                self.assertIsNone(german.search(skill["uncertainty"]), skill["id"])
+                if skill.get("definition_de"):
+                    self.assertIsNotNone(german.search(skill["definition_de"]), skill["id"])
+
+
+class TargetSizeTests(unittest.TestCase):
+    """A11Y-010: 44 px for the disclosures, 24 px for links and sliders."""
+
+    def test_minimum_heights(self) -> None:
+        self.assertIn("min-height: 44px;", rule(STYLES, ".advanced-filters summary"))
+        disclosure = rule(STYLES, ".score-info summary,\n.change-log summary,\n.original-text summary")
+        self.assertIn("line-height: 20px;", disclosure)
+        self.assertIn("padding: 12px 0;", disclosure)
+        self.assertIn("min-height: 24px;", rule(STYLES, ".matrix-skill-link"))
+        self.assertIn("min-height: 24px;", rule(STYLES, '.toolbar input[type="range"]'))
+
+    def test_the_diagram_scrolls_instead_of_shrinking(self) -> None:
+        narrow = ARCH_CSS.split("@media (max-width: 920px) {")[1]
+        self.assertIn("overflow-x: auto;", narrow)
+        self.assertRegex(narrow, r"min-width: 7\d\dpx;")
+
+
+class OneCycleFilterTests(unittest.TestCase):
+    """USE-004: one cycle filter, one rule, the same skills everywhere."""
+
+    def test_there_is_one_cycle_control(self) -> None:
+        self.assertEqual(INDEX_HTML.count('<option value="all">Alle Zyklen</option>'), 1)
+        self.assertFalse(re.search(r"[#\"]ageFilter", INDEX_HTML + APP_JS))
+
+    def test_list_and_comparison_share_the_selection(self) -> None:
+        self.assertIn("skillMatchesCycle(skill, cycle)", function_body("filteredSkills"))
+        self.assertIn("new Set(filteredSkills()", function_body("renderLp21Comparison"))
+        self.assertIn("selection.has(mapping.skill_id)", function_body("renderLp21Comparison"))
+
+    def test_old_links_keep_their_cycle(self) -> None:
+        self.assertIn('LEGACY_AGE_PARAM[params.get("age")]', function_body("applyStateFromUrl"))
+
+
+class PlainLanguageTests(unittest.TestCase):
+    """USE-002: no raw enum values or internal terms on the page."""
+
+    def test_trend_words_match_the_filter(self) -> None:
+        block = re.search(r"const TREND_DE = \{(.*?)\n\};", APP_JS, re.DOTALL).group(1)
+        labels = dict(re.findall(r'(\w+): "([^"]+)"', block))
+        select = re.search(r'<select id="trendFilter">(.*?)</select>', INDEX_HTML, re.DOTALL).group(1)
+        options = dict(re.findall(r'<option value="(\w+)">([^<]+)</option>', select))
+        options.pop("all")
+        self.assertEqual(labels, options)
+        self.assertIn("TREND_DE[skill.trend]", function_body("renderDetail"))
+
+    def test_internal_terms_are_gone(self) -> None:
+        for term in ("Future Evidence", "Curriculum Mapping", "Framework-Mappings", "Mappings im Filter", ">Gap<"):
+            self.assertFalse(term in INDEX_HTML + APP_JS, term)
+
+    def test_the_change_log_is_folded(self) -> None:
+        self.assertIn("changeDetails.append(item)", function_body("renderDetail"))
+
+    def test_a_german_version_never_replaces_the_original(self) -> None:
+        body = function_body("translated")
+        self.assertIn("details.append(summary, quoted(original", body)
+        self.assertIn("translated(claim.statement_de, claim.statement)", function_body("claimItem"))
+        self.assertIn("translated(skill.uncertainty_de, skill.uncertainty", function_body("renderDetail"))
