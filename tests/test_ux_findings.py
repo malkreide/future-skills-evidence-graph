@@ -117,3 +117,19 @@ class ContrastTests(unittest.TestCase):
         self.assertIn("var(--field-border)", rule(STYLES, ".toolbar input,\n.toolbar select"))
         self.assertIn("var(--field-border)", rule(SUBMIT_CSS, ".submit-card input,\n.submit-card textarea"))
         self.assertIn("var(--field-border)", rule(SUBMIT_CSS, ".dropzone"))
+
+
+class SharedLinkTests(unittest.TestCase):
+    """USE-007: every filter survives a shared link."""
+
+    def test_the_url_is_written_from_the_map_it_is_read_from(self) -> None:
+        for name in ("syncStateToUrl", "applyStateFromUrl"):
+            self.assertIn("URL_PARAM_MAP", function_body(name), name)
+
+    def test_the_map_covers_every_filter(self) -> None:
+        def keys(constant: str) -> set[str]:
+            block = re.search(rf"const {constant} = \{{(.*?)\n\}};", APP_JS, re.DOTALL)
+            return set(re.findall(r"^  (\w+):", block.group(1), re.MULTILINE))
+
+        params = {"search" if key == "q" else key for key in keys("URL_PARAM_MAP")}
+        self.assertEqual(params, keys("FILTER_DEFAULTS"))

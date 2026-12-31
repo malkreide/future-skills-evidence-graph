@@ -20,7 +20,7 @@ USE-007 und USE-010 sind low, aber klein und verfälschen Aussagen. USE-008 komm
       Erster Schritt: In `selectSkill()` den Fokus nach dem Neuaufbau setzen: bei der Liste auf die gewählte Karte, beim Sprung aus der Matrix auf die Überschrift des Details (`tabindex="-1"`).
 - [x] **A11Y-005** Zu schwacher Kontrast, vor allem beim Absenden im dunklen Modus (high, S) — [Finding](findings/2026-12-31-A11Y-005.md)
       Erster Schritt: `.submit-btn`: `color: var(--surface)` statt `#fff`.
-- [ ] **USE-007** Fünf Filter fehlen im geteilten Link (low, S) — [Finding](findings/2026-12-31-USE-007.md)
+- [x] **USE-007** Fünf Filter fehlen im geteilten Link (low, S) — [Finding](findings/2026-12-31-USE-007.md)
       Erster Schritt: `syncStateToUrl()` über `URL_PARAM_MAP` laufen lassen, damit Lesen und Schreiben dieselbe Liste verwenden. Test ergänzen, der jeden Filter hin und zurück prüft.
 - [ ] **USE-010** Lehrenden-Sicht meldet «0 Zukunftslücken» (low, S) — [Finding](findings/2026-12-31-USE-010.md)
       Erster Schritt: Kacheln auf «–» setzen und mit «gilt nur für Lernende» beschriften, oder den ganzen Bereich ausblenden.

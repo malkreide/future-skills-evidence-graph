@@ -301,12 +301,12 @@ function applyStateFromUrl() {
 function syncStateToUrl() {
   const values = currentControlValues();
   const params = new URLSearchParams();
-  if (values.search) params.set("q", values.search);
-  if (values.status !== FILTER_DEFAULTS.status) params.set("status", values.status);
-  if (values.audience !== FILTER_DEFAULTS.audience) params.set("audience", values.audience);
-  if (values.age !== FILTER_DEFAULTS.age) params.set("age", values.age);
-  if (String(values.score) !== FILTER_DEFAULTS.score) params.set("score", values.score);
-  if (values.cycle !== FILTER_DEFAULTS.cycle) params.set("cycle", values.cycle);
+  // Written from the same map applyStateFromUrl reads, so a new filter cannot
+  // be restorable but missing from the shared link.
+  for (const param of Object.keys(URL_PARAM_MAP)) {
+    const key = param === "q" ? "search" : param;
+    if (String(values[key]) !== FILTER_DEFAULTS[key]) params.set(param, values[key]);
+  }
   if (state.selectedSkillId) params.set("skill", state.selectedSkillId);
   if (state.lp21View !== LP21_VIEWS[0]) params.set("view", state.lp21View);
   if (state.signalLayer) params.set("signale", "1");
