@@ -14,6 +14,12 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Added
 
+- **Feldexperiment von Bastani et al. (PNAS 2025) als Beleg aufgenommen.** KI ohne
+  Schutzmassnahmen half beim Üben, in der Prüfung ohne KI schnitten die Lernenden
+  schlechter ab. Der Import hatte nur Einleitung, Ziel und Schlusssatz übernommen,
+  nicht den Befund. Er stützt «Kompetenz im Umgang mit generativer KI»
+  (`cluster_rct`, `moderate`); der Score steigt von 0.72 auf 0.74.
+
 - **UX-Re-Audit vom 2026-12-31: Score 79 → 99** (25 von 26 Checks verifiziert).
   11 von 12 Findings waren geschlossen. Zwei Punkte zur Suche (USE-008) sind
   danach behoben: Skills mit dem Suchbegriff im Namen stehen zuerst, und auf
