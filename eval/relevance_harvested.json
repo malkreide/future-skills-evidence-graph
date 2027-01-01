@@ -946,6 +946,15 @@
       "decision": "promote_source",
       "harvested_at": "2026-07-31",
       "source_id": "src-insights-from-educators-integrating-ai-literacy-into-media-literacy-educ"
+    },
+    {
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "abstract": "Significance While generative AI has been shown to enhance productivity, its influence on learning new skills remains unclear. Our research examines the impact of generative AI, specifically GPT-4, on student learning in math education. Through a large-scale field experiment in a high school, our study reveals that although AI-based tutoring improves performance during practice sessions, students relying on the technology may underperform when access to AI is subsequently removed, indicating reduced skill acquisition. However, we also find that carefully designed safeguards, especially asking the AI tutor to provide teacher-designed hints instead of giving away answers, can mitigate these negative effects. Our findings highlight the need for thoughtful integration of generative AI in educational settings to ensure that human learning is preserved.",
+      "relevant": true,
+      "origin": "harvested",
+      "decision": "promote_source",
+      "harvested_at": "2027-01-01",
+      "source_id": "src-generative-ai-without-guardrails-can-harm-learning-evidence-from-high-sc"
     }
   ]
 }

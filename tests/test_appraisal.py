@@ -1242,8 +1242,9 @@ class WorkedExampleExposureTests(unittest.TestCase):
         )
         clean = len(ea.primary_labels("catalog")) - len(named)
         # 59 claims of the first pass plus the four findings added on
-        # 2026-12-31, less the two named above.
-        self.assertEqual(clean, 61)
+        # 2026-12-31 and the field experiment added on 2027-01-01, less the
+        # two named above.
+        self.assertEqual(clean, 62)
         # Still the larger clean sample of the two, and still above the
         # size a floor needs -- which is why the next pass goes here.
         self.assertGreaterEqual(clean, ea.MIN_N_FOR_GATE)

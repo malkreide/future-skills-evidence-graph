@@ -218,7 +218,7 @@
     "age_range": "13-18",
     "audience": "learner",
     "status": "active",
-    "evidence_score": 0.72,
+    "evidence_score": 0.74,
     "trend": "emerging",
     "topics": [
       "ai literacy",
@@ -228,7 +228,8 @@
     "supporting_claim_ids": [
       "claim-generative-ai-responsible-use",
       "claim-chatgpt-output-verification",
-      "claim-rethinking-ai-literacy-how-high-school-students-navigate-chatgpt-in-engl"
+      "claim-rethinking-ai-literacy-how-high-school-students-navigate-chatgpt-in-engl",
+      "claim-generative-ai-without-guardrails-can-harm-learning-evidence-from-high-sc"
     ],
     "contradicting_claim_ids": [],
     "framework_mapping_ids": [
@@ -292,10 +293,20 @@
         "date": "2026-12-31",
         "change": "evidence_score method 1.2.0 -> 1.3.0",
         "reason": "Recomputed under scoring method 1.3.0; the value stayed at 0.72."
+      },
+      {
+        "date": "2027-01-01",
+        "change": "Attached reviewed claim claim-generative-ai-without-guardrails-can-harm-learning-evidence-from-high-sc as supporting evidence",
+        "reason": "Folded reviewed candidate evidence into the skill during operations."
+      },
+      {
+        "date": "2027-01-01",
+        "change": "evidence_score 0.72 -> 0.74",
+        "reason": "Recomputed deterministically from supporting claim scores (scoring method 1.3.0)."
       }
     ],
     "created_at": "2026-06-22",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "evidence_score_method": "1.3.0"
   }
 ]

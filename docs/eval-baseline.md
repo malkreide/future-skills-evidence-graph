@@ -338,8 +338,8 @@ Seit dem 31.12.2026 sind es vier mehr: Vier Aussagen nannten nur Studienziel
 oder Einleitung, an ihrer Stelle stützt nun je der Befund aus demselben
 Abstract als neuer Claim den Skill. Die alten Claims bleiben ohne Skill im
 Bestand, sonst würde der gemessene Durchgang gegen Sätze gerechnet, die
-niemand bewertet hat. Ein neu erzeugter Bogen umfasst damit 63 Fälle, 61 davon
-sauber.
+niemand bewertet hat. Am 1.1.2027 kam das Feldexperiment von Bastani et al.
+dazu. Ein neu erzeugter Bogen umfasst damit 64 Fälle, 62 davon sauber.
 
 Die Teil-Exposition des ersten Durchgangs (rund neun Fälle aus gelesenen
 PR-Beschreibungen) betrifft nur die Person, die ihn gemacht hat, und steht
