@@ -778,6 +778,21 @@ sagt über deren Qualität **nichts** aus.
 
 (Ränge in der Vergleichsgruppe *Lernende*, 14 Skills.)
 
+### Was der Score nicht sagt: ob etwas wirkt
+
+Der Score unterscheidet nicht, *was* belegt ist. Ein Rahmenwerk, das eine
+Kompetenz definiert, zählt gleich wie ein Experiment mit derselben Stufe. Ein
+Skill kann deshalb oben stehen, ohne dass ein einziger Beleg eine Wirkung
+behauptet. Das Dashboard zeigt darum pro Skill, wie viele der gezählten Belege
+`claim_type: causal_effect` tragen und wie viele davon mindestens `moderate`
+erreichen (`effect_summary` in `scripts/score_context.py`). Der Score ändert
+sich dadurch nicht.
+
+Zwei Grenzen: Die Wirkung muss nicht die von Unterricht in diesem Skill sein,
+und `claim_type` ist das Feld, in dem die ersten Bewertungen am stärksten
+auseinandergingen (siehe «Offen bleibt `claim_type`»). Aussagen ohne Einordnung
+erscheinen als «noch nicht eingeordnet», nicht als «ohne Wirkung».
+
 ### Warum 0,85 und nicht 1,0
 
 Der Breitenfaktor ist `BREADTH_FLOOR + (1 − BREADTH_FLOOR) · min(n, 6)/6`.

@@ -915,7 +915,8 @@ function renderSkillList() {
     meta.append(
       pill(statusLabel(skill.status), skill.status),
       pill(`Score ${scoreLabel(skill.evidence_score)}`, "score"),
-      pill(skill.age_range)
+      pill(skill.age_range),
+      ...effectPill(skill)
     );
 
     button.append(title, description, meta);
@@ -946,9 +947,19 @@ function scoreContextBlock(skill) {
   parts.append(
     scoreContextItem("Qualität je Aussage", scoreLabel(context.claim_quality)),
     scoreContextItem("Geprüfte Belege", String(context.supporting_claims)),
+    scoreContextItem("Davon Wirkungsaussagen", String(context.effect_claims)),
     scoreContextItem("Breitenfaktor", `× ${scoreLabel(context.breadth_factor)}`)
   );
   box.append(parts);
+
+  // The score does not say what is claimed. A skill can lead the list while
+  // no claim behind it says that anything works.
+  if (context.effect_note) {
+    const effect = document.createElement("p");
+    effect.className = "score-context-peer";
+    effect.textContent = context.effect_note;
+    box.append(effect);
+  }
 
   const peer = document.createElement("p");
   peer.className = "score-context-peer";
@@ -969,6 +980,12 @@ function scoreContextBlock(skill) {
     box.append(note);
   }
   return box;
+}
+
+function effectPill(skill) {
+  const context = skill.score_context;
+  if (!context || !context.supporting_claims) return [];
+  return [pill(`Wirkungsaussagen: ${context.effect_claims} von ${context.supporting_claims}`)];
 }
 
 function scoreContextItem(label, value) {
@@ -1048,7 +1065,8 @@ function claimMetaText(claim) {
   const strength = claim.context_only
     ? "Kontext, zählt nicht im Score"
     : labelDe(claim.evidence_strength);
-  return `${strength} - ${labelDe(claim.evidence_type)} - `;
+  const effect = claim.effect_claim ? "behauptet eine Wirkung - " : "";
+  return `${strength} - ${labelDe(claim.evidence_type)} - ${effect}`;
 }
 
 // Extracted claims carry an anchor that repeats the whole sentence. It stands
@@ -1056,8 +1074,8 @@ function claimMetaText(claim) {
 function claimAnchor(claim) {
   const anchor = String(claim.text_anchor || "");
   if (anchor.includes(claim.statement)) {
-    const sentence = anchor.match(/^abstract, sentence (\d+):/);
-    if (sentence) return `Abstract, Satz ${sentence[1]}`;
+    const sentence = anchor.match(/^abstract, sentences? (\d+(?:-\d+)?):/);
+    if (sentence) return `Abstract, ${sentence[1].includes("-") ? "Sätze" : "Satz"} ${sentence[1]}`;
     if (anchor.startsWith("report excerpt:")) return "Auszug aus dem Bericht";
   }
   return quoted(anchor);
@@ -2006,7 +2024,9 @@ function renderDetail() {
     "Jede geprüfte Aussage erhält einen Wert aus Quellenqualität (60 %) und Belegstärke (40 %). " +
     "Der Skill-Score ist der Mittelwert der stützenden Aussagen, leicht erhöht bei mehreren " +
     "unabhängigen Belegen (Breite) und gesenkt bei Gegenbelegen. Er ist reproduzierbar berechnet, " +
-    "kein redaktionelles Urteil.";
+    "kein redaktionelles Urteil. Er sagt nicht, was belegt ist: Auch ein Rahmenwerk, das eine " +
+    "Kompetenz definiert, zählt als Beleg. «Wirkungsaussagen» zählt deshalb separat, wie viele Belege " +
+    "sagen, dass etwas eine Veränderung verursacht. Das muss nicht Unterricht in dieser Kompetenz sein.";
   const scoreLink = document.createElement("a");
   scoreLink.href = "https://github.com/malkreide/future-skills-evidence-graph/blob/main/docs/erklaerung-fuer-laien.md";
   scoreLink.target = "_blank";

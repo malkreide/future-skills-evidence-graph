@@ -119,3 +119,74 @@ def quality_vs_breadth_note(context: dict[str, Any]) -> str | None:
             "dünne Beleglage gedämpft — er spiegelt die Stärke der Aussagen selbst."
         )
     return None
+
+
+# The levels that carry an effect claim beyond "hardly tested". Without this
+# second number "3 of 3 claim an effect" would read like proof, while on this
+# catalogue most effect claims rest on very weak designs.
+ROBUST_CERTAINTY = ("strong", "moderate")
+
+
+def _claim_type(claim: dict[str, Any]) -> str | None:
+    return (claim.get("appraisal") or {}).get("claim_type")
+
+
+def is_effect_claim(claim: dict[str, Any]) -> bool:
+    """Whether the claim says that something causes a change."""
+    return _claim_type(claim) == "causal_effect"
+
+
+def effect_summary(
+    skill: dict[str, Any],
+    claims: dict[str, dict[str, Any]],
+    claim_scores: dict[str, float],
+) -> dict[str, Any]:
+    """How many of a skill's counted claims say that something works.
+
+    The score treats a reference framework and an experiment alike, so a
+    skill can lead the list without a single claim about an effect. Only
+    claims that enter the score are counted, the same set as
+    supporting_claims. A claim nobody has classified is reported as unknown,
+    never as "claims no effect".
+    """
+    counted = [
+        claims[claim_id]
+        for claim_id in skill.get("supporting_claim_ids", [])
+        if claim_id in claim_scores
+    ]
+    effects = [claim for claim in counted if is_effect_claim(claim)]
+    robust = sum(
+        1 for claim in effects if claim["appraisal"].get("evidence_certainty") in ROBUST_CERTAINTY
+    )
+    unknown = sum(1 for claim in counted if _claim_type(claim) in (None, "unknown"))
+    return {
+        "effect_claims": len(effects),
+        "effect_claims_robust": robust,
+        "effect_claims_unknown": unknown,
+        "effect_note": _effect_note(len(counted), len(effects), robust, unknown),
+    }
+
+
+def _effect_note(total: int, effects: int, robust: int, unknown: int) -> str | None:
+    if not total:
+        return None
+    if effects:
+        verb = "behauptet" if effects == 1 else "behaupten"
+        if effects == 1:
+            how_sure = "mit" if robust else "aber nicht mit"
+        else:
+            how_sure = f"{robust or 'keiner'} davon mit"
+        note = (
+            f"{effects} von {total} Belegen {verb} eine Wirkung, "
+            f"{how_sure} mindestens mittlerer Sicherheit."
+        )
+    elif unknown:
+        note = f"Bisher ist unter {total} Belegen keine Wirkungsaussage erfasst."
+    else:
+        note = (
+            "Kein Beleg behauptet eine Wirkung. Die Belege beschreiben, definieren, "
+            "empfehlen oder zeigen Zusammenhänge."
+        )
+    if unknown:
+        note += f" Noch nicht eingeordnet: {unknown}."
+    return note

@@ -12,7 +12,12 @@ from pathlib import Path
 from common import ROOT, load_records, write_json
 from market_signals import signal_layer
 from review_funnel import review_funnel
-from score_context import quality_vs_breadth_note, score_contexts
+from score_context import (
+    effect_summary,
+    is_effect_claim,
+    quality_vs_breadth_note,
+    score_contexts,
+)
 from score_evidence import is_context_claim, reviewed_claim_scores
 from validate_data import validate_repository
 
@@ -64,18 +69,21 @@ def build_index() -> dict[str, object]:
     # Derived at build time rather than stored in data/skills/*.json: a second
     # persisted value computed from the same formula would be a second thing
     # that can drift from it. The dashboard needs it, the record does not.
-    contexts = score_contexts(
-        skills, reviewed_claim_scores(claims, {source["id"]: source for source in sources})
-    )
+    claim_scores = reviewed_claim_scores(claims, {source["id"]: source for source in sources})
+    contexts = score_contexts(skills, claim_scores)
+    claims_by_id = {claim["id"]: claim for claim in claims}
     for skill in skills:
         context = dict(contexts[skill["id"]])
         context["note"] = quality_vs_breadth_note(context)
+        context.update(effect_summary(skill, claims_by_id, claim_scores))
         skill["score_context"] = context
     # The dashboard lists context claims next to the evidence. Without a mark
     # a reader would count more claims than the score says it rests on.
     for claim in claims:
         if is_context_claim(claim):
             claim["context_only"] = True
+        elif is_effect_claim(claim):
+            claim["effect_claim"] = True
     now = datetime.now(UTC).replace(microsecond=0)
     return {
         "generated_at": now.isoformat().replace("+00:00", "Z"),
