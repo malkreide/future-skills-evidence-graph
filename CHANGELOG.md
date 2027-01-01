@@ -14,6 +14,11 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Added
 
+- **Wirkungsaussagen pro Skill.** Karte und Detailansicht zeigen, wie viele der
+  gezählten Belege behaupten, dass etwas eine Wirkung hat, und wie viele davon
+  mindestens mittlere Sicherheit erreichen. Die betroffenen Belege sind im
+  Evidenzpfad markiert. Der Score bleibt unverändert.
+
 - **Feldexperiment von Bastani et al. (PNAS 2025) als Beleg aufgenommen.** KI ohne
   Schutzmassnahmen half beim Üben, in der Prüfung ohne KI schnitten die Lernenden
   schlechter ab. Der Import hatte nur Einleitung, Ziel und Schlusssatz übernommen,

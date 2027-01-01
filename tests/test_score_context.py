@@ -29,6 +29,7 @@ if str(SCRIPTS) not in sys.path:
 from common import load_records  # noqa: E402
 from score_context import (  # noqa: E402
     MIN_PEER_GROUP,
+    effect_summary,
     quality_vs_breadth_note,
     score_contexts,
 )
@@ -184,7 +185,67 @@ class NoteTests(unittest.TestCase):
         self.assertIsNone(quality_vs_breadth_note({"claim_quality": None, "supporting_claims": 0}))
 
 
+def _claim(claim_type, certainty="very_low"):
+    return {"appraisal": {"claim_type": claim_type, "evidence_certainty": certainty}}
+
+
+class EffectSummaryTests(unittest.TestCase):
+    CLAIMS = {
+        "robust": _claim("causal_effect", "moderate"),
+        "weak": _claim("causal_effect"),
+        "frame": _claim("definitional", "moderate"),
+        "raw": {},
+        "context": _claim("causal_effect", "moderate"),
+    }
+    SCORES = {"robust": 0.7, "weak": 0.5, "frame": 0.7, "raw": 0.5}
+
+    def summary(self, *ids, contra=()):
+        return effect_summary(_skill("s", ids, contra=contra), self.CLAIMS, self.SCORES)
+
+    def test_only_effect_claims_are_counted(self) -> None:
+        result = self.summary("robust", "weak", "frame")
+        self.assertEqual(result["effect_claims"], 2)
+        self.assertIn("2 von 3 Belegen behaupten eine Wirkung", result["effect_note"])
+
+    def test_weak_effect_claims_are_not_sold_as_robust(self) -> None:
+        self.assertEqual(self.summary("robust", "weak")["effect_claims_robust"], 1)
+        self.assertIn("1 davon mit mindestens", self.summary("robust", "weak")["effect_note"])
+        self.assertIn("aber nicht mit mindestens", self.summary("weak")["effect_note"])
+        self.assertNotIn("nicht", self.summary("robust")["effect_note"])
+
+    def test_claims_outside_the_score_do_not_count(self) -> None:
+        result = self.summary("frame", "context", contra=["weak"])
+        self.assertEqual(result["effect_claims"], 0)
+        self.assertIn("Kein Beleg behauptet eine Wirkung", result["effect_note"])
+
+    def test_an_unclassified_claim_is_unknown_not_without_effect(self) -> None:
+        result = self.summary("raw")
+        self.assertEqual(result["effect_claims_unknown"], 1)
+        self.assertNotIn("Kein Beleg", result["effect_note"])
+        self.assertIn("Noch nicht eingeordnet: 1", result["effect_note"])
+
+    def test_a_skill_without_counted_claims_gets_no_note(self) -> None:
+        self.assertIsNone(self.summary()["effect_note"])
+
+
 class BuildIntegrationTests(unittest.TestCase):
+    def test_effect_counts_match_the_marked_claims(self) -> None:
+        import build_site
+
+        index = build_site.build_index()
+        marked = {claim["id"] for claim in index["claims"] if claim.get("effect_claim")}
+        self.assertTrue(marked)
+        for skill in index["skills"]:
+            if skill["status"] != "active":
+                continue
+            context = skill["score_context"]
+            self.assertEqual(
+                context["effect_claims"],
+                len(marked & set(skill["supporting_claim_ids"])),
+                skill["id"],
+            )
+            self.assertLessEqual(context["effect_claims"], context["supporting_claims"])
+
     def test_context_ships_in_the_index_without_changing_any_score(self) -> None:
         import build_site
 

@@ -163,10 +163,20 @@ class FilterDataShapeTests(unittest.TestCase):
         body = re.search(r"function claimMetaText\(claim\) \{(.*?)\n\}", APP_JS, re.DOTALL)
         self.assertIsNotNone(body, "claimMetaText not found in app.js")
         self.assertIn("claim.context_only", body.group(1))
+        self.assertIn("claim.effect_claim", body.group(1))
         self.assertIn("Kontext, zählt nicht im Score", body.group(1))
         # Supporting and contradicting lists both go through it.
         self.assertEqual(len(re.findall(r"append\(claimItem\(claim, sourceMap", APP_JS)), 2)
         self.assertIn("meta.append(claimMetaText(claim)", APP_JS)
+
+    def test_effect_claims_are_shown_on_the_card_and_in_the_detail(self) -> None:
+        self.assertIn("...effectPill(skill)", APP_JS)
+        self.assertIn('"Davon Wirkungsaussagen", String(context.effect_claims)', APP_JS)
+        self.assertIn("effect.textContent = context.effect_note", APP_JS)
+
+    def test_an_anchor_over_several_sentences_is_shortened_too(self) -> None:
+        # Otherwise the detail repeats the whole quote right below itself.
+        self.assertIn(r"/^abstract, sentences? (\d+(?:-\d+)?):/", APP_JS)
 
 
 class FilterWiringTests(unittest.TestCase):
