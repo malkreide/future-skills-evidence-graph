@@ -14,6 +14,10 @@ nicht hierher — sie werden live aus den Daten ermittelt.
 
 ### Added
 
+- **Rangspanne in der Detailansicht.** Neben dem Rang steht, zwischen welchen
+  Plätzen er bei leicht anderer Gewichtung liegt. Scores und Karten bleiben
+  unverändert.
+
 - **Wirkungsaussagen pro Skill.** Karte und Detailansicht zeigen, wie viele der
   gezählten Belege behaupten, dass etwas eine Wirkung hat, und wie viele davon
   mindestens mittlere Sicherheit erreichen. Die betroffenen Belege sind im

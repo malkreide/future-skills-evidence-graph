@@ -31,6 +31,7 @@ from score_context import (  # noqa: E402
     MIN_PEER_GROUP,
     effect_summary,
     quality_vs_breadth_note,
+    rank_spans,
     score_contexts,
 )
 from score_evidence import is_context_claim, reviewed_claim_scores, score_breakdown, skill_score  # noqa: E402
@@ -228,7 +229,85 @@ class EffectSummaryTests(unittest.TestCase):
         self.assertIsNone(self.summary()["effect_note"])
 
 
+class RankSpanTests(unittest.TestCase):
+    """Two skills that trade places with the weights, three that do not."""
+
+    SOURCES = {
+        "review": {"source_type": "systematic_review"},
+        "web": {"source_type": "web_resource"},
+        "framework": {"source_type": "framework"},
+    }
+
+    def spans(self, count=5, audience="learner"):
+        def claim(claim_id, source, certainty):
+            return {
+                "id": claim_id,
+                "status": "reviewed",
+                "source_ids": [source],
+                "appraisal": {"evidence_certainty": certainty},
+            }
+
+        claims = [
+            claim("top", "review", "strong"),
+            # Good source with a weak claim against the reverse: 0.66 to 0.55
+            # at 60/40, 0.575 to 0.625 at 50/50 (before the breadth factor).
+            claim("by-source", "review", "very_low"),
+            claim("by-claim", "web", "strong"),
+            claim("low", "web", "low"),
+            claim("last", "web", "very_low"),
+        ]
+        skills = [_skill(c["id"], [c["id"]], audience=audience) for c in claims[:count]]
+        return rank_spans(skills, claims, self.SOURCES)
+
+    def test_a_rank_that_depends_on_the_weights_gets_a_span(self) -> None:
+        spans = self.spans()
+        self.assertEqual(spans["by-source"], (2, 3))
+        self.assertEqual(spans["by-claim"], (2, 3))
+
+    def test_a_rank_that_does_not_depend_on_them_stays_a_point(self) -> None:
+        spans = self.spans()
+        self.assertEqual(spans["top"], (1, 1))
+        self.assertEqual(spans["last"], (5, 5))
+
+    def test_a_group_too_small_to_rank_gets_no_span(self) -> None:
+        self.assertEqual(self.spans(count=MIN_PEER_GROUP - 1), {})
+
+    def test_the_breadth_floor_is_varied_too(self) -> None:
+        claims = [
+            {
+                "id": f"c{n}",
+                "status": "reviewed",
+                "source_ids": ["review" if n == 0 else "framework"],
+                "appraisal": {"evidence_certainty": "strong" if n == 0 else "moderate"},
+            }
+            for n in range(7)
+        ]
+        # One strong claim against six moderate ones, and three fillers. With
+        # the floor at 0.85 or 0.95 the single claim leads at every split; only
+        # a floor of 0.75 lets the six pass it.
+        skills = [_skill("one", ["c0"]), _skill("six", [f"c{n}" for n in range(1, 7)])]
+        skills += [_skill(f"none{n}", []) for n in range(3)]
+        spans = rank_spans(skills, claims, self.SOURCES)
+        self.assertEqual(spans["one"], (1, 2))
+        self.assertEqual(spans["six"], (1, 2))
+
+
 class BuildIntegrationTests(unittest.TestCase):
+    def test_every_rank_lies_within_its_span(self) -> None:
+        import build_site
+
+        ranked = 0
+        for skill in build_site.build_index()["skills"]:
+            context = skill["score_context"]
+            if context["rank"] is None:
+                self.assertIsNone(context["rank_span"], skill["id"])
+                continue
+            ranked += 1
+            best, worst = context["rank_span"]
+            self.assertLessEqual(best, context["rank"], skill["id"])
+            self.assertGreaterEqual(worst, context["rank"], skill["id"])
+        self.assertGreater(ranked, 0)
+
     def test_effect_counts_match_the_marked_claims(self) -> None:
         import build_site
 

@@ -28,7 +28,12 @@ from __future__ import annotations
 import statistics
 from typing import Any
 
-from score_evidence import score_breakdown
+from score_evidence import (
+    BREADTH_FLOOR,
+    SOURCE_COMPONENT_WEIGHT,
+    reviewed_claim_scores,
+    score_breakdown,
+)
 
 # Below this a rank is theatre: "rank 1 of 2" reads like a finding and is
 # not one. The same restraint eval_agreement.py applies to an underpowered
@@ -38,6 +43,12 @@ MIN_PEER_GROUP = 5
 # The catalogue's own split of which literature a skill's evidence comes
 # from. It is a real field on the record, not a bucket invented here.
 PEER_GROUP_LABELS = {"learner": "Lernende", "educator": "Lehrende"}
+
+
+# The weightings a rank is tested against: 0.1 to either side of the two
+# editorial constants that carry no measurement (60/40 and the breadth floor).
+# The stored weighting is one of the nine, so a span always holds the rank.
+SPAN_STEPS = (-0.1, 0.0, 0.1)
 
 
 def peer_group(skill: dict[str, Any]) -> str:
@@ -190,3 +201,36 @@ def _effect_note(total: int, effects: int, robust: int, unknown: int) -> str | N
     if unknown:
         note += f" Noch nicht eingeordnet: {unknown}."
     return note
+
+
+def rank_spans(
+    skills: list[dict[str, Any]],
+    claims: list[dict[str, Any]],
+    sources: dict[str, dict[str, Any]],
+) -> dict[str, tuple[int, int]]:
+    """Best and worst rank of each ranked skill across nearby weightings.
+
+    The weights are editorial, so a rank that moves with them says more about
+    the weights than about the skill. The span covers only that: missing or
+    misjudged evidence does not widen it.
+    """
+    active = [skill for skill in skills if skill.get("status") == "active"]
+    ranks: dict[str, list[int]] = {}
+    for source_step in SPAN_STEPS:
+        claim_scores = reviewed_claim_scores(
+            claims, sources, round(SOURCE_COMPONENT_WEIGHT + source_step, 2)
+        )
+        for floor_step in SPAN_STEPS:
+            floor = round(BREADTH_FLOOR + floor_step, 2)
+            groups: dict[str, dict[str, float]] = {}
+            for skill in active:
+                groups.setdefault(peer_group(skill), {})[skill["id"]] = score_breakdown(
+                    skill, claim_scores, floor
+                )["evidence_score"]
+            for peers in groups.values():
+                if len(peers) < MIN_PEER_GROUP:
+                    continue
+                for skill_id, score in peers.items():
+                    rank = sum(1 for peer in peers.values() if peer > score) + 1
+                    ranks.setdefault(skill_id, []).append(rank)
+    return {skill_id: (min(found), max(found)) for skill_id, found in ranks.items()}

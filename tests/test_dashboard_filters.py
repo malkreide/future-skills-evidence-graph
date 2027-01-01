@@ -174,6 +174,9 @@ class FilterDataShapeTests(unittest.TestCase):
         self.assertIn('"Davon Wirkungsaussagen", String(context.effect_claims)', APP_JS)
         self.assertIn("effect.textContent = context.effect_note", APP_JS)
 
+    def test_the_rank_is_shown_with_its_span(self) -> None:
+        self.assertIn("${rankSpanText(context.rank_span)}", APP_JS)
+
     def test_an_anchor_over_several_sentences_is_shortened_too(self) -> None:
         # Otherwise the detail repeats the whole quote right below itself.
         self.assertIn(r"/^abstract, sentences? (\d+(?:-\d+)?):/", APP_JS)

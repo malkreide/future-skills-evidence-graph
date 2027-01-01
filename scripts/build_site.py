@@ -16,6 +16,7 @@ from score_context import (
     effect_summary,
     is_effect_claim,
     quality_vs_breadth_note,
+    rank_spans,
     score_contexts,
 )
 from score_evidence import is_context_claim, reviewed_claim_scores
@@ -69,11 +70,14 @@ def build_index() -> dict[str, object]:
     # Derived at build time rather than stored in data/skills/*.json: a second
     # persisted value computed from the same formula would be a second thing
     # that can drift from it. The dashboard needs it, the record does not.
-    claim_scores = reviewed_claim_scores(claims, {source["id"]: source for source in sources})
+    sources_by_id = {source["id"]: source for source in sources}
+    claim_scores = reviewed_claim_scores(claims, sources_by_id)
+    spans = rank_spans(skills, claims, sources_by_id)
     contexts = score_contexts(skills, claim_scores)
     claims_by_id = {claim["id"]: claim for claim in claims}
     for skill in skills:
         context = dict(contexts[skill["id"]])
+        context["rank_span"] = spans.get(skill["id"])
         context["note"] = quality_vs_breadth_note(context)
         context.update(effect_summary(skill, claims_by_id, claim_scores))
         skill["score_context"] = context
