@@ -807,6 +807,18 @@ Die Vergleichsgruppe ist die `audience`. Unter `MIN_PEER_GROUP` = 5 Skills
 gibt das Dashboard **keinen Rang** aus. „Rang 1 von 2" liest sich wie ein
 Befund und ist keiner.
 
+### Rangspanne
+
+Die Gewichte sind gesetzt, nicht gemessen. Neben dem Rang steht deshalb, wie
+weit er sich bewegt, wenn man zwei davon um 0,1 verschiebt: die Quellenqualität
+(50, 60, 70 %) und `BREADTH_FLOOR` (0,75, 0,85, 0,95), zusammen neun
+Kombinationen (`rank_spans` in `scripts/score_context.py`). Die Schrittweite ist
+ebenfalls eine redaktionelle Setzung. Gespeicherte Scores ändern sich nicht.
+
+Die Spanne zeigt nur die Abhängigkeit von diesen Gewichten. Fehlende oder falsch
+eingestufte Belege machen sie nicht breiter. Eine enge Spanne heisst also nicht,
+dass die Beleglage gut ist.
+
 ## Lücken
 
 - **Inter-Rater-Baseline: gemessen, mit einem klaren Defekt.** Ein blinder

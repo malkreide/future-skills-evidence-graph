@@ -200,8 +200,15 @@ def claim_strength_weight(claim: dict[str, Any]) -> float:
     return CLAIM_WEIGHTS[claim["evidence_strength"]]
 
 
-def claim_score(claim: dict[str, Any], sources: dict[str, dict[str, Any]]) -> float | None:
+def claim_score(
+    claim: dict[str, Any],
+    sources: dict[str, dict[str, Any]],
+    source_weight: float | None = None,
+) -> float | None:
     """Score a claim, or return None when it is unscoreable.
+
+    source_weight replaces the 60/40 split for a what-if calculation
+    (score_context.rank_spans). Stored scores never pass it.
 
     None means "we cannot say", not "weak". Callers must skip it rather
     than coerce it to a number; see claim_score_problem for the reasons.
@@ -214,9 +221,13 @@ def claim_score(claim: dict[str, Any], sources: dict[str, dict[str, Any]]) -> fl
     ]
     source_component = math.fsum(source_scores) / len(source_scores)
     claim_component = claim_strength_weight(claim)
+    if source_weight is None:
+        source_weight, claim_weight = SOURCE_COMPONENT_WEIGHT, CLAIM_COMPONENT_WEIGHT
+    else:
+        claim_weight = 1 - source_weight
     return round(
-        (source_component * SOURCE_COMPONENT_WEIGHT)
-        + (claim_component * CLAIM_COMPONENT_WEIGHT),
+        (source_component * source_weight)
+        + (claim_component * claim_weight),
         3,
     )
 
@@ -239,7 +250,9 @@ def unscoreable_reviewed_claims(
 
 
 def reviewed_claim_scores(
-    claims: list[dict[str, Any]], sources: dict[str, dict[str, Any]]
+    claims: list[dict[str, Any]],
+    sources: dict[str, dict[str, Any]],
+    source_weight: float | None = None,
 ) -> dict[str, float]:
     """Score the claims that may enter the evidence path.
 
@@ -254,7 +267,7 @@ def reviewed_claim_scores(
     for claim in claims:
         if claim.get("status") != "reviewed" or is_context_claim(claim):
             continue
-        score = claim_score(claim, sources)
+        score = claim_score(claim, sources, source_weight)
         if score is not None:
             scores[claim["id"]] = score
     return scores
@@ -265,7 +278,11 @@ def compute_claim_scores() -> dict[str, float]:
     return reviewed_claim_scores(load_records("claims"), sources)
 
 
-def score_breakdown(skill: dict[str, Any], claim_scores: dict[str, float]) -> dict[str, Any]:
+def score_breakdown(
+    skill: dict[str, Any],
+    claim_scores: dict[str, float],
+    breadth_floor: float | None = None,
+) -> dict[str, Any]:
     """The score's components, not just its total.
 
     The composite folds two things a reader needs apart: how good the
@@ -301,7 +318,8 @@ def score_breakdown(skill: dict[str, Any], claim_scores: dict[str, float]) -> di
         }
     base = math.fsum(supporting) / len(supporting)
     breadth = min(len(supporting), BREADTH_SATURATION) / BREADTH_SATURATION
-    breadth_factor = BREADTH_FLOOR + (1 - BREADTH_FLOOR) * breadth
+    floor = BREADTH_FLOOR if breadth_floor is None else breadth_floor
+    breadth_factor = floor + (1 - floor) * breadth
     penalty = CONTRADICTION_PENALTY * math.fsum(contradicting)
     score = base * breadth_factor - penalty
     return {

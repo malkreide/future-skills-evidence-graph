@@ -968,7 +968,7 @@ function scoreContextBlock(skill) {
   // comparison group is stated rather than left implicit.
   peer.textContent = context.rank
     ? `Vergleichsgruppe ${context.peer_group_label}: Rang ${context.rank} von ` +
-      `${context.peer_group_size}, Median ${median}.`
+      `${context.peer_group_size}${rankSpanText(context.rank_span)}. Median ${median}.`
     : `Vergleichsgruppe ${context.peer_group_label} (${context.peer_group_size} Skills, ` +
       `Median ${median}). ${context.rank_note || ""}`.trim();
   box.append(peer);
@@ -980,6 +980,16 @@ function scoreContextBlock(skill) {
     box.append(note);
   }
   return box;
+}
+
+// The weights behind the score are set, not measured. A rank that moves with
+// them should not read like a measurement.
+function rankSpanText(span) {
+  if (!span) return "";
+  const [best, worst] = span;
+  return best === worst
+    ? ", auch bei leicht anderer Gewichtung"
+    : `, je nach Gewichtung ${best} bis ${worst}`;
 }
 
 function effectPill(skill) {
